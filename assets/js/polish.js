@@ -74,13 +74,13 @@
     if (!nav || nav.__okoNavBound) return;
     nav.__okoNavBound = true;
 
+    var isScrolled = null;
     function updateScrollState() {
       var y = window.scrollY !== undefined ? window.scrollY : window.pageYOffset || 0;
-      if (y > 48) {
-        nav.classList.add("is-scrolled");
-      } else {
-        nav.classList.remove("is-scrolled");
-      }
+      var next = y > 48;
+      if (next === isScrolled) return;
+      isScrolled = next;
+      nav.classList.toggle("is-scrolled", next);
     }
 
     updateScrollState();
@@ -89,12 +89,18 @@
     var toggle = nav.querySelector(".oko-nav-toggle");
     var drawer = document.getElementById("oko-mobile-drawer") || nav.querySelector(".oko-mobile-drawer");
     if (!toggle || !drawer) return;
+    var pageRegions = Array.prototype.slice.call(document.querySelectorAll("main, footer"));
 
     function setDrawer(open, restoreFocus) {
       document.body.classList.toggle("oko-nav-open", open);
       drawer.classList.toggle("is-open", open);
       drawer.setAttribute("aria-hidden", String(!open));
       toggle.setAttribute("aria-expanded", String(open));
+      pageRegions.forEach(function (region) { region.inert = open; });
+      if (open) {
+        var firstLink = drawer.querySelector("a");
+        if (firstLink) firstLink.focus();
+      }
       if (window.lenis) {
         if (open && typeof window.lenis.stop === "function") {
           window.lenis.stop();
@@ -120,6 +126,14 @@
     }
 
     document.addEventListener("keydown", function (e) {
+      if (e.key === "Tab" && document.body.classList.contains("oko-nav-open")) {
+        var focusables = Array.prototype.slice.call(drawer.querySelectorAll("a, button, [tabindex]:not([tabindex='-1'])"));
+        if (focusables.length) {
+          var first = focusables[0], last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      }
       if ((e.key === "Escape" || e.key === "Esc") && document.body.classList.contains("oko-nav-open")) {
         e.preventDefault();
         setDrawer(false, true);
@@ -130,7 +144,7 @@
       var desktopMq = window.matchMedia("(min-width: 961px)");
       var onMq = function (ev) {
         if (ev.matches && document.body.classList.contains("oko-nav-open")) {
-          setDrawer(false, false);
+          setDrawer(false, true);
         }
       };
       if (desktopMq.addEventListener) desktopMq.addEventListener("change", onMq);
@@ -198,7 +212,7 @@
     gsap.registerPlugin(Flip);
   }
 
-  if (LenisCtor) {
+  if (LenisCtor && document.documentElement.hasAttribute("data-smooth-scroll")) {
     lenis = new LenisCtor({
       autoRaf: false,
       lerp: 0.1,
@@ -241,7 +255,6 @@
       gsap.ticker.add(function (time) {
         lenis.raf(time * 1000);
       });
-      gsap.ticker.lagSmoothing(0);
     } else {
       (function rafLoop(now) {
         lenis.raf(now);
@@ -260,48 +273,9 @@
    * @param {Object} [opts]
    */
   function reveal(selector, opts) {
-    var options = opts || {};
-    var targets = gsap
-      ? gsap.utils.toArray(selector || ".fade-up")
-      : toElements(selector || ".fade-up");
-
-    if (!targets.length) return [];
-
-    if (!gsap || !ScrollTrigger) {
-      showAtRest(targets);
-      return targets;
-    }
-
-    var yOffset = options.y !== undefined ? options.y : 24;
-    var duration = options.duration !== undefined ? options.duration : 0.75;
-    var stagger = options.stagger !== undefined ? options.stagger : 0.1;
-    var ease = options.ease || "power3.out";
-    var start = options.start || "top 88%";
-    var once = options.once !== undefined ? options.once : true;
-
-    gsap.set(targets, { opacity: 0, y: yOffset });
-
-    return ScrollTrigger.batch(targets, {
-      interval: options.interval || 0.08,
-      batchMax: options.batchMax || 6,
-      start: start,
-      once: once,
-      onEnter: function (batch) {
-        gsap.to(batch, {
-          opacity: 1,
-          y: 0,
-          duration: duration,
-          stagger: stagger,
-          ease: ease,
-          overwrite: true,
-          onComplete: function () {
-            for (var i = 0; i < batch.length; i++) {
-              batch[i].classList.add("visible", "is-revealed");
-            }
-          }
-        });
-      }
-    });
+    var targets = toElements(selector || ".fade-up");
+    showAtRest(targets);
+    return targets;
   }
 
   /**

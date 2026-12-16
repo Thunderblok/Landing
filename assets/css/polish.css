@@ -130,19 +130,49 @@
  * Utility Classes
  * ========================================================================== */
 
-/* Initial hidden state for scroll reveal with CSS transition fallback */
+/* Story content remains readable before scripts, on restored scroll, and in captures. */
 .fade-up {
-  opacity: 0;
-  transform: translateY(24px);
-  transition:
-    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 1;
+  transform: none;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .fade-up.visible,
 .fade-up.is-revealed {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Observatory's static diagram carries the argument even when motion is unavailable. */
+.hero-art { margin: 0; }
+.hero-art .workflow-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+.hero-art .orb-stage { width: 100%; height: auto; aspect-ratio: 660 / 610; margin: 0; overflow: hidden; }
+.hero-art .orb-stage::after { display: none; }
+.hero-art .art-meta { font-size: 11px; line-height: 1.5; }
+.proof .proof-notice { margin: 24px 0 0; color: #33464b; font-size: 16px; font-weight: 700; }
+.applications .apps-note { margin: 24px 0 0; color: #cbd6d8; font-size: 14px; line-height: 1.5; }
+.applications .apps-grid { margin-top: 18px; }
+.applications .app-index, .applications .maturity { font-size: 11px; }
+.steps-labels label { min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.stack-map { grid-template-columns: 1fr 1fr; padding: 16px; gap: 14px; border-color: #6b8a8e; background: #12232d; }
+.stack-card { border: 1px solid #507078; background: #182d36; }
+.stack-card:first-child { grid-column: 1 / -1; }
+.stack-card :is(h3, p) { color: #f4f0e6; }
+.stack-card .tiny { color: #efc783; }
+.stack-card { box-shadow: none; }
+.oko-nav-brand-word { font-weight: 800; letter-spacing: .02em; }
+@media (max-width: 760px) {
+  .applications .apps-grid { display: grid; grid-template-columns: 1fr; }
+  .applications .app-card,
+  .applications .app-card:first-child,
+  .applications .app-card:last-child { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 24px 18px; border: 1px solid #507078; }
+  .applications .app-card h3 { margin: 0; }
+  .applications .app-card p { grid-row: auto; grid-column: auto; margin: 0; font-size: 14px; line-height: 1.5; }
+  .applications .app-card .maturity { margin-top: 12px; font-size: 11px; }
+  .hero-art .art-meta { font-size: 11px; }
+  .steps-labels label { font-size: 11px; padding-inline: 4px; }
+  .stack-map { grid-template-columns: 1fr; }
+  .stack-card:first-child { grid-column: 1; }
 }
 
 /* Compositor hint for ScrollTrigger scrub parallax elements */
@@ -197,7 +227,7 @@
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url("/assets/vendor/fonts/inter/Inter-roman.var.woff2") format("woff2");
+  src: url("/assets/vendor/fonts/inter/Inter-latin.var.woff2") format("woff2");
 }
 
 @font-face {
@@ -205,9 +235,7 @@
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src:
-    url("/assets/vendor/fonts/fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.woff2") format("woff2"),
-    url("/assets/vendor/fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].woff2") format("woff2");
+  src: url("/assets/vendor/fonts/fraunces/Fraunces-latin.woff2") format("woff2");
 }
 
 @font-face {
@@ -215,9 +243,7 @@
   font-style: italic;
   font-weight: 100 900;
   font-display: swap;
-  src:
-    url("/assets/vendor/fonts/fraunces/Fraunces-Italic%5BSOFT%2CWONK%2Copsz%2Cwght%5D.woff2") format("woff2"),
-    url("/assets/vendor/fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].woff2") format("woff2");
+  src: url("/assets/vendor/fonts/fraunces/Fraunces-Italic-latin.woff2") format("woff2");
 }
 
 /* ==========================================================================
@@ -257,27 +283,26 @@ body.oko-nav-open {
   z-index: 150;
   height: 68px;
   background: rgba(11, 17, 23, 0.32);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
   border-bottom: 1px solid rgba(224, 230, 231, 0.09);
   color: var(--ink);
   font-family: var(--font-sans);
   transition:
     background-color 0.22s ease,
     border-color 0.22s ease,
-    box-shadow 0.22s ease,
-    backdrop-filter 0.22s ease;
+    box-shadow 0.22s ease;
 }
 
 .oko-nav.is-scrolled,
 body.oko-nav-open .oko-nav {
   background: rgba(11, 17, 23, 0.88);
-  backdrop-filter: saturate(180%) blur(14px);
-  -webkit-backdrop-filter: saturate(180%) blur(14px);
   border-bottom-color: var(--hairline);
   box-shadow: var(--elev-2);
 }
 
 .oko-nav-inner {
-  max-width: 1280px;
+  max-width: 1200px;
   height: 68px;
   margin: 0 auto;
   padding: 0 clamp(1.25rem, 4vw, 2.5rem);
@@ -589,7 +614,7 @@ body.oko-nav-open .oko-nav-toggle-bar::after {
 }
 
 .oko-footer-inner {
-  max-width: 1280px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 clamp(1.25rem, 4vw, 2.5rem);
 }
@@ -597,7 +622,7 @@ body.oko-nav-open .oko-nav-toggle-bar::after {
 .oko-footer-grid {
   display: grid;
   grid-template-columns: 1.5fr repeat(3, 1fr);
-  gap: 2.5rem;
+  gap: 2rem;
   padding-bottom: 3rem;
   border-bottom: 1px solid var(--hairline);
 }
@@ -610,7 +635,7 @@ body.oko-nav-open .oko-nav-toggle-bar::after {
   text-decoration: none !important;
   font-family: var(--font-sans);
   font-weight: 600;
-  font-size: 1.15rem;
+  font-size: 1.75rem;
   letter-spacing: -0.02em;
   margin-bottom: 0.85rem;
 }
@@ -624,7 +649,7 @@ body.oko-nav-open .oko-nav-toggle-bar::after {
 
 .oko-footer-summary {
   color: var(--ink-dim);
-  font-size: 0.88rem;
+  font-size: 0.94rem;
   max-width: 36ch;
   margin: 0 0 0.75rem;
 }
@@ -637,7 +662,7 @@ body.oko-nav-open .oko-nav-toggle-bar::after {
   margin: 0;
 }
 
-.oko-footer-col h5 {
+.oko-footer-col :is(h2, h5) {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
@@ -1196,3 +1221,8 @@ body.oko-page code {
 
 
 
+@media(max-width:520px){
+  .oko-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+  .oko-footer-grid>:first-child{grid-column:1/-1}
+  .oko-footer-col a{min-height:44px;display:inline-flex;align-items:center}
+}

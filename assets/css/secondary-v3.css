@@ -1,0 +1,249 @@
+/* Shared dark editorial finish for the three companion experiences. */
+:root.oko-v3-secondary {
+  color-scheme: dark;
+  --oko-bg: #080e17;
+  --oko-bg-2: #101b26;
+  --oko-ink: #f4f0e6;
+  --oko-muted: #c0cbd0;
+  --oko-subtle: #a6b3ba;
+  --oko-accent: #efc783;
+  --oko-hair: rgba(196, 220, 224, .23);
+  --bg: #080e17;
+  --bg2: #101b26;
+  --bg-elevated: #14212b;
+  --paper: #14212b;
+  --paper-ink: #f4f0e6;
+  --paper-muted: #c0cbd0;
+  --ink: #f4f0e6;
+  --ink-dim: #c0cbd0;
+  --ink-faint: #a6b3ba;
+  --muted: #c0cbd0;
+  --subtle: #a6b3ba;
+  --soft: #c0cbd0;
+  --faint: #a6b3ba;
+  --gold: #efc783;
+  --gold-warm: #efc783;
+  --gold-glow: #ffe1a9;
+  --teal: #70ded4;
+  --signal: #efc783;
+  --hair: rgba(196, 220, 224, .23);
+  --hairline: rgba(196, 220, 224, .23);
+  --rule: rgba(196, 220, 224, .23);
+}
+
+.oko-v3-secondary body {
+  background: #080e17;
+  color: #f4f0e6;
+  font-family: var(--font-sans, "Inter", system-ui, sans-serif);
+}
+
+.oko-v3-secondary :is(a, button, input, summary):focus-visible {
+  outline: 2px solid #efc783;
+  outline-offset: 4px;
+}
+
+.oko-v3-secondary .oko-nav,
+.oko-v3-secondary .oko-nav.is-scrolled,
+.oko-v3-secondary body.oko-nav-open .oko-nav {
+  background: rgba(8, 14, 23, .96);
+  border-bottom: 1px solid rgba(196, 220, 224, .3);
+  color: #f4f0e6;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.oko-v3-secondary .oko-nav-links a,
+.oko-v3-secondary .oko-nav-signin {
+  color: #e0e8e8;
+}
+
+.oko-v3-secondary .oko-nav-cta,
+.oko-v3-secondary .oko-btn-gold {
+  background: #efc783;
+  color: #12171b;
+  border-color: #efc783;
+}
+
+.oko-v3-secondary .oko-mobile-drawer {
+  background: #101b26;
+}
+
+.oko-v3-secondary .oko-footer {
+  background: #0b1620;
+  color: #f4f0e6;
+  border-top: 1px solid rgba(196, 220, 224, .3);
+}
+
+.oko-v3-secondary .oko-footer :is(p, a, h5, .oko-footer-legal) {
+  color: #c0cbd0;
+}
+
+.oko-v3-secondary .oko-footer a:hover { color: #70ded4; }
+
+/* Investor materials use existing card and document structure. */
+.oko-v3-secondary .oko-page-hero {
+  background: radial-gradient(ellipse 65% 70% at 83% 25%, rgba(54, 132, 139, .18), transparent 72%), #080e17;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.oko-v3-secondary .oko-page-hero .oko-display-h1 em { color: #efc783; }
+.oko-v3-secondary :is(.oko-section, .oko-section--elevated) { background: #101b26; }
+.oko-v3-secondary .oko-section:nth-of-type(even) { background: #0b1620; }
+.oko-v3-secondary .oko-card {
+  background: #182833;
+  border: 1px solid rgba(196, 220, 224, .32);
+  color: #f4f0e6;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, .18);
+}
+.oko-v3-secondary .oko-card--gold {
+  background: linear-gradient(140deg, #26313a, #182833);
+  border-color: rgba(239, 199, 131, .62);
+}
+.oko-v3-secondary .oko-card :is(p, strong, h2, h3, a:not(.oko-btn-gold)) { color: #f4f0e6; }
+.oko-v3-secondary :is(.oko-lead, .oko-kv-list, .oko-card p) { color: #cbd6d8; }
+.oko-v3-secondary :is(.oko-arrow-link, .oko-eyebrow--teal) { color: #70ded4; }
+.oko-v3-secondary .oko-chip--live { color: #70ded4; }
+.oko-v3-secondary .oko-card svg { max-width: 100%; height: auto; }
+
+/* Observatory keeps its authored workflow, with a unified dark framing. */
+.oko-v3-secondary .review-strip {
+  background: #14212b;
+  color: #e0e8e8;
+  border-bottom-color: var(--hairline);
+  font-size: 11px;
+}
+.oko-v3-secondary .hero {
+  background: radial-gradient(ellipse at 72% 42%, rgba(32, 105, 110, .19), transparent 58%);
+}
+.oko-v3-secondary .hero h1 em,
+.oko-v3-secondary .thesis h2 em,
+.oko-v3-secondary .company h2 em { color: #efc783; }
+.oko-v3-secondary .hero-intro,
+.oko-v3-secondary .thesis p,
+.oko-v3-secondary .company p,
+.oko-v3-secondary .section-head > p,
+.oko-v3-secondary .contact-side p { color: #cbd6d8; }
+.oko-v3-secondary .chapter-rail { color: #cbd6d8; }
+.oko-v3-secondary .product,
+.oko-v3-secondary .applications { background: #101b26; color: #f4f0e6; }
+.oko-v3-secondary .product .eyebrow { color: #efc783; }
+.oko-v3-secondary .stack-map { border-color: var(--hairline); }
+.oko-v3-secondary .stack-card { border-color: var(--hairline); background: #182833; }
+.oko-v3-secondary .stack-card :is(p, .tiny) { color: #cbd6d8; }
+.oko-v3-secondary .stack-card h3 { color: #f4f0e6; }
+.oko-v3-secondary .stack-glyph { color: #70ded4; }
+.oko-v3-secondary .product-foot,
+.oko-v3-secondary .apps-note { color: #b8c7cb; }
+.oko-v3-secondary .app-card {
+  background: #182833;
+  border-color: rgba(196, 220, 224, .3);
+}
+.oko-v3-secondary .app-card p { color: #cbd6d8; }
+.oko-v3-secondary .app-card h3 { color: #f4f0e6; }
+.oko-v3-secondary .notes { color: #b8c7cb; }
+.oko-v3-secondary .notes a { color: #70ded4; }
+.oko-v3-secondary .btn,
+.oko-v3-secondary .contact-side .btn { background: #efc783; color: #12171b; }
+.oko-v3-secondary .text-link { color: #e0e8e8; border-color: #7d939b; }
+
+/* The immersive substrate carries the same legible palette into its HUD. */
+.oko-v3-secondary #stage { background: #080e17; }
+.oko-v3-secondary .cap p,
+.oko-v3-secondary .end p,
+.oko-v3-secondary .back,
+.oko-v3-secondary .prog,
+.oko-v3-secondary .chip,
+.oko-v3-secondary .fb { color: #cbd6d8; }
+.oko-v3-secondary .panel .cap {
+  padding: clamp(18px, 2vw, 28px);
+  border: 1px solid rgba(196, 220, 224, .28);
+  border-radius: 12px;
+  background: rgba(8, 14, 23, .78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.oko-v3-secondary .btn.solid { background: #efc783; color: #12171b; }
+.oko-v3-secondary .btn.ghost { color: #f4f0e6; border-color: #819399; }
+
+/* One editorial display voice and a lighter chapter to pace the four pages. */
+.oko-v3-secondary :is(.thesis h2, .section-head h2, .company h2, .panel .cap h1, .panel .cap h2) {
+  font-family: var(--oko-serif);
+  font-weight: 500;
+}
+.oko-v3-secondary .panel .cap { border-radius: var(--oko-corner); }
+.oko-v3-secondary .stack-map { background: #10242b; }
+.oko-v3-secondary .stack-card { background: #10242b; box-shadow: none; }
+.oko-v3-secondary .stack-glyph svg { transform: scale(1.35); transform-origin: center; }
+.oko-v3-secondary .proof {
+  background: #e6e3d8;
+  color: #17252a;
+}
+.oko-v3-secondary .proof :is(h2, .section-head > p, .eyebrow, .proof-footer p) { color: #17252a; }
+.oko-v3-secondary .proof .section-head > p { color: #33464b; }
+.oko-v3-secondary .proof .text-link { color: #17252a; border-color: #5d6d6d; }
+.oko-v3-secondary .proof .proof-axiom { color: #17252a; }
+.oko-v3-secondary .proof .proof-axiom p { color: #17252a; }
+.oko-v3-secondary .proof .proof-notice,
+.oko-v3-secondary .proof .proof-disclosure-note {
+  color: #33464b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .oko-v3-secondary :is(.oko-btn-gold, .oko-nav-cta, .btn.solid):hover {
+    transform: translateY(-2px);
+  }
+}
+
+.oko-v3-secondary :is(.oko-btn-gold, .oko-nav-cta, .btn.solid):focus-visible {
+  outline: 2px solid #70ded4;
+  outline-offset: 3px;
+}
+
+.oko-v3-secondary :is(.oko-btn-gold, .oko-nav-cta, .btn.solid):active {
+  transform: translateY(1px) scale(.99);
+  box-shadow: inset 0 0 0 2px #86612e;
+  transition: transform 100ms ease, box-shadow 100ms ease;
+}
+
+@media (max-width: 720px) {
+  .oko-v3-secondary .panel .cap { margin-inline: 5vw; }
+  .oko-v3-secondary .panel.right .cap { margin-inline: 5vw; }
+  .oko-v3-secondary .oko-card svg { min-width: 620px; }
+  .oko-v3-secondary .oko-card:has(> svg) { overflow-x: auto; }
+}
+
+@media (max-width: 520px) {
+  .oko-v3-secondary :is(.eyebrow, .story-index, .scene-legend, .app-index, .art-meta, .eye, .chip) {
+    font-size: 12px;
+    letter-spacing: .08em;
+  }
+  .oko-v3-secondary :is(.apps-note, .product-foot, .proof-notice) {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oko-v3-secondary .panel .cap { opacity: 1; transform: none; filter: none; }
+  .oko-v3-secondary :is(.oko-btn-gold, .oko-nav-cta, .btn.solid):active { transform: none; }
+}
+.oko-v3-secondary .proof :is(a,button,input,summary):focus-visible { outline-color:#185956; }
+
+/* Keep the same single-line navigation rhythm as the home page. */
+.oko-v3-secondary .oko-nav-inner{max-width:1200px}
+.oko-v3-secondary .oko-nav-brand-word{font-size:28px;font-weight:800}
+.oko-v3-secondary .oko-nav-links{gap:clamp(12px,1.7vw,24px)}
+.oko-v3-secondary .oko-nav-links a{white-space:nowrap;font-size:14px;font-weight:600}
+.oko-v3-secondary .oko-nav-cta{min-height:44px;font-size:14px;font-weight:700}
+
+@media (max-width: 760px), (pointer: coarse) {
+  .oko-v3-secondary .oko-nav,
+  .oko-v3-secondary .oko-nav.is-scrolled,
+  .oko-v3-secondary body.oko-nav-open .oko-nav {
+    background: #080e17;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}

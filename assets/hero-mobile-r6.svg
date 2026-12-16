@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="A task reaches a human approval gate; an approved draft leads to a record and an external send stops at the gate">
+<defs>
+  <radialGradient id="field"><stop stop-color="#123b44" stop-opacity=".16"/><stop offset="1" stop-color="#123b44" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gate-glow"><stop stop-color="#efc783" stop-opacity=".16"/><stop offset="1" stop-color="#efc783" stop-opacity="0"/></radialGradient>
+  <linearGradient id="approved" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#efc783"/><stop offset="1" stop-color="#70ded4"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="#080e17"/>
+<ellipse cx="327.0" cy="310.0" rx="258.0" ry="174.0" fill="url(#field)"/>
+<circle cx="330.0" cy="310.0" r="108.0" fill="url(#gate-glow)"/>
+<g fill="#70ded4" opacity=".18"><circle cx="63.0" cy="154.0" r="1.0"/><circle cx="145.2" cy="257.8" r="1.45"/><circle cx="227.4" cy="361.6" r="1.9"/><circle cx="309.6" cy="159.4" r="1.0"/><circle cx="391.8" cy="263.2" r="1.45"/><circle cx="474.0" cy="367.0" r="1.9"/><circle cx="94.2" cy="164.8" r="1.0"/><circle cx="176.4" cy="268.6" r="1.45"/><circle cx="258.6" cy="372.4" r="1.9"/><circle cx="340.8" cy="170.2" r="1.0"/><circle cx="423.0" cy="274.0" r="1.45"/><circle cx="505.2" cy="377.8" r="1.9"/><circle cx="125.4" cy="175.6" r="1.0"/><circle cx="207.6" cy="279.4" r="1.45"/><circle cx="289.8" cy="383.2" r="1.9"/><circle cx="372.0" cy="181.0" r="1.0"/><circle cx="454.2" cy="284.8" r="1.45"/><circle cx="74.4" cy="388.6" r="1.9"/><circle cx="156.6" cy="186.4" r="1.0"/><circle cx="238.8" cy="290.2" r="1.45"/><circle cx="321.0" cy="394.0" r="1.9"/><circle cx="403.2" cy="191.8" r="1.0"/><circle cx="485.4" cy="295.6" r="1.45"/><circle cx="105.6" cy="399.4" r="1.9"/><circle cx="187.8" cy="197.2" r="1.0"/><circle cx="270.0" cy="301.0" r="1.45"/><circle cx="352.2" cy="404.8" r="1.9"/><circle cx="434.4" cy="202.6" r="1.0"/><circle cx="516.6" cy="306.4" r="1.45"/><circle cx="136.8" cy="410.2" r="1.9"/><circle cx="219.0" cy="208.0" r="1.0"/><circle cx="301.2" cy="311.8" r="1.45"/><circle cx="383.4" cy="415.6" r="1.9"/><circle cx="465.6" cy="213.4" r="1.0"/><circle cx="85.8" cy="317.2" r="1.45"/><circle cx="168.0" cy="421.0" r="1.9"/></g>
+<path d="M43.2 310.0 C144.0 310.0 213.0 310.0 294.0 310.0" fill="none" stroke="#70ded4" stroke-width="1.2" opacity=".75"/>
+<path d="M366.0 310.0 C414.0 310.0 429.0 250.0 498.0 250.0" fill="none" stroke="url(#approved)" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M366.0 310.0 C411.0 310.0 426.0 409.0 477.0 409.0" fill="none" stroke="#d88070" stroke-width="1.5" stroke-dasharray="3.6 4.8" stroke-linecap="round"/>
+<circle cx="330.0" cy="310.0" r="54.6" fill="none" stroke="#efc783" stroke-width="7.2" opacity=".13" filter="url(#soft)"/>
+<circle cx="330.0" cy="310.0" r="40.2" fill="#10262b" stroke="#efc783" stroke-width="1.5"/>
+<circle cx="330.0" cy="310.0" r="31.2" fill="none" stroke="#efc783" stroke-opacity=".55" stroke-width="0.6"/>
+<path d="M315.0 310.0 l9.6 9.6 21.0 -22.8" fill="none" stroke="#efc783" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(498.0 250.0)" fill="none" stroke="#70ded4"><rect x="-21.0" y="-17.4" width="42.0" height="34.8" rx="2.4" fill="#10262b" stroke-width="1.2"/><path d="M-13.2 -6.0h26.4 M-13.2 0h18.0 M-13.2 6.0h22.8" stroke-width="1.2"/></g>
+<g transform="translate(477.0 409.0)" stroke="#d88070" stroke-width="1.8" stroke-linecap="round"><circle r="13.2" fill="#211d22"/><path d="M-4.8 -4.8l9.6 9.6m0 -9.6l-9.6 9.6"/></g>
+<g fill="#f4f0e6" font-family="Arial, sans-serif" font-size="19" letter-spacing="1.1"><text x="43.2" y="295.0">TASK</text><text x="330.0" y="376.0" text-anchor="middle">HUMAN GATE</text><text x="448" y="223.0" text-anchor="middle">DRAFT RECORD</text><text x="477.0" y="437.2" text-anchor="middle">SEND REFUSED</text></g>
+</svg>

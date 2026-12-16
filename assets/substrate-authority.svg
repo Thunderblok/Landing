@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="title desc">
+  <title id="title">Human approval gate</title><desc id="desc">A field-report request reaches a gold approval gate before the teal path can continue.</desc>
+  <defs><linearGradient id="ground" x2="1" y2="1"><stop stop-color="#123039"/><stop offset="1" stop-color="#080e17"/></linearGradient><radialGradient id="glow"><stop stop-color="#efc783" stop-opacity=".16"/><stop offset="1" stop-color="#efc783" stop-opacity="0"/></radialGradient></defs>
+  <rect width="520" height="340" fill="url(#ground)"/>
+  <circle cx="260" cy="170" r="155" fill="url(#glow)"/>
+  <path d="M54 170h150" fill="none" stroke="#b9d1cf" stroke-width="2"/><path d="M316 170h150" fill="none" stroke="#70ded4" stroke-width="3"/>
+  <circle cx="260" cy="170" r="57" fill="#2b251e" stroke="#efc783" stroke-width="4"/>
+  <path d="m239 170 15 15 30-34" fill="none" stroke="#efc783" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="70" cy="170" r="19" fill="#123039" stroke="#b9d1cf" stroke-width="2"/>
+  <text x="70" y="236" text-anchor="middle" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="18">Request</text>
+  <text x="260" y="260" text-anchor="middle" fill="#efc783" font-family="Arial,sans-serif" font-size="18">Approve</text>
+  <text x="445" y="236" text-anchor="middle" fill="#70ded4" font-family="Arial,sans-serif" font-size="18">Permitted</text>
+  <text x="28" y="42" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.6">AUTHORITY</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="A human approval boundary opens onto a governed workspace">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1825"/><stop offset="1" stop-color="#143d43"/></linearGradient><radialGradient id="light"><stop stop-color="#efc783" stop-opacity=".58"/><stop offset="1" stop-color="#efc783" stop-opacity="0"/></radialGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#153c40"/><stop offset="1" stop-color="#09141e"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="20"/></filter></defs>
+<rect width="900" height="620" fill="url(#sky)"/><path d="M0 620 355 325h190l355 295Z" fill="url(#floor)"/>
+<g fill="none" stroke="#70ded4" opacity=".26"><path d="M0 620 360 325M140 620 395 325M275 620 428 325M625 620 472 325M760 620 505 325M900 620 540 325"/><path d="M0 540h900M130 465h640M220 405h460M300 358h300"/></g>
+<ellipse cx="450" cy="306" rx="192" ry="250" fill="url(#light)" filter="url(#blur)"/>
+<path d="M320 400V128Q450 45 580 128v272" fill="none" stroke="#efc783" stroke-width="28" opacity=".2" filter="url(#blur)"/><path d="M320 400V128Q450 45 580 128v272" fill="none" stroke="#efc783" stroke-width="6"/><path d="M340 385V140Q450 76 560 140v245" fill="#0b2029" opacity=".75"/>
+<path d="M450 115v280" stroke="#f5d69d" stroke-width="2" opacity=".8"/><circle cx="450" cy="285" r="17" fill="#efc783"/><circle cx="450" cy="285" r="52" fill="none" stroke="#efc783" opacity=".35"/>
+<g fill="none" stroke="#70ded4" stroke-width="3" opacity=".8"><path d="M0 418Q145 395 319 285"/><path d="M0 472Q190 434 320 307"/><path d="M900 418Q755 395 581 285"/><path d="M900 472Q710 434 580 307"/></g>
+<g fill="#70ded4"><circle cx="160" cy="412" r="4"/><circle cx="215" cy="384" r="3"/><circle cx="740" cy="412" r="4"/><circle cx="685" cy="384" r="3"/></g>
+</svg>

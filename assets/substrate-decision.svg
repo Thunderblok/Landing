@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+<title id="title">A decision becomes a reviewable sample record</title>
+<desc id="desc">A proposed field-report draft reaches a human approval boundary. A teal route continues to a large sample record.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1"><stop stop-color="#102634"/><stop offset=".55" stop-color="#0b1721"/><stop offset="1" stop-color="#092329"/></linearGradient>
+  <linearGradient id="receipt" x2="0" y2="1"><stop stop-color="#fbf4e5"/><stop offset="1" stop-color="#dedccd"/></linearGradient>
+  <linearGradient id="route" x2="1" y2="0"><stop stop-color="#5dc4c4"/><stop offset="1" stop-color="#a0f4dc"/></linearGradient>
+  <filter id="gold-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="17"/></filter>
+  <filter id="teal-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+  <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".8" fill="#a5d5cf" opacity=".13"/></pattern>
+</defs>
+<rect width="1000" height="800" fill="url(#background)"/>
+<rect width="1000" height="800" fill="url(#grain)"/>
+<path d="M0 674 C160 520 225 482 402 430" fill="none" stroke="#3e7e87" stroke-width="1.5" opacity=".45"/>
+<path d="M35 716 C199 566 262 511 405 453" fill="none" stroke="#3e7e87" stroke-width="1.5" opacity=".27"/>
+<text x="70" y="106" fill="#e9d4a8" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">01 / PROPOSAL</text>
+<text x="70" y="166" fill="#f7f0df" font-family="Georgia,serif" font-size="42">Draft a field report</text>
+<text x="70" y="206" fill="#b8d6d2" font-family="Arial,sans-serif" font-size="21">Illustrative task, awaiting approval</text>
+<rect x="70" y="278" width="300" height="126" rx="8" fill="#163943" stroke="#6ed0ca" stroke-width="2"/>
+<text x="100" y="326" fill="#91ded2" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="3">AGENT DRAFT</text>
+<path d="M102 356h222" stroke="#9cc3bf" stroke-width="3" opacity=".52"/>
+<path d="M102 377h164" stroke="#9cc3bf" stroke-width="3" opacity=".36"/>
+<text x="69" y="628" fill="#9bb6b6" font-family="Arial,sans-serif" font-size="19">No live agent or customer data</text>
+<!-- The asymmetric gold boundary is the human decision point, not a second node network. -->
+<path d="M453 53 505 186 480 349 520 518 469 742" fill="none" stroke="#f0c175" stroke-width="27" opacity=".34" filter="url(#gold-glow)"/>
+<path d="M453 53 505 186 480 349 520 518 469 742" fill="none" stroke="#f0c175" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="488" cy="387" r="47" fill="#281f14" stroke="#f2cb88" stroke-width="4"/>
+<path d="m467 385 15 15 29-34" fill="none" stroke="#f6d69d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="779" fill="#e9d4a8" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3">HUMAN APPROVAL</text>
+<path d="M370 385 C423 385 447 385 488 387 S585 383 625 383" fill="none" stroke="#64d1ca" stroke-width="22" opacity=".3" filter="url(#teal-glow)"/>
+<path d="M370 385 C423 385 447 385 488 387 S585 383 625 383" fill="none" stroke="url(#route)" stroke-width="5" stroke-linecap="round"/>
+<path d="m610 372 18 11-18 11" fill="none" stroke="#a0f4dc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- The single oversized receipt is the visual payoff. All fields are explicitly examples. -->
+<rect x="623" y="113" width="325" height="568" rx="10" fill="#041015" opacity=".55" transform="translate(11 13)"/>
+<rect x="623" y="113" width="325" height="568" rx="10" fill="url(#receipt)" stroke="#ffe0a2" stroke-width="3"/>
+<rect x="623" y="113" width="325" height="81" rx="10" fill="#e5b86d"/>
+<path d="M623 186h325" stroke="#ad8650"/>
+<text x="652" y="160" fill="#152b2c" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">SAMPLE RECORD</text>
+<text x="652" y="274" fill="#18383d" font-family="Georgia,serif" font-size="71">R–03</text>
+<path d="M652 301h267" stroke="#a7b4a8" stroke-width="2"/>
+<text x="652" y="342" fill="#486164" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">DECISION</text>
+<text x="652" y="375" fill="#162f34" font-family="Arial,sans-serif" font-size="26">Approved scope</text>
+<path d="M652 402h267" stroke="#a7b4a8" stroke-width="2"/>
+<text x="652" y="441" fill="#486164" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">ACTION</text>
+<text x="652" y="474" fill="#162f34" font-family="Arial,sans-serif" font-size="26">Draft ready for review</text>
+<path d="M652 501h267" stroke="#a7b4a8" stroke-width="2"/>
+<text x="652" y="541" fill="#486164" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">EXTERNAL SEND</text>
+<text x="652" y="574" fill="#162f34" font-family="Arial,sans-serif" font-size="26">Refused</text>
+<path d="M652 600h267" stroke="#a7b4a8" stroke-width="2"/>
+<text x="652" y="640" fill="#31595b" font-family="Arial,sans-serif" font-size="18">Illustration · no runtime receipt</text>
+</svg>

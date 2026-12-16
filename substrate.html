@@ -1,98 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" class="oko-artwork">
+<html lang="en" class="oko-artwork oko-v3-secondary">
 <head>
 <script>(function(){try{var t=localStorage.getItem('oko-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Into the Thunderblock — OKO Holding</title>
-<meta name="description" content="A substrate that thinks. Descend into a Thunderblock and watch a burst propagate across the lattice — computation grown from local rules, seeded and fingerprinted so every result replays.">
-<meta name="theme-color" content="#050a14">
+<title>Approval path — OKO Holding Corporation</title>
+<meta name="description" content="An illustrated approval path from proposed task through local draft to reviewable sample record.">
+<link rel="canonical" href="https://okoholding.com/substrate.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://okoholding.com/substrate.html"><meta property="og:title" content="Approval path — OKO Holding Corporation"><meta property="og:description" content="An illustrated approval path from proposed task through local draft to reviewable sample record."><meta property="og:image" content="https://okoholding.com/assets/substrate-preview-r5.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Approval path: human approval and sample review record"><meta name="twitter:title" content="Approval path — OKO Holding Corporation"><meta name="twitter:description" content="An illustrated approval path from proposed task through local draft to reviewable sample record."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://okoholding.com/assets/substrate-preview-r5.png">
+<meta name="theme-color" content="#080e17">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<style>
-  :root{
-    --bg:#050a14; --bg2:#07101f; --ink:#eaf0f8;
-    --soft:#a8b3c4; --faint:#6b7789;
-    --gold:#c9a961; --gold-warm:#d4b876; --gold-glow:#e6c98b; --blue:#5b8cc7;
-    --serif:var(--font-serif, "Fraunces",Georgia,"Times New Roman",serif);
-    --sans:var(--font-sans, "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif);
-    --mono:var(--font-mono, "JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace);
-  }
-  *{box-sizing:border-box} html,body{margin:0}
-  body{background:var(--bg); color:var(--ink); font-family:var(--sans); -webkit-font-smoothing:antialiased; overflow-x:hidden}
-  h1,h2{font-family:var(--serif); font-weight:500; margin:0; letter-spacing:-.015em; line-height:1.04; text-wrap:balance; text-shadow:0 2px 34px rgba(3,6,12,.85), 0 0 3px rgba(3,6,12,.6)}
-  h1 em,h2 em{font-style:italic; color:var(--gold-warm)}
-  #stage{position:fixed; inset:0; z-index:0}
-  #scene{display:block; width:100%; height:100%}
-  /* cinematic vignette + grain over the canvas */
-  .vig{position:fixed; inset:0; z-index:1; pointer-events:none;
-    background:radial-gradient(120% 90% at 50% 42%, transparent 40%, rgba(3,6,12,.55) 78%, rgba(2,4,9,.9) 100%);}
-  .grain{position:fixed; inset:0; z-index:2; pointer-events:none; opacity:.05; mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
-  nav.legacy-sub-nav{position:fixed; top:0; left:0; right:0; z-index:30; display:flex; justify-content:space-between; align-items:center; padding:22px 40px}
-  .brand{font-family:var(--serif); font-size:1.3rem; display:flex; align-items:center; gap:11px; color:var(--ink); text-decoration:none; letter-spacing:.02em}
-  .brand .mk{width:22px;height:22px;display:block}
-  .back{font-family:var(--mono); font-size:.66rem; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); text-decoration:none; border:1px solid rgba(255,255,255,.14); padding:8px 13px; border-radius:100px; transition:.2s}
-  .back:hover{border-color:var(--gold); color:var(--gold)}
-  .prog{position:fixed; left:40px; bottom:26px; z-index:30; font-family:var(--mono); font-size:.62rem; letter-spacing:.2em; text-transform:uppercase; color:var(--faint)}
-  .prog b{color:var(--gold)}
-  .track{position:relative; z-index:10}
-  .panel{min-height:100vh; display:flex; align-items:center; pointer-events:none}
-  .panel .cap{max-width:460px; margin-left:8vw; pointer-events:auto; opacity:0; transform:translateY(28px); filter:blur(6px)}
-  .panel.on .cap{opacity:1; transform:none; filter:none; transition:opacity 1s cubic-bezier(.2,.8,.25,1), transform 1s cubic-bezier(.2,.8,.25,1), filter 1s ease}
-  .panel.right .cap{margin-left:auto; margin-right:8vw; text-align:right}
-  .panel.mid .cap{margin:0 auto; text-align:center}
-  @media(prefers-reduced-motion:reduce){.panel .cap{opacity:1;transform:none;filter:none}}
-  .eye{font-family:var(--mono); font-size:.66rem; letter-spacing:.24em; text-transform:uppercase; color:var(--gold); margin-bottom:18px; display:flex; align-items:center; gap:9px}
-  .panel.right .eye{justify-content:flex-end} .panel.mid .eye{justify-content:center}
-  .eye::before{content:""; width:22px; height:1px; background:var(--gold); opacity:.6}
-  .panel.right .eye::before{display:none} .panel.right .eye::after{content:""; width:22px; height:1px; background:var(--gold); opacity:.6}
-  h1{font-size:clamp(2.6rem,6.4vw,4.6rem)}
-  h2{font-size:clamp(2.2rem,5.4vw,3.7rem)}
-  .cap p{color:var(--soft); font-size:1.12rem; line-height:1.55; margin:18px 0 0; max-width:44ch; text-shadow:0 1px 20px rgba(3,6,12,.8)}
-  .panel.right .cap p{margin-left:auto} .panel.mid .cap p{margin-left:auto;margin-right:auto}
-  .chip{display:inline-block; margin-top:22px; font-family:var(--mono); font-size:.63rem; letter-spacing:.08em; color:var(--soft); border:1px solid rgba(255,255,255,.14); padding:8px 14px; border-radius:100px; background:rgba(255,255,255,.02)}
-  .chip.gold{color:var(--gold-glow); border-color:rgba(201,169,97,.4)}
-  .end{position:relative; z-index:10; text-align:center; padding:34vh 40px 22vh; background:linear-gradient(180deg,transparent, rgba(3,6,12,.6) 30%, var(--bg))}
-  .end h2{font-size:clamp(2.2rem,5.4vw,3.6rem)}
-  .end p{color:var(--soft); max-width:52ch; margin:20px auto 0; line-height:1.6}
-  .btnrow{display:flex; gap:14px; justify-content:center; margin-top:34px; flex-wrap:wrap}
-  .btn{font-family:var(--mono); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; padding:14px 24px; border-radius:100px; transition:.2s}
-  .btn.solid{background:linear-gradient(135deg,var(--gold),var(--gold-warm)); color:#160f04; font-weight:600; box-shadow:0 6px 26px rgba(201,169,97,.28)}
-  .btn.solid:hover{transform:translateY(-2px); box-shadow:0 10px 34px rgba(201,169,97,.45)}
-  .btn.ghost{color:var(--ink); border:1px solid rgba(255,255,255,.2)}
-  .btn.ghost:hover{border-color:var(--gold); color:var(--gold)}
-  /* Visible by DEFAULT and hidden on success. It used to be display:none,
-     revealed only by the module that draws the scene — so when that module
-     failed to load at all, nothing revealed it and the page was simply blank.
-     The text is written to stay true whether it is early or terminal. */
-  .fb{position:fixed;inset:0;z-index:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 28px;color:var(--faint);font-family:var(--mono);font-size:.8rem;line-height:1.7}
-</style>
-<script type="importmap">
-{ "imports": { "three": "./assets/vendor/three.module.js" } }
-</script>
-<link rel="preload" href="/assets/vendor/fonts/inter/Inter-roman.var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/vendor/fonts/inter/Inter-latin.var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/brand/oko-tokens.css">
 <link rel="stylesheet" href="assets/css/polish.css">
-<style>
-  /* Tokenized elevation stack wired from assets/css/polish.css */
-  .chip,
-  .back {
-    box-shadow: var(--elev-1);
-  }
-  .btn.solid {
-    box-shadow: var(--elev-2);
-  }
-  .btn.solid:hover,
-  .back:hover,
-  .chip:hover {
-    box-shadow: var(--elev-3);
-  }
-</style>
+<link rel="stylesheet" href="/assets/css/secondary-v3.css">
+<link rel="stylesheet" href="/assets/css/substrate-scene.css">
 </head>
 <body>
-<div id="stage"><canvas id="scene"></canvas><div class="fb" id="fb">rendering substrate…<br>if stuck, WebGL or scene assets failed.</div></div>
-<div class="vig" data-parallax data-speed="0.06"></div>
-<div class="grain"></div>
+<a class="oko-skip-link" href="#main-content">Skip to content</a>
 
 <nav class="oko-nav" aria-label="Primary navigation">
   <div class="oko-nav-inner">
@@ -101,16 +27,14 @@
       <span class="oko-nav-brand-word">OKO</span>
     </a>
     <ul class="oko-nav-links">
-      <li><a href="/product/">Product</a></li>
-      <li><a href="/platform/">Platform</a></li>
-      <li><a href="/docs/">Docs</a></li>
-      <li><a href="/security/">Security</a></li>
-      <li><a href="/pricing/">Pricing</a></li>
       <li><a href="/company/">Company</a></li>
+      <li><a href="/product/">ThunderBlock</a></li>
+      <li><a href="/platform/">Thunderline</a></li>
+      <li><a href="/observatory/">Sample workflow</a></li>
+      <li><a href="/investors/">Investors</a></li>
     </ul>
     <div class="oko-nav-actions">
-      <a href="https://thunderline.net/sign-in" class="oko-nav-signin">Sign in</a>
-      <a href="https://thunderline.net/blockstrap" class="oko-nav-cta hover-lift">Get a ThunderBlock</a>
+      <a href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request&amp;body=Task%3A%0AWho%20approves%20it%3A%0AWhat%20needs%20review%3A" class="oko-nav-cta">Email a beta task</a>
       <button class="oko-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="oko-mobile-drawer">
         <span class="oko-nav-toggle-bar" aria-hidden="true"></span>
       </button>
@@ -118,66 +42,129 @@
   </div>
   <div class="oko-mobile-drawer" id="oko-mobile-drawer" aria-hidden="true">
     <ul class="oko-mobile-drawer-links">
-      <li><a href="/product/">Product <span aria-hidden="true">→</span></a></li>
-      <li><a href="/platform/">Platform <span aria-hidden="true">→</span></a></li>
-      <li><a href="/docs/">Docs <span aria-hidden="true">→</span></a></li>
-      <li><a href="/security/">Security <span aria-hidden="true">→</span></a></li>
-      <li><a href="/pricing/">Pricing <span aria-hidden="true">→</span></a></li>
       <li><a href="/company/">Company <span aria-hidden="true">→</span></a></li>
-      <li><a href="/observatory/">Observatory <span aria-hidden="true">→</span></a></li>
+      <li><a href="/product/">ThunderBlock <span aria-hidden="true">→</span></a></li>
+      <li><a href="/platform/">Thunderline <span aria-hidden="true">→</span></a></li>
+      <li><a href="/security/">Security &amp; records <span aria-hidden="true">→</span></a></li>
       <li><a href="/investors/">Investors <span aria-hidden="true">→</span></a></li>
+      <li><a href="/observatory/">Sample workflow <span aria-hidden="true">→</span></a></li>
+      <li><a href="/docs/">Docs <span aria-hidden="true">→</span></a></li>
     </ul>
     <div class="oko-mobile-drawer-actions">
-      <a href="https://thunderline.net/sign-in" class="oko-nav-signin">Sign in</a>
-      <a href="https://thunderline.net/blockstrap" class="oko-nav-cta">Get a ThunderBlock</a>
+      <a href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request&amp;body=Task%3A%0AWho%20approves%20it%3A%0AWhat%20needs%20review%3A" class="oko-nav-cta">Email a beta task</a>
     </div>
   </div>
 </nav>
-<div class="prog"><b id="pv">the substrate</b> · scroll to descend</div>
-
-<div class="track">
-  <section class="panel mid" data-i="0"><div class="cap">
-    <div class="eye">SUBSTRATE VISUALIZATION · ARCHITECTURAL DEMO</div>
-    <h1>A substrate that <em>thinks.</em></h1>
-    <p>What you are looking at: an interactive 3D visualization of a single ThunderBlock workspace cell inside the Thunderline substrate. As you scroll, the outer policy shell opens to reveal the internal lattice where bounded agent actions execute, propagate, and seal into a byte-verifiable receipt.</p>
-    <span class="chip hover-lift">scroll to descend ↓</span>
-  </div></section>
-
-  <section class="panel" data-i="1"><div class="cap">
-    <div class="eye">Look closer</div>
-    <h2 class="fade-up">Every block is a <em>world.</em></h2>
-    <p>Past the shell, thousands of small machines fire inside.</p>
-  </div></section>
-
-  <section class="panel right" data-i="2"><div class="cap">
-    <div class="eye">The little machines</div>
-    <h2 class="fade-up">Thunderbits, <em>firing.</em></h2>
-    <p>Each bit obeys one local rule; bursts propagate tick-by-tick and coordination emerges.</p>
-    <span class="chip gold hover-lift">cell → bit → creature → world</span>
-  </div></section>
-
-  <section class="panel" data-i="3"><div class="cap">
-    <div class="eye">The substrate, thinking</div>
-    <h2 class="fade-up">A burst runs.<br>A receipt <em>seals.</em></h2>
-    <p>Deterministic local loops seed and fingerprint every burst for verifiable replay.</p>
-    <span class="chip hover-lift">seed 0x7d73 · sha256 bd21…e5b</span>
-  </div></section>
-
-  <section class="panel mid" data-i="4"><div class="cap">
-    <div class="eye">And back out</div>
-    <h2 class="fade-up">One block.<br>Then a <em>thousand.</em></h2>
-    <p>Compose sovereign blocks into governed intelligence.</p>
-  </div></section>
-</div>
-
-<section class="end">
-  <h2 class="fade-up">Millions of machines. One emergent mind.</h2>
-  <p class="fade-up">Every station inherits identity, memory, transport, planning, and law from first breath.</p>
-  <div class="btnrow fade-up">
-    <a class="btn solid hover-lift" href="/platform/">Explore the Platform →</a>
-    <a class="btn ghost hover-lift" href="/security/">Receipt Spine Architecture →</a>
+<main id="main-content">
+  <section class="panel overview" id="chapter-1" aria-labelledby="overview-title">
+    <div class="cap">
+      <p class="eye">ThunderBlock example · illustration only</p>
+      <h1 id="overview-title">Approval path.</h1>
+      <p>A person approves the task. The agent drafts within that scope. A sample record shows what is ready for review.</p>
+      <a class="journey-link" href="/observatory/#proof">Try the illustrated decision →</a>
+    </div>
+    <figure class="journey-poster">
+      <div class="poster-stage">
+        <svg class="route-scene" viewBox="0 0 640 390" role="img" aria-labelledby="route-title route-desc">
+          <title id="route-title">Authority, action, record</title>
+          <desc id="route-desc">An illustrated field-report request reaches a gold human approval gate. A teal route leads to a local draft and sample record. A coral external-send branch stops at the gate. Human review is pending.</desc>
+          <defs>
+            <linearGradient id="route-ground" x2="1" y2="1"><stop stop-color="#123039"/><stop offset="1" stop-color="#080e17"/></linearGradient>
+            <radialGradient id="gate-glow"><stop stop-color="#efc783" stop-opacity=".16"/><stop offset="1" stop-color="#efc783" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="640" height="390" fill="url(#route-ground)"/>
+          <circle cx="326" cy="189" r="145" fill="url(#gate-glow)"/>
+          <path d="M92 183H280" fill="none" stroke="#b9d1cf" stroke-width="2"/>
+          <path d="M368 183H532" fill="none" stroke="#70ded4" stroke-width="3"/>
+          <path d="M326 234V298H476" fill="none" stroke="#d88070" stroke-width="3" stroke-dasharray="8 8"/>
+          <circle cx="92" cy="183" r="25" fill="#123039" stroke="#b9d1cf" stroke-width="2"/>
+          <text x="92" y="190" text-anchor="middle" fill="#f4f0e6" font-size="18" font-weight="700">01</text>
+          <circle cx="326" cy="183" r="47" fill="#2b251e" stroke="#efc783" stroke-width="4"/>
+          <path d="m307 184 13 13 26-29" fill="none" stroke="#efc783" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="502" y="127" width="100" height="112" rx="4" fill="#ebe5d6" stroke="#70ded4" stroke-width="3"/>
+          <path d="M518 161h68m-68 16h53m-53 16h61" stroke="#527776" stroke-width="3"/>
+          <text x="552" y="216" text-anchor="middle" fill="#185956" font-size="17" font-weight="700">R–03</text>
+          <circle cx="477" cy="298" r="18" fill="#2f2022" stroke="#d88070" stroke-width="3"/>
+          <path d="m469 290 16 16m0-16-16 16" stroke="#d88070" stroke-width="3"/>
+          <g fill="#f4f0e6" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">
+            <text x="92" y="243">Request</text><text x="326" y="255">Approve</text><text x="552" y="264">Draft + record</text>
+          </g>
+          <text x="477" y="345" text-anchor="middle" fill="#efb4a8" font-family="Arial,sans-serif" font-size="16">Send refused</text>
+          <text x="30" y="46" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">AUTHORITY → ACTION → RECORD</text>
+        </svg>
+        <svg class="route-scene-mobile" viewBox="0 0 360 450" role="img" aria-labelledby="route-mobile-title route-mobile-desc">
+          <title id="route-mobile-title">Human approval branches to draft or refused send</title>
+          <desc id="route-mobile-desc">A requested field report passes through human approval. The teal approved route reaches a local draft and sample record. The coral external-send branch stops at the gate. Human review is pending.</desc>
+          <defs><linearGradient id="mobile-ground" x2="1" y2="1"><stop stop-color="#123039"/><stop offset="1" stop-color="#080e17"/></linearGradient><radialGradient id="mobile-glow"><stop stop-color="#efc783" stop-opacity=".16"/><stop offset="1" stop-color="#efc783" stop-opacity="0"/></radialGradient></defs>
+          <rect width="360" height="450" fill="url(#mobile-ground)"/>
+          <text x="24" y="34" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.2">AUTHORITY → ACTION → RECORD</text>
+          <text x="48" y="94" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="17">Request</text>
+          <path d="M130 89H180V162" fill="none" stroke="#b9d1cf" stroke-width="2"/>
+          <circle cx="180" cy="180" r="105" fill="url(#mobile-glow)"/>
+          <circle cx="180" cy="180" r="46" fill="#2b251e" stroke="#efc783" stroke-width="4"/>
+          <path d="m162 180 12 12 26-29" fill="none" stroke="#efc783" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="180" y="246" text-anchor="middle" fill="#efc783" font-family="Arial,sans-serif" font-size="18">Human approval</text>
+          <path d="M180 226V289H93V329" fill="none" stroke="#70ded4" stroke-width="3"/>
+          <path d="M180 226V289H267V329" fill="none" stroke="#d88070" stroke-width="3" stroke-dasharray="8 8"/>
+          <rect x="34" y="329" width="118" height="78" rx="4" fill="#ebe5d6" stroke="#70ded4" stroke-width="3"/>
+          <path d="M50 353h85m-85 13h65" stroke="#527776" stroke-width="3"/>
+          <text x="93" y="391" fill="#185956" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700">R–03</text>
+          <circle cx="267" cy="349" r="19" fill="#2f2022" stroke="#d88070" stroke-width="3"/>
+          <path d="m258 340 18 18m0-18-18 18" stroke="#d88070" stroke-width="3"/>
+          <text x="93" y="433" text-anchor="middle" fill="#70ded4" font-family="Arial,sans-serif" font-size="15">Draft + record</text>
+          <text x="267" y="391" text-anchor="middle" fill="#efb4a8" font-family="Arial,sans-serif" font-size="15">Send refused</text>
+        </svg>
+      </div>
+      <figcaption>Illustration only · no live system or customer data. The sample record awaits human review.</figcaption>
+    </figure>
+  </section>
+  <div class="track">
+    <section class="panel" id="chapter-2" aria-labelledby="authorize-title">
+      <div class="section-heading">
+        <p class="eye">The boundary</p>
+        <h2 id="authorize-title">Approved scope.</h2>
+        <p>The person permits a local field-report draft. An external send stays outside the task.</p>
+      </div>
+      <div class="beats">
+        <figure class="beat" id="set-authority">
+          <img src="/assets/substrate-authority.svg" width="520" height="340" loading="lazy" alt="A gold approval gate separates a requested task from a permitted local draft.">
+          <figcaption><h3>Set authority.</h3><p>Human approval defines what the agent may do before it starts.</p></figcaption>
+        </figure>
+        <figure class="beat" id="act-within-scope">
+          <img src="/assets/substrate-action.svg" width="520" height="340" loading="lazy" alt="A teal approved route reaches a local draft while a coral external-send route stops at the gate.">
+          <figcaption><h3>Keep the boundary.</h3><p>The approved path reaches the draft. The send branch stops.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="panel" id="chapter-3" aria-labelledby="review-title">
+      <div class="section-heading">
+        <p class="eye">The evidence</p>
+        <h2 id="review-title">Pending review.</h2>
+        <p>A person can inspect the requested scope and the sample result. Review is still pending.</p>
+      </div>
+      <div class="beats">
+        <figure class="beat" id="chapter-4">
+          <img src="/assets/substrate-record.svg" width="520" height="340" loading="lazy" alt="Illustrated record R-03 links approval, local draft, and refused external send.">
+          <figcaption><h3>Sample record.</h3><p>Approval A-01, task T-02, and sample record R-03 connect the decision to the illustrated outcome. <a href="/observatory/?stage=review#proof">Inspect the sample record →</a></p></figcaption>
+        </figure>
+        <figure class="beat" id="chapter-5">
+          <img src="/assets/substrate-review.svg" width="520" height="340" loading="lazy" alt="An illustrated record waits beside a human review marker.">
+          <figcaption><h3>Human review.</h3><p>The draft is ready to inspect; no completed review is claimed.</p></figcaption>
+        </figure>
+      </div>
+    </section>
   </div>
-</section>
+  <section class="end" id="scene-end">
+    <h2>Take a closer look.</h2>
+    <p>Explore the sample decision or email a beta task for discussion.</p>
+    <div class="btnrow">
+      <a class="btn solid" href="/observatory/#proof">Try the illustrated decision</a>
+      <a class="btn ghost" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request&amp;body=Task%3A%0AWho%20approves%20it%3A%0AWhat%20needs%20review%3A">Email a beta task</a>
+    </div>
+    <div class="email-fallback"><span>mo@okoholding.com</span><button type="button" data-copy-email="mo@okoholding.com">Copy email address</button><span class="copy-status" role="status"></span></div>
+    <nav class="end-return" aria-label="More about OKO"><a href="/security/#receipt-spine">How records work →</a><a href="/company/">About OKO →</a><a href="/investors/">Investor diligence →</a></nav>
+  </section>
+</main>
 
 <footer class="oko-footer">
   <div class="oko-footer-inner">
@@ -187,270 +174,81 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 88 88" aria-hidden="true"><defs><linearGradient id="oko-bolt-foot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFEB3B"/><stop offset="50%" stop-color="#FFC107"/><stop offset="100%" stop-color="#FF9800"/></linearGradient></defs><circle cx="17" cy="19" r="3.1" fill="#e6b477"/><circle cx="71" cy="19" r="3.1" fill="#e6b477"/><circle cx="17" cy="29" r="3.1" fill="#dc8f78"/><circle cx="71" cy="29" r="3.1" fill="#dc8f78"/><circle cx="17" cy="39" r="3.1" fill="#cc869b"/><circle cx="71" cy="39" r="3.1" fill="#cc869b"/><circle cx="17" cy="49" r="3.1" fill="#a291bd"/><circle cx="71" cy="49" r="3.1" fill="#a291bd"/><circle cx="17" cy="59" r="3.1" fill="#879ab9"/><circle cx="71" cy="59" r="3.1" fill="#879ab9"/><circle cx="17" cy="69" r="3.1" fill="#7eacaf"/><circle cx="71" cy="69" r="3.1" fill="#7eacaf"/><circle cx="44" cy="7" r="3.1" fill="#ead1a7"/><circle cx="44" cy="81" r="3.1" fill="#7eacaf"/><path d="M49 20 30 47h12l-4 22 21-30H46z" fill="url(#oko-bolt-foot)"/></svg>
           <span>OKO</span>
         </a>
-        <p class="oko-footer-summary">Thunderline turns every agent action into a byte-verifiable receipt your auditor can replay.</p>
         <p class="oko-footer-meta">OKO HOLDING CORPORATION · DELAWARE C-CORP · JUPITER, FL</p>
       </div>
       <div class="oko-footer-col">
-        <h5>Product &amp; Platform</h5>
+        <h2>Products</h2>
         <ul>
-          <li><a href="/product/">ThunderBlock (beta)</a></li>
-          <li><a href="/platform/">Thunderline Substrate</a></li>
-          <li><a href="/observatory/">Observatory Walkthrough</a></li>
-          <li><a href="/substrate.html">Substrate 3D Scene</a></li>
-          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/product/">ThunderBlock</a></li>
+          <li><a href="/platform/">Thunderline</a></li>
+          <li><a href="/observatory/">Sample workflow</a></li>
+          <li><a href="/substrate.html" aria-current="page">Approval path</a></li>
         </ul>
       </div>
       <div class="oko-footer-col">
-        <h5>Engineering &amp; Trust</h5>
+        <h2>Trust</h2>
         <ul>
-          <li><a href="/docs/">Documentation (10 Snippets)</a></li>
-          <li><a href="/security/">Security &amp; Receipt Spine</a></li>
-          <li><a href="/status/">System Status</a></li>
-          <li><a href="/changelog/">Changelog</a></li>
+          <li><a href="/security/">Security &amp; records</a></li>
+          <li><a href="/docs/">Documentation</a></li>
+          <li><a href="/status/">Status</a></li>
           <li><a href="https://github.com/Thunderblok/Landing" rel="noopener">GitHub (Site · Apache 2.0) ↗</a></li>
         </ul>
       </div>
       <div class="oko-footer-col">
-        <h5>Company</h5>
+        <h2>Company</h2>
         <ul>
-          <li><a href="/company/">About OKO</a></li>
-          <li><a href="/team/">Leadership Team</a></li>
-          <li><a href="/jobs/">Careers</a></li>
-          <li><a href="/investors/">Investor Materials</a></li>
-          <li><a href="mailto:mo@okoholding.com">mo@okoholding.com</a></li>
+          <li><a href="/company/">Company</a></li>
+          <li><a href="/investors/">Investors</a></li>
+          <li><a href="mailto:mo@okoholding.com">Contact</a></li>
         </ul>
       </div>
     </div>
     <div class="oko-footer-bottom">
       <div>© 2026 OKO Holding Corporation. All rights reserved.</div>
-      <div class="oko-footer-legal">Interactive Three.js visualization of a ThunderBlock cell and receipt seal ring. Conceptual architectural rendering, not live production telemetry.</div>
+      <div class="oko-footer-legal">Illustration only · no live system or customer data.</div>
     </div>
   </div>
 </footer>
 
-<script type="module">
-import * as THREE from "three";
-
-const canvas = document.getElementById('scene');
-const fallback = document.getElementById('fb');
-const showFallback = error => {
-  fallback.style.display='flex';
-  console.error('The substrate scene stopped before it could render.', error);
-};
-
-try{
-const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:false });
-renderer.setPixelRatio(Math.min(devicePixelRatio||1, 2));
-renderer.setClearColor(0x050a14, 1);
-renderer.outputColorSpace = THREE.SRGBColorSpace;
-
-const scene = new THREE.Scene();
-scene.fog = new THREE.FogExp2(0x050a14, 0.04);
-const camera = new THREE.PerspectiveCamera(46, innerWidth/innerHeight, 0.1, 120);
-camera.position.set(0, 0, 7.4);
-
-const world = new THREE.Group(); scene.add(world);
-const block = new THREE.Group(); world.add(block);
-
-const R = 1.62, DEPTH = 1.5;
-
-// ---------- hex-prism shell: dark glass with gold Fresnel rim ----------
-const prism = new THREE.CylinderGeometry(R, R, DEPTH, 6, 1);
-prism.rotateX(Math.PI/2);      // hex face toward camera
-prism.rotateZ(Math.PI/6);      // flat-top
-const shellMat = new THREE.ShaderMaterial({
-  transparent:true, depthWrite:false, side:THREE.DoubleSide,
-  uniforms:{ uShell:{value:1.0} },
-  vertexShader:`
-    varying vec3 vN; varying vec3 vV;
-    void main(){
-      vec4 wp = modelMatrix * vec4(position,1.0);
-      vN = normalize(mat3(modelMatrix) * normal);
-      vV = normalize(cameraPosition - wp.xyz);
-      gl_Position = projectionMatrix * viewMatrix * wp;
-    }`,
-  fragmentShader:`
-    varying vec3 vN; varying vec3 vV; uniform float uShell;
-    void main(){
-      float f = pow(1.0 - max(dot(normalize(vN), normalize(vV)), 0.0), 2.6);
-      vec3 base = vec3(0.015,0.03,0.06);
-      vec3 gold = vec3(0.82,0.64,0.32);
-      vec3 col = mix(base, gold, f);
-      float a = mix(0.015, 0.42, pow(f,1.5)) * uShell;
-      gl_FragColor = vec4(col, a);
-    }`
-});
-const shell = new THREE.Mesh(prism, shellMat); block.add(shell);
-
-// gold wireframe + a soft glow copy (fake bloom)
-const edgeGeo = new THREE.EdgesGeometry(prism);
-const edge = new THREE.LineSegments(edgeGeo, new THREE.LineBasicMaterial({ color:0xd4b876, transparent:true, opacity:0.95 }));
-block.add(edge);
-const edgeGlow = new THREE.LineSegments(edgeGeo, new THREE.LineBasicMaterial({ color:0xc9a961, transparent:true, opacity:0.35, blending:THREE.AdditiveBlending, depthWrite:false }));
-edgeGlow.scale.set(1.03,1.03,1.03); block.add(edgeGlow);
-
-// soft gold halo behind the block (atmosphere)
-const halo = new THREE.Sprite(new THREE.SpriteMaterial({ color:0xc9a961, transparent:true, opacity:0.0, blending:THREE.AdditiveBlending, depthWrite:false }));
-halo.scale.set(9,9,1); halo.position.z = -1.2; world.add(halo);
-
-// ---------- interior lattice of Thunderbits ----------
-const pts = [];
-const step = 0.115, rad = R*0.82;
-for(let x=-rad; x<=rad; x+=step)
-  for(let y=-rad; y<=rad; y+=step){
-    if(x*x + y*y > rad*rad) continue;
-    for(let z=-DEPTH*0.44; z<=DEPTH*0.44; z+=step){
-      pts.push(
-        x + (Math.random()-0.5)*0.05,
-        y + (Math.random()-0.5)*0.05,
-        z + (Math.random()-0.5)*0.05
-      );
-    }
-  }
-const N = pts.length/3;
-const pos = new Float32Array(pts);
-const jit = new Float32Array(N);
-for(let i=0;i<N;i++) jit[i]=Math.random();
-const lat = new THREE.BufferGeometry();
-lat.setAttribute('position', new THREE.BufferAttribute(pos,3));
-lat.setAttribute('aJit', new THREE.BufferAttribute(jit,1));
-const latMat = new THREE.ShaderMaterial({
-  transparent:true, depthWrite:false, blending:THREE.AdditiveBlending,
-  uniforms:{
-    uTime:{value:0}, uBurst:{value:0}, uOpacity:{value:0},
-    uScale:{value:innerHeight*renderer.getPixelRatio()},
-    uSeedA:{value:new THREE.Vector3(-rad*0.6,-rad*0.5, 0.0)},
-    uSeedB:{value:new THREE.Vector3( rad*0.6, rad*0.4, 0.0)},
-    uWaveA:{value:0}, uWaveB:{value:0}
-  },
-  vertexShader:`
-    attribute float aJit; uniform float uTime,uBurst,uScale,uWaveA,uWaveB;
-    uniform vec3 uSeedA,uSeedB; varying float vAct;
-    void main(){
-      float dA = distance(position, uSeedA);
-      float dB = distance(position, uSeedB);
-      float ringA = exp(-9.0*pow(dA - uWaveA, 2.0));
-      float ringB = exp(-9.0*pow(dB - uWaveB, 2.0));
-      float shimmer = 0.12*(0.5+0.5*sin(uTime*2.2 + aJit*40.0));
-      float act = clamp(max(ringA, ringB) + shimmer, 0.0, 1.0) * uBurst;
-      vAct = act;
-      vec4 mv = modelViewMatrix * vec4(position,1.0);
-      float sz = (2.0 + 9.5*act) * (uScale*0.0016 / max(0.1,-mv.z));
-      gl_PointSize = sz;
-      gl_Position = projectionMatrix * mv;
-    }`,
-  fragmentShader:`
-    precision mediump float; varying float vAct; uniform float uOpacity;
-    void main(){
-      vec2 c = gl_PointCoord-0.5; float d=length(c); if(d>0.5) discard;
-      float glow = smoothstep(0.5,0.14,d);
-      float core = smoothstep(0.26,0.0,d);
-      vec3 idle = vec3(0.24,0.36,0.58);
-      vec3 gold = vec3(0.88,0.68,0.34);
-      vec3 hot  = vec3(1.0,0.95,0.80);
-      vec3 col = mix(idle, gold, vAct);
-      col = mix(col, hot, core*vAct);
-      float a = (glow*0.3 + core*1.0) * uOpacity * (0.5 + 0.5*vAct);
-      gl_FragColor = vec4(col, a);
-    }`
-});
-const lattice = new THREE.Points(lat, latMat); block.add(lattice);
-
-// ---------- the seal ring ----------
-const sealGeo = new THREE.RingGeometry(R*0.9, R*1.0, 6, 1);
-const sealMat = new THREE.MeshBasicMaterial({ color:0xe6c98b, transparent:true, opacity:0, blending:THREE.AdditiveBlending, side:THREE.DoubleSide, depthWrite:false });
-const seal = new THREE.Mesh(sealGeo, sealMat); seal.rotation.z = Math.PI/6; block.add(seal);
-
-// ---------- ambient motes outside the block ----------
-const M = 380; const mp = new Float32Array(M*3);
-for(let i=0;i<M;i++){ mp[i*3]=(Math.random()-0.5)*22; mp[i*3+1]=(Math.random()-0.5)*14; mp[i*3+2]=-Math.random()*20-2; }
-const mg = new THREE.BufferGeometry(); mg.setAttribute('position', new THREE.BufferAttribute(mp,3));
-const motes = new THREE.Points(mg, new THREE.PointsMaterial({ color:0x5b8cc7, size:0.03, transparent:true, opacity:0.5, blending:THREE.AdditiveBlending, depthWrite:false }));
-world.add(motes);
-
-function resize(){ camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight); latMat.uniforms.uScale.value=innerHeight*renderer.getPixelRatio(); }
-resize(); addEventListener('resize', resize);
-
-// ---------- scroll + mouse ----------
-const clamp=(a,b,t)=>{ t=(t-a)/(b-a); return Math.max(0,Math.min(1,t)); };
-const smooth=(a,b,t)=>{ t=clamp(a,b,t); return t*t*(3-2*t); };
-const easeIO=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
-
-let p=0, mx=0, my=0, tmx=0, tmy=0;
-const pv=document.getElementById('pv');
-const labels=['the substrate','a thunderblock','the little machines','a receipt seals','one block · then a thousand'];
-const track=document.querySelector('.track');
-function onScroll(){ const max=track.offsetHeight - innerHeight; p=clamp(0,1, scrollY/Math.max(1,max)); }
-addEventListener('scroll', onScroll, {passive:true}); onScroll();
-addEventListener('pointermove', e=>{ tmx=(e.clientX/innerWidth-0.5); tmy=(e.clientY/innerHeight-0.5); });
-
-if('IntersectionObserver' in window){
-  const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on', e.isIntersecting)), {threshold:0.4});
-  document.querySelectorAll('.panel').forEach(el=>io.observe(el));
-} else document.querySelectorAll('.panel').forEach(el=>el.classList.add('on'));
-
-const clock=new THREE.Clock();
-let firstFrame=true;
-function loop(){
-  try{
-  const t=clock.getElapsedTime();
-  mx += (tmx-mx)*0.05; my += (tmy-my)*0.05;
-
-  const descend = smooth(0.08,0.58,p);
-  const pull    = smooth(0.72,0.96,p);
-  // stop just inside the shell so the whole firing lattice stays in frame
-  camera.position.z = 7.4 - easeIO(descend)*6.0 + pull*6.2;
-  camera.position.x = mx*0.7*(1.0-descend*0.6);
-  camera.position.y = -my*0.5*(1.0-descend*0.6);
-  camera.lookAt(0,0,0);
-
-  block.rotation.y = t*0.11 + p*0.5 + mx*0.25;
-  block.rotation.x = 0.1 + Math.sin(t*0.22)*0.03 - my*0.2;
-  world.rotation.z = Math.sin(t*0.05)*0.02;
-  motes.rotation.y = t*0.01;
-
-  // shell dissolves early, so the firing beat is clean lattice (not gold fog)
-  const dissolve = smooth(0.26,0.44,p);
-  shellMat.uniforms.uShell.value = (1.0 - dissolve) * (1.0 - pull*0.5) + pull*0.7;   // reforms to hero crystal
-  edge.material.opacity = 0.95*(1.0 - smooth(0.32,0.45,p)) + pull*0.95;
-  edgeGlow.material.opacity = 0.35*(1.0 - smooth(0.32,0.46,p)) + pull*0.35;
-  halo.material.opacity = 0.14*(1.0 - descend*0.92) + pull*0.12;   // atmosphere at hero, gone inside
-
-  // lattice: faint machines visible THROUGH the glass at rest, full burst once inside, dims on reform
-  latMat.uniforms.uTime.value = t;
-  latMat.uniforms.uOpacity.value = (0.18 + 0.82*smooth(0.22,0.44,p)) * (1.0 - pull*0.72);
-  // the seal: crisp gold hex ring rushes inward and snaps shut, with a lattice flash
-  const sealP = smooth(0.65,0.74,p) * (1.0 - smooth(0.80,0.9,p));
-  latMat.uniforms.uBurst.value = ((0.14 + 0.86*smooth(0.24,0.46,p)) + sealP*0.5) * (1.0 - pull*0.62);
-  const maxW = rad*2.2;
-  latMat.uniforms.uWaveA.value = (t*0.72) % maxW;
-  latMat.uniforms.uWaveB.value = (t*0.72 + maxW*0.5) % maxW;
-
-  sealMat.opacity = sealP;
-  seal.scale.setScalar(0.95 - sealP*0.55 + (0.5+0.5*Math.sin(t*4.0))*0.03);
-
-  pv.textContent = labels[Math.min(4, Math.floor(p*5+0.001))];
-  renderer.render(scene, camera);
-  if(firstFrame){ fallback.style.display='none'; firstFrame=false; }
-  requestAnimationFrame(loop);
-  }catch(error){ showFallback(error); }
-}
-loop();
-}catch(error){ showFallback(error); }
-</script>
-<script defer src="assets/vendor/gsap-3.x/gsap.min.js"></script>
-<script defer src="assets/vendor/gsap-3.x/ScrollTrigger.min.js"></script>
-<script defer src="assets/vendor/gsap-3.x/Flip.min.js"></script>
-<script defer src="assets/vendor/lenis-1.x/lenis.min.js"></script>
-<script defer src="assets/js/polish.js"></script>
 <script>
-  document.addEventListener('DOMContentLoaded', function () {
-    if (window.OKOPolish) {
-      window.OKOPolish.reveal('.fade-up');
-      window.OKOPolish.parallax('[data-parallax]', 0.06);
-      window.OKOPolish.hover('.hover-lift');
+  // The drawer stays keyboard-contained until it closes or the desktop layout returns.
+  (() => {
+    const nav = document.querySelector('.oko-nav');
+    const toggle = document.querySelector('.oko-nav-toggle');
+    const drawer = document.getElementById('oko-mobile-drawer');
+    const rest = [...document.body.children].filter(el => el !== nav);
+    const desktop = matchMedia('(min-width: 961px)');
+    const focusables = () => [...drawer.querySelectorAll('a,button,[tabindex]:not([tabindex="-1"])')].filter(el => el.getClientRects().length);
+    function close(restore = true) {
+      document.body.classList.remove('oko-nav-open');
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      toggle.setAttribute('aria-expanded', 'false');
+      rest.forEach(el => { el.inert = false; });
+      if (restore) toggle.focus();
     }
-  });
+    function open() {
+      document.body.classList.add('oko-nav-open');
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      toggle.setAttribute('aria-expanded', 'true');
+      rest.forEach(el => { el.inert = true; });
+      focusables()[0]?.focus();
+    }
+    toggle.addEventListener('click', () => toggle.getAttribute('aria-expanded') === 'true' ? close() : open());
+    drawer.addEventListener('click', e => { if (e.target.closest('a')) close(false); });
+    document.addEventListener('keydown', e => {
+      if (toggle.getAttribute('aria-expanded') !== 'true') return;
+      if (e.key === 'Escape') { e.preventDefault(); close(); }
+      if (e.key !== 'Tab') return;
+      const items = focusables();
+      if (!items.length) return;
+      if (e.shiftKey && document.activeElement === items[0]) { e.preventDefault(); items.at(-1).focus(); }
+      else if (!e.shiftKey && document.activeElement === items.at(-1)) { e.preventDefault(); items[0].focus(); }
+    });
+    desktop.addEventListener('change', e => { if (e.matches && toggle.getAttribute('aria-expanded') === 'true') close(); });
+  })();
 </script>
+<script defer src="/assets/js/copy-email.js"></script>
 </body>
 </html>

@@ -21,6 +21,15 @@
  */
 
 :root {
+  /* Shared illustration grammar for the portal, approval path, and samples. */
+  --oko-scene-ground: #080e17;
+  --oko-scene-field: #123039;
+  --oko-scene-route: #70ded4;
+  --oko-scene-authority: #efc783;
+  --oko-scene-blocked: #d88070;
+  --oko-scene-paper: #ebe5d6;
+  --oko-scene-line: 2px;
+  --oko-scene-corner: 2px;
   /* ---- LIGHT: thunderline.net YoRHa tan ------------------------------- */
   --oko-bg: #f0ece3;        /* yorha-cream                                 */
   --oko-bg-2: #e8e4d9;      /* yorha-parchment                             */
@@ -36,8 +45,13 @@
   --oko-bolt-2: #ffc107;
   --oko-bolt-3: #ff9800;
 
-  --oko-serif: Georgia, "Times New Roman", serif;
-  --oko-sans: Arial, Helvetica, sans-serif;
+  /* Shared editorial type: display for the story, sans for controls and diagrams. */
+  --oko-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --oko-sans: "Inter", Arial, Helvetica, sans-serif;
+  --oko-display-company: clamp(48px, 7vw, 108px);
+  --oko-display-workflow: clamp(48px, 7vw, 108px);
+  --oko-display-section: clamp(38px, 4.5vw, 64px);
+  --oko-corner: 4px;
   --oko-max: 1328px;
 
   color-scheme: light dark;

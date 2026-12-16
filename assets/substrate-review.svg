@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="title desc">
+  <title id="title">Record awaits review</title><desc id="desc">A warm paper record receives an approved teal route. A pending human review mark remains separate from the record.</desc>
+  <defs><linearGradient id="ground" x2="1" y2="1"><stop stop-color="#123039"/><stop offset="1" stop-color="#080e17"/></linearGradient><radialGradient id="glow"><stop stop-color="#70ded4" stop-opacity=".14"/><stop offset="1" stop-color="#70ded4" stop-opacity="0"/></radialGradient></defs>
+  <rect width="520" height="340" fill="url(#ground)"/>
+  <circle cx="250" cy="166" r="150" fill="url(#glow)"/>
+  <path d="M48 169h154" fill="none" stroke="#70ded4" stroke-width="3"/>
+  <rect x="202" y="55" width="145" height="224" rx="5" fill="#ebe5d6" stroke="#70ded4" stroke-width="3"/>
+  <text x="222" y="88" fill="#185956" font-family="Arial,sans-serif" font-size="17" font-weight="700">R–03</text>
+  <path d="M222 111h105m-105 20h92m-92 20h100m-100 20h76" stroke="#527776" stroke-width="4"/>
+  <rect x="222" y="193" width="105" height="40" rx="3" fill="#d6e9e4"/>
+  <text x="274" y="220" text-anchor="middle" fill="#185956" font-family="Arial,sans-serif" font-size="15" font-weight="700">PENDING</text>
+  <path d="M347 169h95" fill="none" stroke="#70ded4" stroke-width="2" stroke-dasharray="7 7"/>
+  <circle cx="449" cy="169" r="20" fill="#123039" stroke="#efc783" stroke-width="2"/>
+  <circle cx="449" cy="169" r="5" fill="#efc783"/>
+  <text x="449" y="236" text-anchor="middle" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="18">Review</text>
+  <text x="28" y="42" fill="#f4f0e6" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.6">RECORD</text>
+</svg>
