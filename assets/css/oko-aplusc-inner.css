@@ -1,0 +1,116 @@
+/* Direction A across the existing site: graphite introduction, light reading surface. */
+@font-face{font-family:"Instrument Sans";src:url("/assets/fonts/instrument-sans/InstrumentSans-latin.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("/assets/fonts/jetbrains-mono/JetBrainsMono-latin.woff2") format("woff2");font-style:normal;font-weight:100 800;font-display:swap}
+:root,
+:root.oko-dark,
+:root.oko-artwork,
+:root.oko-v3-secondary{
+  color-scheme:light;
+  --oko-bg:#f1f2f4;--oko-bg-2:#fff;--oko-ink:#15171a;--oko-muted:#5b6270;--oko-subtle:#5b6270;--oko-accent:#15171a;--oko-hair:#dfe2e7;
+  --bg:#f1f2f4;--bg2:#fff;--bg-elevated:#fff;--paper:#fff;--paper-ink:#15171a;--paper-muted:#5b6270;
+  --ink:#15171a;--ink-dim:#5b6270;--ink-faint:#5b6270;--muted:#5b6270;--subtle:#5b6270;--soft:#5b6270;--faint:#5b6270;
+  --gold:#15171a;--gold-warm:#15171a;--gold-glow:#15171a;--teal:#15171a;--signal:#15171a;--accent:#15171a;
+  --hair:#dfe2e7;--hairline:#dfe2e7;--rule:#dfe2e7;
+  --font-sans:"Instrument Sans",system-ui,sans-serif;--oko-sans:var(--font-sans);--sans:var(--font-sans);
+  --font-serif:var(--font-sans);--oko-serif:var(--font-sans);--serif:var(--font-sans);
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;--mono:var(--font-mono);
+}
+html.oko-dark,html.oko-artwork,html.oko-v3-secondary{background:#f1f2f4!important;color:#15171a!important}
+html :is(body,body.oko-page){font-family:var(--font-sans);background:#f1f2f4;color:#15171a}
+html.oko-artwork body{background:#f1f2f4!important;color:#15171a!important}
+html :is(h1,h2,h3,h4,h5,em){font-family:var(--font-sans);font-style:normal}
+html :is(a,button,input,summary,textarea,select):focus-visible{outline:3px solid #ad7100!important;outline-offset:3px}
+/* The navigation and first chapter retain A's dark grounding. */
+html :is(.oko-nav,.oko-nav.is-scrolled,body.oko-nav-open .oko-nav,.top,.nav){background:#1d1e21!important;color:#f3f3f1!important;border-bottom:1px solid #474950!important;backdrop-filter:none}
+html :is(.oko-nav,.top,.nav) :is(a,button,.oko-nav-brand,.brand,.oko-nav-signin,.oko-nav-links a,.nav-links a){color:#f3f3f1}
+html .oko-nav :is(.oko-nav-brand-word,.oko-nav-links a,.oko-nav-signin,.oko-nav-toggle){color:#f3f3f1!important}
+html :is(.oko-page-hero,.hero){background:#1d1e21!important;color:#f3f3f1!important;border-color:#474950!important;box-shadow:none!important}
+html :is(.oko-page-hero,.hero) :is(h1,h2,h3,p,em,.oko-lead,.hero-intro){color:#f3f3f1}
+html :is(.oko-page-hero,.hero) :is(.oko-lead,.hero-intro){color:#c5c8ce}
+html :is(.oko-page-hero,.hero) :is(.oko-eyebrow,.eyebrow){color:#c5c8ce}
+html :is(.oko-nav-cta,.oko-btn-gold,.btn.solid,.btn-nav-cta){background:#f2a516!important;border-color:#f2a516!important;color:#1d1400!important;box-shadow:none!important}
+html :is(.oko-nav-cta,.oko-btn-gold,.btn.solid,.btn-nav-cta):hover{background:#ffb72d!important;color:#1d1400!important}
+html :is(.oko-mobile-drawer,.nav-mobile-details){background:#26282c!important;color:#f3f3f1!important}
+html :is(.oko-mobile-drawer,.nav-mobile-details) a{color:#f3f3f1!important}
+/* Existing article and card structures remain; their surfaces now match A. */
+html :is(.oko-section,.oko-section--elevated,.product,.applications,.proof,.story,.company,.thesis,.end,.investor-packet-close){background:#f1f2f4!important;color:#15171a!important}
+html :is(.oko-section:nth-of-type(even),.oko-card,.stack-card,.app-card,.proof-card,.receipt-visual,.workspace,.deny,.investor-evidence-plate){background:#fff!important;color:#15171a!important;border-color:#dfe2e7!important;box-shadow:none!important}
+html :is(.oko-card,.stack-card,.app-card,.proof-card,.receipt-visual,.workspace,.deny,.investor-evidence-plate) :is(h1,h2,h3,h4,p,span,small,dt,dd,em){color:#15171a}
+html :is(.oko-section,.product,.applications,.proof,.story,.company,.thesis,.end,.investor-packet-close) :is(p,.oko-lead,.oko-kv-list,.notes,.section-head>p){color:#5b6270}
+html :is(.oko-section,.product,.applications,.proof,.story,.company,.thesis,.end,.investor-packet-close) :is(h1,h2,h3,h4,em,strong){color:#15171a}
+html :is(.oko-arrow-link,.text-link,.journey-link,.proof-link,.oko-footer a,a:not([class])){text-decoration-color:#959ba5;color:inherit}
+html :is(.oko-section,.product,.applications,.proof,.story,.company,.thesis,.end) :is(.oko-eyebrow,.eyebrow,.tiny,.chapter-rail,.art-meta,.proof-card-kicker){color:#5b6270}
+html :is(.oko-section,.product,.applications,.proof,.story,.company,.thesis,.end)>:is(.oko-container,.wrap){border-top:3px solid #15171a;padding-top:clamp(18px,2vw,28px)}
+html :is(.oko-chip--live,.oko-chip--beta,.pill,.status){color:#15171a!important;background:#eceef1!important;border-color:#dfe2e7!important}
+html :is(.oko-footer,.site-footer){background:#1d1e21!important;color:#c5c8ce!important;border-color:#474950!important}
+html :is(.oko-footer,.site-footer) :is(h5,p,a,.oko-footer-legal,.oko-footer-meta){color:#c5c8ce!important}
+html :is(.oko-footer,.site-footer) :is(.oko-footer-brand,.brand){color:#f3f3f1!important}
+html .oko-footer .oko-footer-col :is(h2,h5){color:#f3f3f1!important}
+html .oko-footer .oko-footer-bottom :is(div,span,p,a){color:#c5c8ce!important}
+html .oko-page-hero code{color:#f3f3f1!important;background:#2b2c2e!important}
+html .oko-page-hero :is(a:not(.oko-btn-gold),button,summary,dt,dd,small){color:#f3f3f1!important}
+html .oko-card :is(a,[style*="#8ee3de"]){color:#15171a!important}
+html .oko-docs-sidebar h2{font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#5b6270;margin:0 0 .85rem}
+/* The original artwork page keeps its scroll structure with neutral panels. */
+html.oko-artwork :is(#stage,.panel,.cap,.beat,.poster-stage){background-color:#f1f2f4;color:#15171a}
+html.oko-artwork :is(.panel .cap,.end){background:#fff!important;border-color:#dfe2e7!important;color:#15171a!important}
+html.oko-artwork :is(.panel .cap,.end) :is(h1,h2,p,a,small){color:#15171a}
+html.oko-artwork .panel:not(.overview) :is(.section-heading,.beat figcaption) :is(h2,h3,p,a){color:#15171a!important}
+html.oko-artwork .panel:not(.overview) .section-heading .eye{color:#5b6270!important}
+html.oko-artwork #scene-end .email-fallback span{color:#15171a!important}
+/* Observatory's interactive example keeps its controls and evidence legible. */
+html.oko-v3-secondary :is(.review-strip,.chapter-rail,.proof-disclosure){background:#e8eaed;color:#5b6270;border-color:#dfe2e7}
+html.oko-v3-secondary :is(.stack-map,.ws-left,.ws-top,.work-area,.step-panel,.proof){background:#fff;color:#15171a}
+html.oko-v3-secondary :is(.stack-map,.ws-left,.ws-top,.work-area,.step-panel) :is(h1,h2,h3,p,span){color:#15171a}
+html.oko-v3-secondary :is(.investor-questions,.investor-public-evidence,.investor-limits-section){background:#f1f2f4!important;color:#15171a!important}
+html.oko-v3-secondary :is(.investor-questions,.investor-public-evidence,.investor-limits-section) :is(h2,h3,p,dt,dd,a){color:#15171a!important}
+@media(max-width:960px){html :is(.oko-mobile-drawer,.nav-mobile-details) :is(a,span){color:#f3f3f1!important}}
+/* Keep the OKO mark single accent: graphite nodes, amber human bolt. */
+html :is(.oko-nav-brand,.oko-footer-brand,.brand,.top .brand) svg[viewBox="0 0 88 88"] circle{fill:#9da3ad}
+html :is(.oko-nav-brand,.oko-footer-brand,.brand,.top .brand) svg[viewBox="0 0 88 88"] path{fill:#f2a516}
+/* Neutral reading links stay distinct without introducing a second brand hue. */
+html :is(.oko-section,.oko-page-hero,.oko-footer,.product,.proof) a:not(.oko-btn-gold):not(.oko-nav-cta){text-decoration-thickness:1px;text-underline-offset:3px}
+/* Security's standalone stylesheet has its own page classes. */
+html.oko-artwork .sec-hero{background:#1d1e21;color:#f3f3f1;border-color:#474950}
+html.oko-artwork .sec-hero::before{display:none}
+html.oko-artwork .sec-hero :is(h1,h2,p,.subhead,.eyebrow){color:#f3f3f1}
+html.oko-artwork .sec-hero :is(.subhead,.eyebrow){color:#c5c8ce}
+html.oko-artwork .sec-hero .toc-nav a{color:#f3f3f1;border-color:#74777f}
+html.oko-artwork .sec-block{background:#f1f2f4;border-top:3px solid #15171a}
+html.oko-artwork .sec-block.alt{background:#fff}
+html.oko-artwork .sec-block :is(.section-label,.eyebrow,.field-table .fname){color:#5b6270}
+html.oko-artwork :is(.callout,.cap-card,.cls-card,.anneal-stat,.contact-block,.diagram-wrap){background:#fff;color:#15171a;border-color:#dfe2e7}
+html.oko-artwork :is(.callout,.cap-card,.cls-card,.anneal-stat,.contact-block,.diagram-wrap) :is(h1,h2,h3,h4,p,span){color:#15171a}
+html.oko-artwork :is(.field-table tbody td,.field-table thead th){color:#15171a;border-color:#dfe2e7}
+html.oko-artwork :not(pre)>code{overflow-wrap:anywhere;word-break:break-word}
+html.oko-artwork .top .nav-links a{color:#f3f3f1!important}
+html.oko-artwork .callout strong{color:#15171a!important}
+html.oko-artwork pre{background:#1d1e21!important;border-color:#474950!important}
+html.oko-artwork pre :is(code,span){color:#f3f3f1!important}
+html.oko-artwork .anneal-stat .count{color:#15171a!important}
+html.oko-artwork .badge-status{color:#15171a!important;background:#f1f2f4!important;border-color:#5b6270!important}
+html.oko-artwork .pgp-stub{color:#f3f3f1!important}
+html.oko-artwork footer :is(a,p,span,small,.footer-meta>div){color:#f3f3f1!important}
+/* The investor brief's inline art used the retired teal palette. */
+html.oko-v3-secondary :is(.investor-founder-artifact,.investor-evidence-plate,.plate-route,.investor-questions,.investor-public-evidence,.investor-packet-close,.diligence-progress){background:#fff!important;color:#15171a!important;border-color:#dfe2e7!important}
+html.oko-v3-secondary :is(.investor-founder-artifact,.investor-evidence-plate,.plate-route,.investor-questions,.investor-public-evidence,.investor-packet-close,.diligence-progress) :is(h1,h2,h3,p,pre,small,span,a,strong){color:#15171a!important}
+html.oko-v3-secondary .investor-pillars{border-color:#15171a}
+html.oko-v3-secondary .investor-pillars::before{background:#dfe2e7}
+html.oko-v3-secondary .investor-pillars li::before{background:#fff;border-color:#15171a;box-shadow:none}
+html.oko-v3-secondary .investor-founder-quote{border-color:#15171a}
+html.oko-v3-secondary .investor-founder-artifact pre{border-color:#dfe2e7}
+html.oko-v3-secondary #contact :is(p,small,span,button,a){color:#15171a!important}
+html.oko-v3-secondary .oko-page-hero .investor-email-fallback :is(span,button){color:#f3f3f1!important}
+html.oko-v3-secondary .investor-product-index .investor-feature-product{background:#fff!important;border-color:#dfe2e7!important}
+html.oko-v3-secondary .investor-product-index .investor-feature-product :is(strong,small,span){color:#15171a!important}
+html.oko-v3-secondary .plate-branch{background:#f1f2f4!important;border-color:#15171a!important}
+html.oko-v3-secondary .investor-evidence-plate figcaption{color:#15171a!important}
+/* Press assets remain readable on the light canvas. */
+html .press-primary-card{background:#fff!important;border-color:#dfe2e7!important}
+html .press-primary-card :is(h2,p,span,a:not(.oko-btn-gold)){color:#15171a!important}
+html .press-primary-card .meta{color:#5b6270!important}
+html .boilerplate-block{background:#fff!important;color:#15171a!important;border-color:#dfe2e7!important;font-family:var(--font-sans)!important}
+html .contact-card{background:#fff!important;color:#15171a!important;border-color:#dfe2e7!important}
+html .contact-card .email{color:#15171a!important}
+html .oko-footer-legal code{color:#f3f3f1!important}
+html .oko-card .oko-btn-ghost{background:#fff!important;color:#15171a!important;border-color:#5b6270!important}

@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" class="oko-dark" data-theme="dark">
+<html lang="en" class="oko-dark" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Press &amp; Brand Kit — OKO Holding Corporation</title>
-  <meta name="description" content="Press and brand assets for OKO Holding Corporation. Logos (SVG + PNG), Inter + Fraunces OFL fonts, colour palette, three-length boilerplate, founder bios, honest non-claims. One ZIP or individual files.">
+  <meta name="description" content="Press and brand assets for OKO Holding Corporation. Logos (SVG + PNG), Instrument Sans and JetBrains Mono OFL fonts, current palette, boilerplate, and product facts. One ZIP or individual files.">
   <link rel="canonical" href="https://okoholding.com/press/">
   <meta property="og:title" content="Press &amp; Brand Kit — OKO Holding Corporation">
   <meta property="og:description" content="Press and brand assets for OKO Holding Corporation. One ZIP or individual files. For editorial use.">
@@ -17,7 +17,7 @@
   <meta name="twitter:image" content="https://okoholding.com/assets/og-image.svg">
   <meta name="theme-color" content="#0b1117">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="preload" href="/assets/vendor/fonts/inter/Inter-roman.var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-sans/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/brand/oko-tokens.css">
   <link rel="stylesheet" href="/assets/css/polish.css">
   <style>
@@ -49,7 +49,7 @@
     .founder-mini-grid .oko-card { display: flex; flex-direction: column; gap: 0.8rem; }
     .founder-mini-grid svg.monogram { width: 64px; height: 64px; display: block; border-radius: 8px; }
     .founder-mini-grid .fname { font-family: var(--font-serif); font-weight: 500; font-size: 1.1rem; margin: 0; }
-    .founder-mini-grid .frole { font-family: ui-monospace, monospace; font-size: 0.72rem; color: var(--gold, #dfba89); letter-spacing: 0.1em; text-transform: uppercase; margin: 0.1rem 0 0.5rem; }
+    .founder-mini-grid .frole { font-family: ui-monospace, monospace; font-size: 0.72rem; color: #15171a; letter-spacing: 0.1em; text-transform: uppercase; margin: 0.1rem 0 0.5rem; }
     .founder-mini-grid .fbio { font-size: 0.86rem; color: var(--ink-dim, #b3b9bc); margin: 0; }
     .palette-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; margin-top: 1.25rem; }
     .swatch { border: 1px solid var(--hairline, rgba(224,230,231,0.17)); border-radius: 8px; padding: 0.75rem; display: flex; flex-direction: column; gap: 0.4rem; }
@@ -58,14 +58,14 @@
     .swatch .hex { font-family: ui-monospace, monospace; font-size: 0.78rem; color: var(--ink-faint, #8e989e); }
     .typography-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.25rem; }
     .typography-pair .tface { border: 1px solid var(--hairline, rgba(224,230,231,0.17)); border-radius: 8px; padding: 1.5rem; }
-    .typography-pair .sample-fraunces { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 2.2rem; line-height: 1; letter-spacing: -0.01em; margin: 0 0 0.4rem; }
-    .typography-pair .sample-inter { font-family: "Inter", -apple-system, sans-serif; font-weight: 500; font-size: 1.4rem; line-height: 1.25; letter-spacing: -0.005em; margin: 0 0 0.4rem; }
+    .typography-pair .sample-fraunces { font-family: "Instrument Sans", system-ui, sans-serif; font-weight: 500; font-size: 2.2rem; line-height: 1; letter-spacing: -0.01em; margin: 0 0 0.4rem; }
+    .typography-pair .sample-inter { font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 500; font-size: 1.4rem; line-height: 1.25; letter-spacing: -0.005em; margin: 0 0 0.4rem; }
     .typography-pair .tface .meta { font-family: ui-monospace, monospace; font-size: 0.78rem; color: var(--ink-faint, #8e989e); }
     .nonclaims-list { list-style: none; padding: 0; margin: 1.25rem 0 0; }
     .nonclaims-list li { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.5rem 0; font-size: 0.9rem; color: var(--ink-dim, #b3b9bc); line-height: 1.5; }
     .nonclaims-list li::before { content: "×"; font-family: ui-monospace, monospace; color: #c85050; font-weight: 700; flex-shrink: 0; margin-top: 0.05em; }
     .contact-card { background: var(--bg-elevated, #141b23); border: 1px solid var(--hairline, rgba(224,230,231,0.17)); border-radius: 8px; padding: 2rem 2.5rem; margin-top: 2rem; }
-    .contact-card .email { font-family: ui-monospace, monospace; font-size: 1.05rem; color: var(--gold, #dfba89); display: block; margin: 0.5rem 0 1rem; text-decoration: none; }
+    .contact-card .email { font-family: ui-monospace, monospace; font-size: 1.05rem; color: #15171a; display: block; margin: 0.5rem 0 1rem; text-decoration: none; }
     .contact-card .email:hover { color: var(--ink, #f4f0e7); }
     @media (max-width: 720px) {
       .press-primary-card { padding: 1.75rem; }
@@ -73,6 +73,7 @@
       .typography-pair { grid-template-columns: 1fr; }
     }
   </style>
+<link rel="stylesheet" href="/assets/css/oko-aplusc-inner.css">
 </head>
 <body class="oko-page">
   <a href="#main-content" class="oko-skip-link">Skip to content</a>
@@ -131,7 +132,7 @@
           <div style="flex: 1; min-width: 240px;">
             <p class="oko-eyebrow oko-eyebrow--mono" style="margin-bottom: 0.4rem;">DOWNLOAD</p>
             <h2 class="oko-h2">oko-press-kit.zip</h2>
-            <p style="margin: 0.4rem 0 0; color: var(--ink-dim, #b3b9bc);">28 files · ~1 MB · logos, fonts, palette, boilerplate, bios, fact-sheet.</p>
+            <p style="margin: 0.4rem 0 0; color: var(--ink-dim, #b3b9bc);">23 files · ~310 KB · logos, fonts, palette, boilerplate, bios, fact-sheet.</p>
             <p class="meta">sha256: <a href="/press/oko-press-kit.zip.sha256" style="color: inherit; text-decoration: underline;">published alongside</a></p>
           </div>
           <div class="cta-stack">
@@ -156,7 +157,7 @@
               <p class="oko-eyebrow oko-eyebrow--mono">LOGO · 01</p>
               <h3>Bolt mark (SVG)</h3>
               <span class="filename">oko-mark.svg</span>
-              <p>Primary mark. Source SVG with gradient. Scales to any size.</p>
+              <p>Primary mark. Source SVG with an amber bolt. Scales to any size.</p>
             </div>
             <a class="oko-arrow-link" href="/assets/brand/oko-mark.svg" download>Download SVG →</a>
           </div>
@@ -165,7 +166,7 @@
               <p class="oko-eyebrow oko-eyebrow--mono">LOGO · 02</p>
               <h3>Bolt mark (PNG, dark)</h3>
               <span class="filename">oko-mark-dark.png · 1024×1024</span>
-              <p>Rasterised on #0b1117 background. For dark-theme press layouts.</p>
+              <p>Rasterised on #1d1e21 background. For dark-theme press layouts.</p>
             </div>
             <a class="oko-arrow-link" href="/press/oko-press-kit.zip">Inside the ZIP →</a>
           </div>
@@ -174,7 +175,7 @@
               <p class="oko-eyebrow oko-eyebrow--mono">LOGO · 03</p>
               <h3>Bolt mark (PNG, light)</h3>
               <span class="filename">oko-mark-light.png · 1024×1024</span>
-              <p>Rasterised on #f4f0e7 background. For light-theme print and web layouts.</p>
+              <p>Rasterised on #f1f2f4 background. For light-theme print and web layouts.</p>
             </div>
             <a class="oko-arrow-link" href="/press/oko-press-kit.zip">Inside the ZIP →</a>
           </div>
@@ -183,7 +184,7 @@
               <p class="oko-eyebrow oko-eyebrow--mono">LOGO · 04</p>
               <h3>Wordmark (SVG)</h3>
               <span class="filename">oko-wordmark.svg</span>
-              <p>Typeset "OKO" wordmark in Fraunces with system-serif fallbacks.</p>
+              <p>Typeset "OKO" wordmark in Instrument Sans with system-sans fallbacks.</p>
             </div>
             <a class="oko-arrow-link" href="/press/oko-press-kit.zip">Inside the ZIP →</a>
           </div>
@@ -217,7 +218,7 @@
           <div class="oko-card hover-lift">
             <div>
               <p class="oko-eyebrow oko-eyebrow--mono">BRAND · 02</p>
-              <h3>Typography · Inter + Fraunces</h3>
+              <h3>Typography · Instrument Sans + JetBrains Mono</h3>
               <span class="filename">brand/fonts/*.woff2 + OFL</span>
               <p>Both faces ship under the SIL Open Font Licence 1.1. Bundled OFL.txt is authoritative.</p>
             </div>
@@ -239,7 +240,7 @@
           <h3 style="font-family: var(--font-sans); font-weight: 600; margin: 0;">Business desk</h3>
           <span class="size-badge">COMPANY · STRATEGY</span>
         </div>
-        <blockquote class="boilerplate-block">OKO Holding Corporation is a Delaware C-corporation headquartered in Jupiter, Florida. OKO is building Thunderline, an operating substrate designed to connect AI-agent workflows with scoped permissions, durable records, and human oversight. The company is pre-institutional and founded by Mo Perez.</blockquote>
+        <blockquote class="boilerplate-block">OKO Holding Corporation is a Delaware C-corporation headquartered in Jupiter, Florida. OKO is building Thunderline, an operating substrate designed to connect AI-agent workflows with scoped permissions, durable records, and human oversight. The company is pre-institutional and founded by the founder.</blockquote>
 
         <div class="boilerplate-head">
           <h3 style="font-family: var(--font-sans); font-weight: 600; margin: 0;">Technology desk</h3>
@@ -251,21 +252,21 @@
           <h3 style="font-family: var(--font-sans); font-weight: 600; margin: 0;">People desk</h3>
           <span class="size-badge">FOUNDERS · ORIGIN</span>
         </div>
-        <blockquote class="boilerplate-block">OKO Holding Corporation was founded by Mo Perez (U.S. Army veteran and systems builder). The company is pre-institutional and headquartered in Jupiter, Florida.</blockquote>
+        <blockquote class="boilerplate-block">OKO Holding Corporation was founded by a U.S. Army veteran and systems builder. The company is pre-institutional and headquartered in Jupiter, Florida.</blockquote>
       </div>
     </section>
 
     <section class="oko-section">
       <div class="oko-container">
         <p class="oko-eyebrow oko-eyebrow--teal">FOUNDERS</p>
-        <h2 class="oko-h2">Named roster.</h2>
+        <h2 class="oko-h2">Founder profile.</h2>
         <p style="color: var(--ink-dim, #b3b9bc); max-width: 600px;">One founder. Bio matches <a href="/team/">/team</a> verbatim. Monogram placeholders shown; studio portrait photography pending.</p>
 
         <div class="founder-mini-grid">
           <div class="oko-card">
-            <svg class="monogram" viewBox="0 0 72 72" aria-label="MP monogram placeholder for Mo Perez"><rect width="72" height="72" rx="8" fill="#0b1117" stroke="#dfba89" stroke-width="1.5"/><text x="36" y="42" text-anchor="middle" fill="#dfba89" font-family="Georgia, serif" font-size="22" font-weight="600">MP</text><text x="36" y="61" text-anchor="middle" fill="#8e989e" font-family="monospace" font-size="6.5" letter-spacing="0.8">PHOTO COMING</text></svg>
+            <svg class="monogram" viewBox="0 0 72 72" aria-label="MP monogram placeholder for the founder"><rect width="72" height="72" rx="8" fill="#1d1e21" stroke="#c5c8ce" stroke-width="1.5"/><text x="36" y="42" text-anchor="middle" fill="#c5c8ce" font-family="Georgia, serif" font-size="22" font-weight="600">MP</text><text x="36" y="61" text-anchor="middle" fill="#a9adb5" font-family="monospace" font-size="6.5" letter-spacing="0.8">PHOTO COMING</text></svg>
             <div>
-              <p class="fname">Mo Perez</p>
+              <p class="fname">Founder</p>
               <p class="frole">Founder</p>
               <p class="fbio">U.S. Army veteran and systems builder working on OKO's vision, product doctrine, governance architecture, and company strategy.</p>
             </div>
@@ -282,20 +283,20 @@
         <p style="color: var(--ink-dim, #b3b9bc); max-width: 600px;">Full palette and font files in the ZIP. Below is the primary set.</p>
 
         <div class="palette-grid">
-          <div class="swatch"><div class="chip" style="background:#dfba89;"></div><div class="name">OKO Gold</div><div class="hex">#dfba89</div></div>
-          <div class="swatch"><div class="chip" style="background:#2d8a86;"></div><div class="name">OKO Teal</div><div class="hex">#2d8a86</div></div>
-          <div class="swatch"><div class="chip" style="background:#0b1117;"></div><div class="name">Ground</div><div class="hex">#0b1117</div></div>
-          <div class="swatch"><div class="chip" style="background:#f4f0e7;"></div><div class="name">Ink (on dark)</div><div class="hex">#f4f0e7</div></div>
+          <div class="swatch"><div class="chip" style="background:#f2a516;"></div><div class="name">Decision amber</div><div class="hex">#f2a516</div></div>
+          <div class="swatch"><div class="chip" style="background:#1d1e21;"></div><div class="name">Graphite hero</div><div class="hex">#1d1e21</div></div>
+          <div class="swatch"><div class="chip" style="background:#f1f2f4;"></div><div class="name">Canvas</div><div class="hex">#f1f2f4</div></div>
+          <div class="swatch"><div class="chip" style="background:#15171a;"></div><div class="name">Ink</div><div class="hex">#15171a</div></div>
         </div>
 
         <div class="typography-pair">
           <div class="tface">
-            <p class="sample-fraunces">Fraunces · display serif</p>
-            <p class="meta">Variable axes: SOFT · WONK · opsz · wght · italic. SIL OFL 1.1. For headlines, section titles, display quotes.</p>
+            <p class="sample-fraunces">Instrument Sans · display and body</p>
+            <p class="meta">Variable axes: wght and wdth. SIL OFL 1.1. For headings, body text, and controls.</p>
           </div>
           <div class="tface">
-            <p class="sample-inter">Inter · UI sans</p>
-            <p class="meta">Variable axis: wght (roman). SIL OFL 1.1. For body text, UI controls, metadata.</p>
+            <p class="sample-inter">JetBrains Mono · data</p>
+            <p class="meta">Variable axis: wght. SIL OFL 1.1. For times, tiers, hashes, and receipt IDs.</p>
           </div>
         </div>
       </div>
@@ -330,14 +331,14 @@
           <p style="margin: 0; color: var(--ink-dim, #b3b9bc); font-size: 0.9rem;">PRESS CONTACT</p>
           <a href="mailto:press@okoholding.com?subject=OKO%20Press%20Enquiry" class="email">press@okoholding.com</a>
           <p style="margin: 0; font-size: 0.9rem; color: var(--ink-dim, #b3b9bc);">
-            Routes to Mo Perez during the pre-institutional stage. Response within 2 business days.
+            Routes to the founder during the pre-institutional stage. Response within 2 business days.
             For technical verification before publication, point your editor at <a href="/security/">/security</a>.
             PGP key available on request.
           </p>
         </div>
 
         <p style="margin-top: 1.5rem; font-size: 0.82rem; color: var(--ink-faint, #8e989e);">
-          Last reviewed: 2026-10-16 · Press kit version: <code style="font-family: ui-monospace, monospace; background: rgba(223,186,137,0.09); padding: 0.1em 0.4em; border-radius: 3px; color: var(--gold, #dfba89);">d1a74e1</code>
+          Last reviewed: 2026-12-15 · Press kit version: <code style="font-family: ui-monospace, monospace; background: #eceef1; padding: 0.1em 0.4em; border-radius: 3px; color: #15171a;">A + C</code>
         </p>
       </div>
     </section>
@@ -355,7 +356,7 @@
           <p class="oko-footer-meta">OKO HOLDING CORPORATION · DELAWARE C-CORP · JUPITER, FL</p>
         </div>
         <div class="oko-footer-col">
-          <h5>Product &amp; Platform</h5>
+          <h2>Product &amp; Platform</h2>
           <ul>
             <li><a href="/product/">ThunderBlock (beta)</a></li>
             <li><a href="/platform/">Thunderline Substrate</a></li>
@@ -364,7 +365,7 @@
           </ul>
         </div>
         <div class="oko-footer-col">
-          <h5>Engineering &amp; Trust</h5>
+          <h2>Engineering &amp; Trust</h2>
           <ul>
             <li><a href="/docs/">Documentation</a></li>
             <li><a href="/security/">Security &amp; Receipt Spine</a></li>
@@ -373,7 +374,7 @@
           </ul>
         </div>
         <div class="oko-footer-col">
-          <h5>Company</h5>
+          <h2>Company</h2>
           <ul>
             <li><a href="/company/">About OKO</a></li>
             <li><a href="/team/">Leadership Team</a></li>

@@ -35,11 +35,11 @@ fi
 
 if [[ -n "${CMD}" ]]; then
   SVG="${SRC}/logos/oko-mark.svg"
-  # On dark #0b1117.
-  "${CMD}" -background '#0b1117' -density 384 "${SVG}" -resize 1024x1024 \
+  # On graphite #1d1e21.
+  "${CMD}" -background '#1d1e21' -density 384 "${SVG}" -resize 1024x1024 \
     "${STAGE}/logos/oko-mark-dark.png"
-  # On light #f4f0e7.
-  "${CMD}" -background '#f4f0e7' -density 384 "${SVG}" -resize 1024x1024 \
+  # On light #f1f2f4.
+  "${CMD}" -background '#f1f2f4' -density 384 "${SVG}" -resize 1024x1024 \
     "${STAGE}/logos/oko-mark-light.png"
 else
   cat > "${STAGE}/logos/PNG-NOT-GENERATED.txt" <<'EOF'
@@ -48,8 +48,8 @@ nor `convert` (ImageMagick 6) was available on the build host.
 
 To generate them manually:
 
-  magick -background '#0b1117' -density 384 oko-mark.svg -resize 1024x1024 oko-mark-dark.png
-  magick -background '#f4f0e7' -density 384 oko-mark.svg -resize 1024x1024 oko-mark-light.png
+  magick -background '#1d1e21' -density 384 oko-mark.svg -resize 1024x1024 oko-mark-dark.png
+  magick -background '#f1f2f4' -density 384 oko-mark.svg -resize 1024x1024 oko-mark-light.png
 
 Then re-run this build script. The SVG source is authoritative.
 EOF

@@ -1,4 +1,4 @@
-# Mo Perez
+# Founder
 
 **Role:** Founder, OKO Holding Corporation
 **Location:** Jupiter, Florida

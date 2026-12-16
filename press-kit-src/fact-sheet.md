@@ -1,6 +1,6 @@
 # OKO Holding Corporation — Fact Sheet
 
-**Last reviewed:** 2026-10-16
+**Last reviewed:** 2026-12-15
 
 ## Company
 
@@ -9,7 +9,7 @@
 | Legal name | OKO Holding Corporation |
 | Entity type | Delaware C-corporation |
 | Headquarters | Jupiter, Florida, USA |
-| Founder | Mo Perez |
+| Ownership | Founder-led |
 | Stage | Pre-institutional. By-request investor profile at `/investors`. |
 | Website | https://okoholding.com |
 
@@ -19,9 +19,8 @@
 |---|---|---|
 | Thunderline | Governed operating substrate for human-agent teams | Research substrate |
 | ThunderBlock | Managed workspace / hive on the Thunderline substrate | Beta |
-| Prism | Live operator surface over governed agent actions | Live operator surface |
-| ACORN | Reference application proving the stack | Reference application |
-| IVAR | Vision-analysis application (field operations and CD intake) | Design-partner stage |
+| Prism | Operator-view wireframe | Concept preview |
+| ACORN | Application wireframe | Concept preview |
 
 **Not products:** Cerebros (ML runtime), DORIS (governed business ops), ATLAS (research). All labelled `research` or `early development` on `/product` and `/platform`.
 
@@ -46,4 +45,4 @@ Thunderline is designed to put every consequential agent action through a 4-tier
 
 ## Press contact
 
-press@okoholding.com — routes to Mo Perez pre-institutional. 2 business-day response target. PGP available on request.
+press@okoholding.com — routes to the founder pre-institutional. 2 business-day response target. PGP available on request.

@@ -1,98 +1,211 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080e17">
-<title>AI you can direct. | OKO Holding Corporation</title>
-<meta name="description" content="OKO stewards Thunderline agent controls and ThunderBlock, a beta workspace for approved AI tasks. See an illustrated field-report decision.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents that ask before they act. | OKO Holding Corporation</title>
 <link rel="canonical" href="https://okoholding.com/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://okoholding.com/"><meta property="og:title" content="AI you can direct. | OKO Holding Corporation"><meta property="og:description" content="OKO stewards Thunderline agent controls and ThunderBlock, a beta workspace for approved AI tasks."><meta property="og:image" content="https://okoholding.com/assets/og-image.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="OKO: AI you can direct">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI you can direct. | OKO Holding Corporation"><meta name="twitter:description" content="OKO stewards Thunderline agent controls and ThunderBlock, a beta workspace for approved AI tasks."><meta name="twitter:image" content="https://okoholding.com/assets/og-image.png">
-<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="preload" href="/assets/vendor/fonts/fraunces/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/css/site-v3.css"><script defer src="/assets/js/site-v3.js"></script><script defer src="/assets/js/copy-email.js"></script>
+<meta name="theme-color" content="#1D1E21">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta name="description" content="ThunderBlock is a beta workspace where you give an AI agent a task, approve what it may touch, and get a sealed receipt for every action.">
+<link rel="preload" href="/assets/fonts/instrument-sans/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/home-aplusc.css">
+<script defer src="/assets/js/home-aplusc.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="top"><nav class="nav-shell wrap" aria-label="Main navigation"><a class="brand" href="/" aria-label="OKO Holding Corporation home" aria-current="page"><img src="/assets/brand/oko-mark.svg" width="36" height="36" alt=""><span>OKO</span></a><button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button><div class="site-links" id="site-links"><a href="/company/">Company</a><a href="/#products">Products</a><a href="/observatory/">Sample workflow</a><a href="/investors/">Investors</a><a class="nav-cta" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request&amp;body=Task%3A%0D%0AWho%20approves%20it%3A%0D%0AWhat%20needs%20review%3A">Email a beta task</a></div></nav></header>
-<main id="main">
-<section class="hero" aria-labelledby="hero-title">
-  <div class="hero-grid" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="signal-dot"></span> OKO HOLDING CORPORATION <span class="eyebrow-rule"></span> JUPITER, FLORIDA</p>
-      <h1 id="hero-title">AI you can <em>direct.</em></h1>
-      <p class="hero-line">Give an AI assistant a bounded task, require human approval, and review what it did.</p>
-      <p class="hero-relationship">Start with a field-report draft; keep external send outside the approved scope.</p>
-      <div class="hero-actions"><a class="button button-gold" href="/observatory/#proof">Try the illustrated decision</a><a class="hero-email-link" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request&amp;body=Task%3A%0D%0AWho%20approves%20it%3A%0D%0AWhat%20needs%20review%3A">Email a beta task</a></div><p class="hero-action-note">Opens email with task, approver, and review prompts.</p>
-    </div>
-    <figure class="hero-art" aria-label="Agents pass a gate and form linked records">
-      <div class="scene-frame" id="scene-frame">
-        <picture class="hero-poster"><source media="(max-width: 480px)" srcset="/assets/hero-mobile-r6.svg"><img src="/assets/hero-fallback.svg" width="1000" height="800" alt=""></picture>
-        <canvas id="substrate-canvas" aria-hidden="true"></canvas>
-        <span class="scene-preview" aria-hidden="true"></span>
-        <span class="scene-cue" aria-hidden="true">Click or tap to trace a decision</span>
-        <button id="activate-scene" class="scene-activate" type="button" aria-describedby="scene-status" hidden><span class="scene-icon" aria-hidden="true">▷</span><span class="scene-control-label">Trace a decision</span></button>
-      </div>
-      <figcaption class="scene-legend"><span><a href="/observatory/#proof">Sample workflow</a></span><span class="scene-status" id="scene-status" role="status">Illustration only · no live system or customer data.</span></figcaption>
-    </figure>
-
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="OKO Holding Corporation home"><img src="/assets/brand/oko-mark.svg" alt="" width="26" height="26">OKO</a>
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#platform">Platform</a></li>
+      <li><a href="#status">Status</a></li>
+      <li><a href="/investors/">Investors</a></li><li><a href="/docs/">Docs</a></li>
+    </ul>
+    <a class="cta-s" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a task</a>
+    <details class="mobile-menu"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="#how">How it works</a><a href="#platform">Platform</a><a href="/docs/">Docs</a><a href="/changelog/">Changelog</a><a href="/press/">Press</a><a href="/investors/">Investors</a><a href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a task</a></nav></details>
   </div>
-</section>
-<section class="story story-products" id="products" aria-labelledby="products-title"><div class="wrap"><div class="story-index"><span>Products</span><span class="index-line"></span></div><div class="section-head"><div><h2 id="products-title">Two products.</h2></div><p class="story-line">Thunderline sets the rules. ThunderBlock lets people assign and review beta tasks under those rules.</p></div><div class="product-grid">
-  <a class="product-card platform-card" href="/platform/">
-    <span class="product-copy"><strong>Thunderline</strong><span class="product-desc">Set what AI agents may do and when a person must approve.</span><span class="product-bottom"><span class="status">AGENT CONTROLS</span><span aria-hidden="true">↗</span></span></span>
-    <img class="product-art" src="/assets/home-thunderline.svg" alt="" width="320" height="210" loading="lazy">
-  </a>
-  <a class="product-card feature-card" href="/product/">
-    <span class="product-copy"><strong>ThunderBlock</strong><span class="product-desc">Assign a task, approve its scope, and review the result.</span><span class="product-bottom"><span class="status beta">BETA WORKSPACE</span><span aria-hidden="true">↗</span></span></span>
-    <img class="product-art" src="/assets/home-thunderblock.svg" alt="" width="320" height="210" loading="lazy">
-  </a>
-  <div class="reference-cards">
-    <p class="reference-label">Concept previews</p>
-    <a class="product-card" href="/product/#prism"><strong>Prism</strong><span class="product-desc">Inspect the operator-view wireframe</span><span class="product-bottom"><span class="status live">WIREFRAME</span><span aria-hidden="true">↗</span></span></a>
-    <a class="product-card" href="/product/#acorn-demo"><strong>ACORN</strong><span class="product-desc">Inspect the ACORN wireframe</span><span class="product-bottom"><span class="status live">WIREFRAME</span><span aria-hidden="true">↗</span></span></a>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Agents that ask before they act.</h1>
+      <p class="sub"><b>ThunderBlock</b> is a beta workspace. Give an AI agent a task, approve exactly what it may touch, and get a sealed receipt for every action, including the ones it was refused.</p>
+      <div class="actions">
+        <a class="btn btn-owner" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a beta task</a>
+        <a class="btn btn-ghost" href="#how">See how a task runs</a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="window" id="product-window" role="img" aria-label="Illustration of the ThunderBlock beta: a person approves the scope, an agent reads site notes and drafts a field report, an email to the client is refused, and a receipt records the refusal.">
+        <aside class="side" aria-hidden="true">
+          <div class="ws"><i>F</i>Field team</div>
+          <nav><a class="on">Tasks</a><a>Approvals <span class="count">1</span></a><a>Receipts</a><a>Agents</a></nav>
+          <h4>This week</h4>
+          <div class="t on"><span class="dot d-run"></span>Weekly field report</div>
+          <div class="t"><span class="dot d-wait"></span>Draft parts order</div>
+          <div class="t"><span class="dot d-ok"></span>Sort site photos</div>
+        </aside>
+        <div class="main" aria-hidden="true">
+          <div class="th"><h3>Weekly field report</h3><span class="pill p-run">Running</span></div>
+          <p class="meta">Report agent, assigned by you</p>
+          <div class="scope">
+            <div class="scope-h"><b>Scope approved by you, 9:02</b><span>Version 1</span></div>
+            <div class="scope-b">
+              <div class="may"><span class="ui-label">May do</span><ul><li>Read this week’s site notes</li><li>Write a draft in this block</li></ul></div>
+              <div class="ask"><span class="ui-label">Needs you first</span><ul><li>Send anything outside the block</li></ul></div>
+            </div>
+          </div>
+          <div class="log">
+            <span class="ui-label">Run</span>
+            <div class="row"><time>9:03</time><div>Read 14 site notes<span class="tier">read</span></div><span class="badge b-ok">Allowed</span></div>
+            <div class="row"><time>9:05</time><div>Wrote draft "Field report, week 50"<span class="tier">mutate</span></div><span class="badge b-ok">Allowed</span></div>
+            <div class="row refused"><time>9:06</time><div>Tried to email the draft to the client<span class="tier">execute</span></div><span class="badge b-no">Refused</span><strong class="stamp" aria-hidden="true">REFUSED</strong></div>
+            <div class="row"><time>9:06</time><div>Asked you to review the draft</div><span class="badge b-wait">Waiting on you</span></div>
+          </div>
+          <div class="bar"><span class="b1">Review draft</span><span class="b2">Allow one send</span></div>
+        </div>
+        <div class="rcpt" aria-hidden="true">
+          <h4>Receipt</h4>
+          <div class="id">R-2291</div>
+          <dl>
+            <dt>Action</dt><dd>Email draft to client</dd>
+            <dt>Tier</dt><dd>execute</dd>
+            <dt>Decision</dt><dd style="color:var(--refuse)">Refused</dd>
+            <dt>Reason</dt><dd>Outside approved scope</dd>
+            <dt>Scope</dt><dd>Version 1, approved by you</dd>
+            <dt>Follows</dt><dd class="hash">R-2290</dd>
+            <dt>Seal</dt><dd class="hash">4c1e 9b07 d2aa 61f3</dd>
+          </dl>
+          <div class="seal"><b>Sealed before the agent continued.</b> Changing this record later breaks the seal and its link to R-2290.</div>
+        </div>
+      </div>
+      <p class="caption">Illustration of the ThunderBlock beta. Not live data.</p>
+    </div>
   </div>
 </div>
-<a class="proof-link product-workflow-link" href="/observatory/#proof">Try the illustrated workflow <span aria-hidden="true">↗</span></a>
-<details class="research-disclosure"><summary>Product status and research <span aria-hidden="true">↗</span></summary><div class="research-grid"><div class="product-card"><span class="product-glyph" aria-hidden="true">◎</span><strong>DORIS</strong><span class="product-desc">Retrieval and synthesis research. Research only — no public page.</span><span class="product-bottom"><span class="status research">RESEARCH</span></span></div><div class="product-card"><span class="product-glyph" aria-hidden="true">⌁</span><strong>ATLAS</strong><span class="product-desc">Multi-hive planning research. Research only — no public page.</span><span class="product-bottom"><span class="status research">RESEARCH</span></span></div></div><p class="product-note">DORIS and ATLAS are research. REX / IVAR is a conceptual application lane. Maturity describes each named surface individually.</p></details></div></section>
-<section class="story story-receipt" id="receipts" aria-labelledby="receipt-title"><div class="wrap receipt-layout"><div><div class="story-index"><span>Sample decision</span><span class="index-line"></span></div><h2 id="receipt-title">Draft, not send.</h2><p class="story-line">In this illustration, the agent may draft a field report for review but may not send it externally.</p><a class="proof-link" href="/observatory/#proof">Explore the sample workflow <span aria-hidden="true">↗</span></a></div><section class="receipt-visual" aria-label="Illustrative field report decision">
-  <div class="receipt-top"><span>Field report</span><span>Illustration</span></div>
-  <div class="receipt-flow">
-    <div class="flow-node"><small>Action</small><strong id="decision-action">Local draft</strong></div>
-    <div class="flow-arrow" aria-hidden="true"></div>
-    <div class="flow-gate"><small>Scope check</small><strong id="gate-result">Allowed</strong></div>
-    <div class="flow-arrow" aria-hidden="true"></div>
-    <div class="flow-node flow-receipt"><small>Record</small><strong id="receipt-state">Sample record</strong></div>
-  </div>
-  <dl class="receipt-fields" id="receipt-fields">
-    <div><dt>Action</dt><dd>Prepare a local field report draft</dd></div>
-    <div><dt>Decision</dt><dd>Within approved scope</dd></div>
-    <div><dt>Review</dt><dd>Awaiting human review</dd></div>
-    <div><dt>Evidence</dt><dd>Illustration only. No runtime receipt.</dd></div>
-  </dl>
-  <p class="refusal-notice" id="refusal-notice" hidden>In this illustration, external send exceeds the approved scope.</p>
-  <div class="decision-lab" hidden>
-    <p class="decision-prompt">Compare the approved draft with the refused send.</p><div class="decision-controls" role="group" aria-label="Try a scope decision">
-      <button type="button" id="decision-allow" aria-pressed="true">Local draft</button>
-      <button type="button" id="decision-deny" aria-pressed="false">External send</button>
+
+<section id="how" class="lined-section">
+  <div class="wrap">
+    <h2 class="h2">Every task runs the same way.</h2>
+    <p class="lede">You decide the edges. The agent works inside them. Thunderline checks each action against your approval before it happens and writes down the result.</p>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span><h3>You approve the scope</h3>
+        <p>Say what the agent may do on its own and what needs you first.</p>
+        <div class="frag">
+          <div class="scope" style="margin:0">
+            <div class="scope-h"><b>Scope approved by you</b><span>v1</span></div>
+            <div class="scope-b" style="grid-template-columns:1fr">
+              <div class="may"><span class="ui-label">May do</span><ul><li>Read site notes</li><li>Write a draft</li></ul></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="n">2</span><h3>The agent does the work</h3>
+        <p>Each action is checked before it runs. Out-of-scope actions stop.</p>
+        <div class="frag">
+          <div class="row"><time>9:05</time><div>Wrote draft</div><span class="badge b-ok">Allowed</span></div>
+          <div class="row refused"><time>9:06</time><div>Email to client</div><span class="badge b-no">Refused</span></div>
+          <div class="row"><time>9:06</time><div>Asked you</div><span class="badge b-wait">Waiting</span></div>
+        </div>
+      </div>
+      <div class="step">
+        <span class="n">3</span><h3>You read the receipts</h3>
+        <p>Every action leaves a sealed record you can review and trace.</p>
+        <div class="frag">
+          <div class="rcpt" style="opacity:1;animation:none;padding:0;background:none">
+            <h4>Receipt</h4><div class="id" style="font-size:17px">R-2290</div>
+            <dl style="grid-template-columns:76px 1fr;margin-top:10px"><dt>Action</dt><dd>Wrote draft</dd><dt>Decision</dt><dd style="color:var(--allow)">Allowed</dd><dt>Seal</dt><dd class="hash">a81d 02f9 7c3e</dd></dl>
+          </div>
+        </div>
+      </div>
     </div>
-    <p id="decision-result" aria-live="polite">Illustrated outcome: local draft allowed.</p>
   </div>
-</section></div><div class="wrap receipt-secondary"><a class="proof-link" href="/substrate.html">How approval works <span aria-hidden="true">↗</span></a></div></section>
-<section class="story story-company" id="company" aria-labelledby="company-title"><div class="wrap story-grid"><div class="story-index"><span>About OKO</span><span class="index-line"></span></div><div class="story-body"><h2 id="company-title">About OKO.</h2><p class="story-line">OKO Holding Corporation, founded by Mo Perez, stewards Thunderline and ThunderBlock.</p><a class="proof-link" href="/company/">About the company <span aria-hidden="true">↗</span></a></div></div></section>
-<section class="story story-proof story-contact" id="proof" aria-labelledby="proof-title"><div class="wrap proof-contact-layout">
-  <div class="proof-card"><span class="proof-card-kicker">CURRENT STATUS</span><h2 id="proof-title">Current status.</h2><p>ThunderBlock is in beta. No public SLA or completed SOC 2 Type II audit.</p><div class="proof-row"><span>01</span><strong>ThunderBlock</strong><b>BETA</b></div><div class="proof-row"><span>02</span><strong>Record design</strong><b>PUBLISHED</b></div><div class="proof-row"><span>03</span><strong>SOC 2 Type II</strong><b>NOT COMPLETED</b></div><div class="proof-row"><span>04</span><strong>Production customers</strong><b>NONE PUBLICLY NAMED</b></div><a href="/security/">Read security and records <span aria-hidden="true">↗</span></a></div>
-  <div id="contact" class="contact-final" aria-labelledby="contact-title"><div class="story-index"><span>Beta inquiries</span><span class="index-line"></span></div><h2 id="contact-title">Propose a task.</h2><p class="story-line">Send the task, approval owner, and review point to Mo Perez.</p><div class="contact-actions"><a class="button button-gold" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request&amp;body=Task%3A%0D%0AWho%20approves%20it%3A%0D%0AWhat%20needs%20review%3A">Email a beta task</a></div><p class="contact-note">Opens email with task, approver, and review prompts.</p><div class="email-fallback"><span>mo@okoholding.com</span><button type="button" data-copy-email="mo@okoholding.com">Copy email address</button><span class="copy-status" role="status"></span></div><a class="proof-link" href="/investors/">Investor overview <span aria-hidden="true">↗</span></a></div>
-</div></section>
+</section>
+
+<section class="lined-section refusal-section" id="receipts">
+  <div class="wrap split">
+    <div>
+      <h2 class="h2">A refusal is a receipt too.</h2>
+      <p class="lede">When an agent reaches past its approval, the action does not run. You get a record of what it tried, why it stopped, and which approval it was checked against. You can then allow it once, or leave it refused.</p>
+    </div>
+    <div class="deny">
+      <p class="q">Who stopped this, and why?</p>
+      <p class="a">The scope you approved at 9:02 did not include sending outside the block.</p>
+      <dl>
+        <dt>Tried</dt><dd>Email draft to client</dd>
+        <dt>Checked against</dt><dd>Scope version 1</dd>
+        <dt>Ran</dt><dd>No</dd>
+        <dt>Receipt</dt><dd class="hash">R-2291, sealed 4c1e 9b07</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="dark lined-section" id="platform">
+  <div class="wrap">
+    <h2 class="h2">Thunderline sets the rules. ThunderBlock is where you use them.</h2>
+    <p class="lede">Thunderline is the platform underneath. Every action an agent can take declares one of four capability tiers, and the policy gate checks the tier against your grant before any of the agent's code runs.</p>
+    <div class="tiers">
+      <div><code>read</code><p>Look at data the task needs.</p></div>
+      <div><code>mutate</code><p>Change data inside the block.</p></div>
+      <div><code>admin</code><p>Change settings or grants.</p></div>
+      <div><code>execute</code><p>Act outside the block, such as sending.</p></div>
+    </div>
+    <div class="status" id="status">
+      <div id="products">
+        <h3>Products</h3>
+        <ul>
+          <li>ThunderBlock <span class="beta">Beta</span></li>
+          <li>Thunderline <span>Platform under ThunderBlock</span></li>
+          <li>Prism <span>Concept preview</span></li>
+          <li>ACORN <span>Concept preview</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Research</h3>
+        <ul>
+          <li>DORIS <span>Retrieval and synthesis</span></li>
+          <li>ATLAS <span>Multi-hive planning</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lined-section disclosures" id="proof" aria-labelledby="disclosures-title">
+  <div class="wrap">
+    <h2 class="h2" id="disclosures-title">What we do / don't do.</h2>
+    <p class="lede">A plain record of what is available today.</p>
+    <div class="table-scroll"><table><caption class="visually-hidden">OKO availability and status disclosures</caption><thead><tr><th scope="col">Statement</th><th scope="col">Yes / No</th><th scope="col">Details</th></tr></thead><tbody>
+      <tr><th scope="row">ThunderBlock is generally available</th><td>No</td><td>It is in beta.</td></tr>
+      <tr><th scope="row">A public SLA is available</th><td>No</td><td>There is no public SLA.</td></tr>
+      <tr><th scope="row">SOC 2 Type II audit is completed</th><td>No</td><td>It is not completed.</td></tr>
+      <tr><th scope="row">Production customers are publicly named</th><td>No</td><td>None are publicly named.</td></tr>
+      <tr><th scope="row">Record design is published</th><td>Yes</td><td><a href="/docs/">Read the documentation</a>.</td></tr>
+    </tbody></table></div>
+  </div>
+</section>
+<div class="contact lined-section" id="contact"><span id="company" class="visually-hidden"></span>
+  <div class="wrap">
+    <h2 class="h2">Have a task you would not hand to an agent today? Send it to us.</h2>
+    <p class="lede">Tell us the task, who should approve it, and where you want to review the result. Mo Perez, founder, reads every one.</p>
+    <div class="actions"><a class="btn btn-owner" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a beta task</a><a class="btn btn-ghost" href="/investors/">Investor overview</a></div>
+    <p class="mail">mo@okoholding.com</p>
+  </div>
+</div>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-main">
-    <div><a class="brand" href="/"><img src="/assets/brand/oko-mark.svg" width="32" height="32" alt=""><span>OKO</span></a><p>OKO Holding Corporation · Delaware C-Corp · Jupiter, Florida.</p></div>
-    <nav class="footer-links" aria-label="Footer navigation">
-      <div><strong>Products</strong><a href="/product/">ThunderBlock</a><a href="/platform/">Thunderline</a><a href="/observatory/">Sample workflow</a></div>
-      <div><strong>Trust</strong><a href="/security/">Security &amp; records</a><a href="/docs/">Documentation</a><a href="/status/">Status</a><a href="/substrate.html">Approval path</a></div>
-      <div><strong>Company</strong><a href="/company/">Company</a><a href="/investors/">Investors</a><a href="mailto:mo@okoholding.com">Contact</a></div>
-    </nav>
+<footer>
+  <div class="wrap footer-content">
+    <div><span>OKO Holding Corporation. Delaware C-Corp. Jupiter, Florida.</span><p class="page-receipt">Receipt for this page · build <code id="page-build-id">local-ab67cb624148</code> · <time id="page-build-date" datetime="2026-12-16">2026-12-16</time> · page hash <code id="page-hash">842fdf788d065f47841d1c5e203a9e06244099642668935cf1a2910921a175c0</code></p></div>
+    <nav aria-label="Footer navigation"><a href="/product/">ThunderBlock</a><a href="/platform/">Thunderline</a><a href="/observatory/">Sample workflow</a><a href="/company/">Company</a><a href="/security/">Security and records</a><a href="/pricing/">Pricing</a><a href="/docs/">Docs</a><a href="/changelog/">Changelog</a><a href="/press/">Press</a><a href="/jobs/">Jobs</a><a href="/team/">Team</a><a href="/status/">Status</a><a href="/investors/">Investors</a><a href="/substrate.html">Approval path</a></nav>
   </div>
-  <div class="wrap footer-bottom"><span>© OKO HOLDING CORPORATION</span><a href="#top">Back to top ↑</a></div>
 </footer>
-</body></html>
+</body>
+</html>

@@ -1,23 +1,11 @@
-/* OKO Holding Corporation — brand palette (CSS custom properties)
- * Last reviewed: 2026-10-16
- * For editorial use. Pair every colour with the typography system in typography.md.
- */
+/* OKO public site, 2026-12-15. Decision amber marks human action. */
 :root {
-  --oko-gold:         #dfba89;
-  --oko-gold-warm:    #e6c59b;
-  --oko-teal:         #2d8a86;
-  --oko-teal-bright:  #8ee3de;
-
-  --oko-ground:       #0b1117;
-  --oko-elevated:     #141b23;
-  --oko-code:         #0d1520;
-
-  --oko-ink:          #f4f0e7;
-  --oko-ink-dim:      #b3b9bc;
-  --oko-ink-faint:    #8e989e;
-
-  --oko-hairline:     rgba(224, 230, 231, 0.17);
-
-  --oko-danger:       #c85050;
-  --oko-danger-soft:  #e07070;
+  --oko-graphite: #1d1e21;
+  --oko-canvas: #f1f2f4;
+  --oko-surface: #ffffff;
+  --oko-ink: #15171a;
+  --oko-muted: #5b6270;
+  --oko-hairline: #dfe2e7;
+  --oko-decision: #f2a516;
+  --oko-refusal-stamp: #1d3bd1;
 }
