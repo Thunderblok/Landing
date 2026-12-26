@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jobs — Platform &amp; Security Engineering | OKO Holding Corporation</title>
-  <meta name="description" content="OKO Holding Corporation is hiring Platform Engineers (Elixir/OTP) and Security Engineers (provenance, keyed seals, WASM isolation).">
+  <meta name="description" content="OKO Holding Corporation is hiring Platform Engineers (Erlang/OTP) and Security Engineers (ThunderGate, sealed receipts, replay verification).">
   <link rel="canonical" href="https://okoholding.com/jobs/">
   <meta name="theme-color" content="#07090D">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://okoholding.com/jobs/">
   <meta property="og:title" content="Jobs — OKO Holding Corporation">
-  <meta property="og:description" content="Hiring Platform Engineers (Elixir/OTP) and Security Engineers. Email mo@okoholding.com.">
+  <meta property="og:description" content="Hiring Platform Engineers (Erlang/OTP) and Security Engineers. Email mo@okoholding.com.">
   <meta property="og:image" content="https://okoholding.com/assets/og-image.png">
   <link rel="preload" href="/assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Orbitron-wght.ttf" as="font" type="font/ttf" crossorigin>
@@ -74,35 +74,35 @@
         </p>
         <div class="btn-row">
           <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=Engineering%20Role%20at%20OKO">Email mo@okoholding.com</a>
-          <a class="arrow-link" href="/security/">Inspect open security issues →</a>
+          <a class="arrow-link" href="/security/">Inspect security architecture →</a>
         </div>
       </div>
     </header>
 
-    <section class="band band-light" aria-labelledby="roles-title">
+    <section class="band band-dark" aria-labelledby="roles-title">
       <div class="wrap">
         <h2 id="roles-title" class="sr-only">Open engineering roles</h2>
         <div class="grid-2">
-          <article class="card card-light card-accent-teal">
+          <article class="card card-dark card-accent-teal">
             <div>
               <span class="eyebrow eyebrow-teal">ROLE 01 · PLATFORM ENGINEERING</span>
-              <h3 class="h3" style="margin-top: 10px;">Staff / Senior Platform Engineer (Elixir / OTP)</h3>
-              <p>Work directly on the 13-domain Thunderline spine: <code>Thundercrown.PolicyGate</code> across 42 executors, Mnesia-backed <code>Thunderflow.EventBus</code>, and Ecto/Postgres lineage persistence.</p>
+              <h3 class="h3" style="margin-top: 10px;">Staff / Senior Platform Engineer (Erlang / OTP)</h3>
+              <p>Work directly on the 12-domain Thunderline v3 platform written from zero in Erlang/OTP (OTP 29) with zero third-party application dependencies.</p>
               <ul class="kv-list" style="margin-top: 16px;">
-                <li>Close open authority-upsert hazards (GH #3073) and membrane fail-closed invariants (GH #3081)</li>
-                <li>Scale multi-cell ThunderBlock supervision and deterministic replay</li>
+                <li>Build across ThunderCore log-structured storage, ThunderFlow streams and pipelines, ThunderPac durable missions, and our own HTTP/1.1 + WebSocket server</li>
+                <li>Maintain one public module per domain, cycle-free boundary checks, warnings-as-errors builds, and mutation testing</li>
               </ul>
             </div>
             <a class="arrow-link" href="mailto:mo@okoholding.com?subject=Platform%20Engineer%20%E2%80%94%20OKO">Apply via mo@okoholding.com →</a>
           </article>
 
-          <article class="card card-light card-accent-amber">
+          <article class="card card-dark card-accent-amber">
             <div>
               <span class="eyebrow">ROLE 02 · SECURITY ENGINEERING</span>
-              <h3 class="h3" style="margin-top: 10px;">Staff / Senior Security Engineer (Provenance &amp; Runtime)</h3>
-              <p>Own cryptographic receipt sealing, keyed seal migration (<code>AUTHORITY_LINEAGE_KEYED_SEAL_V0</code>, GH #3173), and <code>K1WasmCell</code> wasmtime NIF isolation.</p>
+              <h3 class="h3" style="margin-top: 10px;">Staff / Senior Security Engineer (ThunderGate &amp; Verification)</h3>
+              <p>Own ThunderGate controls (passkeys, capabilities, OAuth 2.1 for agents, rate limits, egress allowlists, stored provider keys, daily quotas), sealed receipts in ThunderBlock, and lineage replay verification in ThunderVine.</p>
               <ul class="kv-list" style="margin-top: 16px;">
-                <li>Drive the 29-agent refute-by-default adversarial anneal and trust-spine merge gate</li>
+                <li>Harden final revocation, call verification in ThunderLink, and mutation testing where each guard is broken on purpose</li>
                 <li>Lead technical preparation for the Q1 2027 SOC 2 Type II target</li>
               </ul>
             </div>

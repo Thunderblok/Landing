@@ -73,7 +73,7 @@
       </div>
     </header>
 
-    <section id="proof" class="band band-light" style="scroll-margin-top: 84px;" aria-labelledby="study-title">
+    <section id="proof" class="band band-dark" style="scroll-margin-top: 84px;" aria-labelledby="study-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta"><span class="eyebrow">INTERACTIVE WALKTHROUGH · WORKS WITHOUT JAVASCRIPT</span></div>
@@ -113,8 +113,8 @@
                   A report assistant inside the ThunderBlock requests permission to read synthetic site notes and draft a weekly field report. Nothing executes until the owner approves the scope.
                 </p>
                 <div class="run-ledger" style="margin-top: 18px;">
-                  <div class="run-row"><time>STEP 1</time><div>Read synthetic site notes <span class="tier-tag">:read</span></div><span class="chip chip-beta">Pending</span></div>
-                  <div class="run-row"><time>STEP 2</time><div>Write local draft in workspace <span class="tier-tag">:mutate</span></div><span class="chip chip-beta">Pending</span></div>
+                  <div class="run-row"><time>STEP 1</time><div>Read synthetic site notes <span class="tier-tag">local read</span></div><span class="chip chip-beta">Pending</span></div>
+                  <div class="run-row"><time>STEP 2</time><div>Write local draft in workspace <span class="tier-tag">local write</span></div><span class="chip chip-beta">Pending</span></div>
                   <div class="run-row"><time>STEP 3</time><div>Return draft to owner for review</div><span class="chip chip-soon">Queued</span></div>
                 </div>
               </section>
@@ -126,9 +126,9 @@
                   The owner authorizes reading site notes and preparing a draft inside the block. Sending to any external recipient remains strictly out of scope.
                 </p>
                 <div class="run-ledger" style="margin-top: 18px;">
-                  <div class="run-row"><time>GRANT</time><div>Read synthetic site notes <span class="tier-tag">:read</span></div><span class="chip chip-dev">In scope</span></div>
-                  <div class="run-row"><time>GRANT</time><div>Prepare local draft in block <span class="tier-tag">:mutate</span></div><span class="chip chip-dev">In scope</span></div>
-                  <div class="run-row is-refused"><time>DENY</time><div>Send to an external recipient <span class="tier-tag">:execute</span></div><span class="chip chip-refuse">Out of scope</span></div>
+                  <div class="run-row"><time>GRANT</time><div>Read synthetic site notes <span class="tier-tag">local read</span></div><span class="chip chip-dev">In scope</span></div>
+                  <div class="run-row"><time>GRANT</time><div>Prepare local draft in block <span class="tier-tag">local write</span></div><span class="chip chip-dev">In scope</span></div>
+                  <div class="run-row is-refused"><time>DENY</time><div>Send to an external recipient <span class="tier-tag">egress check</span></div><span class="chip chip-refuse">Out of scope</span></div>
                 </div>
               </section>
 
@@ -136,17 +136,17 @@
                 <div class="obs-status-line">STATUS · LOCAL DRAFT READY · EXTERNAL SEND REFUSED</div>
                 <h3 id="p3-h" class="h2">Draft built. External send stopped.</h3>
                 <p style="margin-top: 12px; color: var(--ink-light-muted); max-width: 60ch;">
-                  The assistant writes the local draft inside the block. When it attempts to email the draft outside the block, the policy gate refuses the action before execution.
+                  The assistant writes the local draft inside the block. When it attempts to email the draft outside the block, ThunderGate denies the action before execution.
                 </p>
                 <div class="grid-2" style="margin-top: 18px;">
-                  <div class="card card-stone card-accent-teal">
+                  <div class="card card-dark card-accent-teal">
                     <div>
                       <span class="eyebrow eyebrow-teal">ILLUSTRATED · ALLOWED</span>
                       <h4 class="h3" style="margin-top: 8px;">Local draft saved</h4>
                       <p>Draft stays inside your ThunderBlock awaiting review.</p>
                     </div>
                   </div>
-                  <div class="card card-stone card-accent-vermilion">
+                  <div class="card card-dark card-accent-vermilion">
                     <div>
                       <span class="eyebrow" style="color: var(--vermilion);">ILLUSTRATED · REFUSED</span>
                       <h4 class="h3" style="margin-top: 8px;">External send blocked</h4>
@@ -178,9 +178,9 @@
         </div>
 
         <div class="btn-row" style="margin-top: 32px;">
-          <a class="btn btn-carbon" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a real beta task</a>
+          <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a real beta task</a>
           <a class="arrow-link" href="/substrate.html">View approval path plate →</a>
-          <a class="arrow-link" href="/security/#receipt-spine">Inspect receipt spine →</a>
+          <a class="arrow-link" href="/security/#receipt-spine">Inspect sealed receipt log →</a>
         </div>
       </div>
     </section>

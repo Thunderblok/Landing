@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thunderline Platform — OKO Holding Corporation</title>
-  <meta name="description" content="Thunderline (in development): a 13-domain Elixir/OTP operating spine with four capability tiers, 42 PolicyGate executors, 17-field ActionReceipts, and decentralized neural cellular automata research.">
+  <meta name="description" content="Thunderline (in development): a 12-domain Erlang/OTP (OTP 29) platform with zero third-party dependencies, ThunderGate authorization, sealed receipts in ThunderBlock, lineage replay in ThunderVine, and neural cellular automata research.">
   <link rel="canonical" href="https://okoholding.com/platform/">
   <meta name="theme-color" content="#07090D">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://okoholding.com/platform/">
   <meta property="og:title" content="Thunderline Platform — OKO Holding Corporation">
-  <meta property="og:description" content="Thunderline (in development): a 13-domain Elixir/OTP operating spine and decentralized neural cellular automata research.">
+  <meta property="og:description" content="Thunderline (in development): a 12-domain Erlang/OTP (OTP 29) platform with zero third-party dependencies and neural cellular automata research.">
   <meta property="og:image" content="https://okoholding.com/assets/og-image.png">
   <link rel="preload" href="/assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/Orbitron-wght.ttf" as="font" type="font/ttf" crossorigin>
@@ -71,169 +71,168 @@
           <span class="eyebrow">PLATFORM · THUNDERLINE</span>
           <span class="chip chip-dev">In development · Research substrate</span>
         </div>
-        <h1 class="display-h1">A governed operating spine.<br>With decentralized <em>NCA research.</em></h1>
+        <h1 class="display-h1">Twelve Erlang/OTP domains.<br>Zero third-party <em>dependencies.</em></h1>
         <p class="lead">
-          We are building Thunderline (in development) on a 13-domain Elixir/OTP operating spine that gates every action and seals every receipt, alongside research into a decentralized network of collaborative neural cellular automata.
+          Thunderline v3 (in development) is a new platform written from zero in Erlang/OTP (OTP 29). It replaces the earlier Elixir implementation. No code, schema, or dependency comes from the earlier system.
         </p>
         <div class="btn-row">
-          <a class="btn btn-tungsten" href="/docs/">Read 10 runtime snippets</a>
+          <a class="btn btn-tungsten" href="/docs/">Read v3 reference docs</a>
           <a class="btn btn-ghost-dark" href="/security/">Inspect security architecture</a>
           <a class="arrow-link" href="/product/">See ThunderBlock →</a>
         </div>
       </div>
     </header>
 
-    <!-- Collaborative NCA Research Section -->
-    <section class="band band-light" aria-labelledby="nca-title">
+    <!-- Research Tracks Section -->
+    <section class="band band-dark" aria-labelledby="nca-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
-            <span class="eyebrow">PLATE 01 · NCA RESEARCH GOALS</span>
+            <span class="eyebrow">PLATE 01 · RESEARCH TRACKS</span>
             <span class="chip chip-dev">In development · Research</span>
           </div>
-          <h2 id="nca-title" class="h2">Research direction: collaborative neural cellular automata.</h2>
+          <h2 id="nca-title" class="h2">Research direction: automata and neuroevolution on the BEAM.</h2>
         </div>
 
         <div class="grid-2">
-          <article class="card card-light card-accent-teal">
+          <article class="card card-dark card-accent-teal">
             <div>
-              <span class="eyebrow eyebrow-teal">01 · RESEARCH GOAL</span>
-              <h3 class="h3" style="margin-top: 8px;">Small learning cells.</h3>
-              <p>Research goal: Thunderline is designed to explore machine learning built from many small neural cellular automata intended to grow, repair, and cooperate. This network is in development and not yet a released capability.</p>
+              <span class="eyebrow eyebrow-teal">01 · RESEARCH</span>
+              <h3 class="h3" style="margin-top: 8px;">Decentralized collaborative neural cellular automata.</h3>
+              <p>Research track in development: decentralized collaborative neural cellular automata. No results are claimed, and this track is in development.</p>
             </div>
           </article>
-          <article class="card card-light card-accent-amber">
+          <article class="card card-dark card-accent-amber">
             <div>
-              <span class="eyebrow">02 · RESEARCH GOAL</span>
-              <h3 class="h3" style="margin-top: 8px;">Decentralized participation.</h3>
-              <p>Research goal: Thunderline is designed so that owners' machines can participate in a decentralized network as the substrate matures. This capability is in development and not yet released.</p>
+              <span class="eyebrow">02 · RESEARCH</span>
+              <h3 class="h3" style="margin-top: 8px;">Neuroevolution on the BEAM.</h3>
+              <p>Research track in development inside ThunderBolt alongside reference automata and 3D voxel automata. No results are claimed.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Four Capability Tiers -->
-    <section class="band band-stone" aria-labelledby="tiers-title">
+    <!-- Platform Rules -->
+    <section class="band band-panel" aria-labelledby="rules-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
-            <span class="eyebrow">PLATE 02 · ACTION LAW</span>
+            <span class="eyebrow">PLATE 02 · PLATFORM RULES</span>
           </div>
-          <h2 id="tiers-title" class="h2">Four capability tiers. Zero implicit elevation.</h2>
+          <h2 id="rules-title" class="h2">Hard boundaries enforced at build time and run time.</h2>
           <p class="lead">
-            Every action in <code>Thundercrown.Actions.Catalog</code> declares one of four capability tiers. <code>PolicyGate.validate_and_execute/2</code> verifies the caller's grant before dispatching to any of the 42 executor modules.
+            Every state change passes through ThunderGate. Every boundary between domains is checked automatically before code ships.
           </p>
         </div>
 
         <div class="grid-2">
-          <article class="card card-light card-accent-teal">
+          <article class="card card-dark card-accent-teal">
             <div>
-              <span class="chip chip-dev">Tier 01 · :read</span>
-              <h3 class="h3" style="margin-top: 12px;"><code>:read</code> — Scoped observation</h3>
-              <p>Inspect workspace state, query lineage graphs, and read permitted context without mutating world state or triggering external effects.</p>
+              <span class="chip chip-dev">Rule 01 · Authorization</span>
+              <h3 class="h3" style="margin-top: 12px;">ThunderGate authorizes every state change</h3>
+              <p>ThunderCrown writes and compiles versioned policy. ThunderGate enforces all security checks before any state changes. ThunderPrism holds no security logic.</p>
             </div>
           </article>
-          <article class="card card-light card-accent-teal">
+          <article class="card card-dark card-accent-teal">
             <div>
-              <span class="chip chip-dev">Tier 02 · :mutate</span>
-              <h3 class="h3" style="margin-top: 12px;"><code>:mutate</code> — Bounded state change</h3>
-              <p>Propose and persist changes to workspace artifacts, memory nodes, or mission steps inside the ThunderBlock's transactional boundary. Always emits an <code>ActionReceipt</code>.</p>
+              <span class="chip chip-dev">Rule 02 · Sealed receipts</span>
+              <h3 class="h3" style="margin-top: 12px;">Every committed or denied action is sealed</h3>
+              <p>ThunderBlock stores every receipt in a durable, sealed, append-only log with three outcomes: committed, denied, or failed. ThunderVine verifies lineage and replay.</p>
             </div>
           </article>
-          <article class="card card-light card-accent-amber">
+          <article class="card card-dark card-accent-amber">
             <div>
-              <span class="chip chip-beta">Tier 03 · :admin</span>
-              <h3 class="h3" style="margin-top: 12px;"><code>:admin</code> — Policy and grant governance</h3>
-              <p>Modify workspace roles, approval thresholds, and boundary rules. Restricted to human operators or explicitly delegated governance executors; never inferred from telemetry actors.</p>
+              <span class="chip chip-beta">Rule 03 · Domain boundaries</span>
+              <h3 class="h3" style="margin-top: 12px;">One public module per domain, zero cycles</h3>
+              <p>Each of the 12 domains is one OTP application with one public module. A domain may call another domain only through that public module and only when declared. The dependency graph has no cycles.</p>
             </div>
           </article>
-          <article class="card card-light card-accent-amber">
+          <article class="card card-dark card-accent-amber">
             <div>
-              <span class="chip chip-beta">Tier 04 · :execute</span>
-              <h3 class="h3" style="margin-top: 12px;"><code>:execute</code> — Hermetic and external effect</h3>
-              <p>Run untrusted skills inside a zero-import <code>K1WasmCell</code> (wasmtime NIF with fuel and wall-clock bounds) or invoke approved external connectors after explicit policy sign-off.</p>
+              <span class="chip chip-beta">Rule 04 · Boundary checker &amp; revocation</span>
+              <h3 class="h3" style="margin-top: 12px;">Zero third-party apps and final revocation</h3>
+              <p>A boundary checker fails the build on any third-party app or undeclared cross-domain call. Revoking an agent or a peer block is final: work sent under the old grant is rejected after revocation.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 13-Domain Spine -->
+    <!-- 12-Domain Platform -->
     <section class="band band-dark" aria-labelledby="domains-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
-            <span class="eyebrow">PLATE 03 · 13-DOMAIN ELIXIR / OTP SPINE</span>
+            <span class="eyebrow">PLATE 03 · 12 ERLANG / OTP DOMAINS</span>
           </div>
-          <h2 id="domains-title" class="h2">Thirteen explicit domains.</h2>
+          <h2 id="domains-title" class="h2">Twelve OTP applications. One public module each.</h2>
           <p class="lead">
-            Thunderline separates authority, lineage, execution, transport, and memory across 13 OTP domains so responsibilities never blur into one unvalidated namespace.
+            Thunderline v3 runs on pinned Erlang/OTP 29 with zero third-party application dependencies. Our own code provides the HTTP/1.1 + WebSocket server and the operator terminal console.
           </p>
         </div>
 
-        <div class="metric-strip" aria-label="Thunderline operating spine architecture counts">
+        <div class="metric-strip" aria-label="Thunderline v3 platform architecture counts">
           <div class="metric-tile">
-            <strong class="metric-val" data-count="13">13</strong>
-            <span class="metric-label">Elixir/OTP domains</span>
+            <strong class="metric-val" data-count="12">12</strong>
+            <span class="metric-label">Erlang/OTP domains</span>
           </div>
           <div class="metric-tile">
-            <strong class="metric-val" data-count="4">4</strong>
-            <span class="metric-label">Capability tiers</span>
+            <strong class="metric-val" data-count="1">1</strong>
+            <span class="metric-label">Public module per domain</span>
           </div>
           <div class="metric-tile">
-            <strong class="metric-val" data-count="42">42</strong>
-            <span class="metric-label">Cataloged executors</span>
+            <strong class="metric-val" data-count="0">0</strong>
+            <span class="metric-label">Third-party dependencies</span>
           </div>
           <div class="metric-tile">
-            <strong class="metric-val" data-count="17">17</strong>
-            <span class="metric-label">Sealed receipt fields</span>
+            <strong class="metric-val" data-count="3">3</strong>
+            <span class="metric-label">Sealed receipt outcomes</span>
           </div>
         </div>
 
         <ol class="kv-list">
-          <li><strong>01 · <code>Thundercrown</code></strong> — Authority, capability grants, <code>PolicyGate</code>, and the 42 action executor modules.</li>
-          <li><strong>02 · <code>Thundervine</code></strong> — Lineage graph persistence, <code>LineageEdge</code> seal hashing, and causal provenance queries.</li>
-          <li><strong>03 · <code>Thunderblock</code></strong> — Managed workspace unit, cell lifecycle, and <code>K1WasmCell</code> hermetic skill execution.</li>
-          <li><strong>04 · <code>Thunderlink</code></strong> — Inter-component transport and per-message <code>MessageReceipt.seal/2</code> binding (<code>step_id</code>, <code>domain</code>, <code>action_id</code>).</li>
-          <li><strong>05 · <code>Thunderflow</code></strong> — Mnesia-backed <code>EventBus</code> and workflow stage routing under back-pressure.</li>
-          <li><strong>06 · <code>Thundermem</code></strong> — Durable episodic and semantic working memory scoped per ThunderBlock.</li>
-          <li><strong>07 · <code>Thundervault</code></strong> — Credential custody, secret references, and key-isolation boundaries.</li>
-          <li><strong>08 · <code>Thundergate</code></strong> — Ingress/egress membrane enforcement and external connector policy checks.</li>
-          <li><strong>09 · <code>Thundergrid</code></strong> — Multi-cell scheduling, placement, and supervision across ThunderBlock nodes.</li>
-          <li><strong>10 · <code>Thunderwave</code></strong> — Deterministic tick propagation and burst coordination across local rules.</li>
-          <li><strong>11 · <code>Thunderlens</code> (Prism bridge)</strong> — Read-only operator projection, telemetry formatting, and receipt inspection feeds.</li>
-          <li><strong>12 · <code>Thundercomsec</code></strong> — Traffic-budget monitoring and recommendation-only anomaly signaling.</li>
-          <li><strong>13 · <code>Thundercore</code></strong> — Shared canonical serialization, SHA-256 seal primitives, and invariant types.</li>
+          <li><strong>01 · <code>ThunderCore</code></strong> — Logical clock, IDs, canonical encoding, signed envelopes, crash-safe log-structured key-value store, and telemetry.</li>
+          <li><strong>02 · <code>ThunderCrown</code></strong> — Policy source, compiler, and policy versions (Crown writes policy).</li>
+          <li><strong>03 · <code>ThunderGate</code></strong> — All security: identity, capabilities, authorization, keys, seals, passkeys (WebAuthn), sessions, OAuth 2.1 for agents, rate limits, egress allowlist, stored provider keys, and daily quotas (Gate enforces policy).</li>
+          <li><strong>04 · <code>ThunderBlock</code></strong> — Durable, sealed, append-only receipt log with outcomes: committed, denied, or failed.</li>
+          <li><strong>05 · <code>ThunderVine</code></strong> — Lineage graph and replay verification.</li>
+          <li><strong>06 · <code>ThunderFlow</code></strong> — Event bus, durable streams with consumer groups, pipelines (batches, back-pressure, ordered offsets, dead letters), and durable job queue.</li>
+          <li><strong>07 · <code>ThunderBolt</code></strong> — Reference automata engine, 3D voxel automata, governed bursts, sagas with compensation, and neuroevolution (research).</li>
+          <li><strong>08 · <code>ThunderForge</code></strong> — CAD domain: walls, rooms, and openings in integer millimetres; governed edits with a journal and recovery; replay check; plan and 3D views; governed DXF export.</li>
+          <li><strong>09 · <code>ThunderChief</code></strong> — Intents (input to plan to submission) and agent runs where a model selects tools and every step is governed.</li>
+          <li><strong>10 · <code>ThunderPac</code></strong> — Durable agent missions: write-ahead journal, one runner per mission, safe classification after a restart, and resume.</li>
+          <li><strong>11 · <code>ThunderLink</code></strong> — Governed calls to model providers over our own HTTP/1.1 client on TLS, with stored calls and call verification.</li>
+          <li><strong>12 · <code>ThunderPrism</code></strong> — Web surface (owner page, OAuth endpoints, JSON API) and operator terminal console; holds no security logic because every decision is a ThunderGate call.</li>
         </ol>
       </div>
     </section>
 
-    <!-- Execution Invariant -->
-    <section class="band band-light" aria-labelledby="invariant-title">
+    <!-- Governance & Build Discipline -->
+    <section class="band band-dark" aria-labelledby="invariant-title">
       <div class="wrap">
         <div class="split-even">
           <div>
-            <span class="eyebrow">EXECUTION INVARIANT</span>
-            <h2 id="invariant-title" class="h2" style="margin-top: 10px;">Why <code>authz_actor</code> and <code>telemetry_actor</code> stay separate.</h2>
+            <span class="eyebrow">GOVERNANCE &amp; QUALITY</span>
+            <h2 id="invariant-title" class="h2" style="margin-top: 10px;">One path for every governed action.</h2>
             <p style="margin-top: 16px; color: var(--ink-light-muted);">
-              A common failure in agent systems is trusting the reporting agent's metadata as the authorization principal. In Thunderline, the authorization principal (<code>authz_actor</code>) is bound inside <code>PolicyGate</code> from the verified session and sealed into the 17-field <code>ActionReceipt</code>—never substituted by telemetry claims.
+              Every module and public function is documented. The build treats warnings as errors. Each release candidate passes the full test suite, mutation testing where each guard is broken on purpose and the suite must fail, and independent non-author review.
             </p>
             <div class="btn-row">
-              <a class="btn btn-carbon" href="/docs/#snippet-3">Inspect PolicyGate code</a>
+              <a class="btn btn-tungsten" href="/docs/#rules">Read architecture rules</a>
               <a class="arrow-link" href="/substrate.html">See the approval path →</a>
             </div>
           </div>
 
-          <pre class="code-block"><code>Caller (Owner | Agent)
+          <pre class="code-block"><code>Owner (Passkey) or Agent (OAuth 2.1 + Owner Allow)
   │
   ▼
-Thundercrown.PolicyGate.validate_and_execute(action, ctx)
-  ├─ 1. Verify capability tier (:read | :mutate | :admin | :execute)
-  ├─ 2. Resolve EvidenceRefs &amp; bind authz_actor from session
-  ├─ 3. Dispatch to 1 of 42 Crown Executors
-  ├─ 4. Compute 17-field @seal_fields SHA-256 ActionReceipt
-  └─ 5. Persist LineageEdge &amp; cross-verify (verify_persisted_edge/4)</code></pre>
+ThunderPrism (Web surface / Terminal console — zero security logic)
+  ├─ 1. Call ThunderGate to authorize state change against ThunderCrown policy
+  ├─ 2. Check capability, rate limit, egress allowlist, and daily quota
+  ├─ 3. Run governed domain work (ThunderChief, ThunderPac, ThunderLink, ThunderForge)
+  ├─ 4. Append sealed receipt to ThunderBlock (committed | denied | failed)
+  └─ 5. Record lineage and verify replay in ThunderVine</code></pre>
         </div>
       </div>
     </section>
@@ -287,7 +286,7 @@ Thundercrown.PolicyGate.validate_and_execute(action, ctx)
       </div>
       <div class="footer-bottom">
         <div>© 2026 OKO Holding Corporation. All rights reserved.</div>
-        <div>Thunderline governs agent actions, not agent reasoning. Seals are unkeyed SHA-256 (GH #3173); see /security.</div>
+        <div>Thunderline (in development) governs agent actions, not agent reasoning. Platform repositories are private pending launch.</div>
       </div>
     </div>
   </footer>

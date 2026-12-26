@@ -3,7 +3,7 @@
    - Sticky glass header firm-up on scroll
    - Scroll reveals, staggered cards, self-drawing dividers (transform/opacity only)
    - Monospace HUD micro-label decode (once, short, 0 CLS)
-   - Animated counters strictly on real spine numbers (13, 4, 42, 17)
+   - Animated counters strictly on real v3 platform numbers (12, 1, 0, 3)
    - ThunderBlock receipt demo sequence (allowed -> refused -> waiting -> sealed stamp/flash)
    - Cursor-follow light on dark cards & subtle magnetic hover on primary CTAs
    - Off-screen dark-band aurora pausing for 60fps efficiency
@@ -398,7 +398,7 @@
   });
 
   // ------------------------------------------------------------------------
-  // 8. Animated Counters strictly on real spine numbers (13, 4, 42, 17)
+  // 8. Animated Counters strictly on real v3 platform numbers (12, 1, 0, 3)
   // ------------------------------------------------------------------------
   const counters = document.querySelectorAll("[data-count]");
   const activeCounters = new Set();

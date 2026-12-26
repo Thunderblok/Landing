@@ -75,7 +75,7 @@
         </div>
         <h1 class="display-h1">Your own private AI computer.<br>Every action <em>receipted.</em></h1>
         <p class="lead">
-          ThunderBlock is an early-access managed workspace you control on the Thunderline substrate. It binds human operators, agent identities, capability tiers, working memory, and the 17-field receipt chain into one isolated cell.
+          ThunderBlock is an early-access managed workspace you control on the Thunderline (in development) platform. It binds passkey owner access, OAuth 2.1 agent grants, ThunderGate enforcement, durable mission journals, and sealed receipts into one workspace.
         </p>
         <div class="btn-row">
           <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request">Request early access</a>
@@ -86,7 +86,7 @@
     </header>
 
     <!-- Core Surfaces -->
-    <section class="band band-light" aria-labelledby="surfaces-title">
+    <section class="band band-dark" aria-labelledby="surfaces-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
@@ -96,38 +96,38 @@
         </div>
 
         <div class="grid-3">
-          <article class="card card-light card-accent-amber">
+          <article class="card card-dark card-accent-amber">
             <div>
               <div class="card-top">
                 <span class="eyebrow">01 · WORKSPACE</span>
                 <span class="chip chip-beta">Early access · Beta</span>
               </div>
               <h3 class="h3" style="margin-top: 10px;">ThunderBlock</h3>
-              <p>What you provision and control. One block isolates mission state, Mnesia event bus, policy rules, and agent workers behind explicit capability boundaries (<code>:read</code>, <code>:mutate</code>, <code>:admin</code>, <code>:execute</code>).</p>
+              <p>An early-access managed workspace you control. Open the block, sign in with a passkey, and isolate durable streams in ThunderFlow, versioned policy in ThunderCrown, and sealed receipts in ThunderBlock behind ThunderGate.</p>
             </div>
-            <p style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--amber-ink);">Provisioned via Blockstrap · Cloud or dedicated cell</p>
+            <p style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--amber-ink);">Passkey sign-in · OAuth 2.1 agent connect</p>
           </article>
 
-          <article id="prism" class="card card-light card-accent-teal" style="scroll-margin-top: 90px;">
+          <article id="prism" class="card card-dark card-accent-teal" style="scroll-margin-top: 90px;">
             <div>
               <div class="card-top">
                 <span class="eyebrow eyebrow-teal">02 · OPERATOR VIEW</span>
                 <span class="chip chip-dev">Concept preview</span>
               </div>
               <h3 class="h3" style="margin-top: 10px;">Prism</h3>
-              <p>A wireframe for an operator console showing proposed actions, approval decisions, and persisted <code>ActionReceipt</code> and <code>LineageEdge</code> chains. Prism observes and signs off; it never mints authority on its own.</p>
+              <p>A wireframe for an operator console and owner web surface showing pending Allow approvals, sealed receipts in ThunderBlock, and lineage replay checks in ThunderVine. ThunderPrism holds no security logic; every decision is a ThunderGate call.</p>
             </div>
-            <p style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--verdigris-ink);">Read-mostly oversight · No implicit privilege escalation</p>
+            <p style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--verdigris-ink);">Web surface &amp; terminal console · Zero security logic</p>
           </article>
 
-          <article id="acorn" class="card card-light card-accent-teal" style="scroll-margin-top: 90px;">
+          <article id="acorn" class="card card-dark card-accent-teal" style="scroll-margin-top: 90px;">
             <div>
               <div class="card-top">
                 <span class="eyebrow eyebrow-teal">03 · REFERENCE APP</span>
                 <span class="chip chip-dev">Concept preview</span>
               </div>
               <h3 class="h3" style="margin-top: 10px;">ACORN</h3>
-              <p>A reference application concept for receipt sealing, authority-decision correlation (<code>verify_persisted_edge/4</code>), and seal classification (<code>AcornReceiptSealClassification.classify/1</code>).</p>
+              <p>A reference workflow concept showing owner approval, ThunderGate enforcement, sealed receipts in ThunderBlock, and lineage replay verification in ThunderVine.</p>
             </div>
             <a class="arrow-link" href="#acorn-demo">Inspect ACORN wireframe ↓</a>
           </article>
@@ -143,14 +143,14 @@
             <span class="eyebrow">HOW A BLOCK BEHAVES</span>
             <h2 id="authority-title" class="h2" style="margin-top: 10px;">Scoped authority from the first command.</h2>
             <ul class="kv-list" style="margin-top: 22px;">
-              <li><strong>The owner holds the root grant.</strong> Agents cannot self-mint capabilities or widen their own scope.</li>
-              <li><strong>PolicyGate stands in front of all 42 executors.</strong> Every tool call or mutation checks the caller's tier before code runs.</li>
-              <li><strong>Receipts seal before completion returns.</strong> Each consequential action writes a 17-field <code>ActionReceipt</code> and a cross-checked <code>LineageEdge</code>.</li>
-              <li><strong>Untrusted code stays in K1 WASM cells.</strong> Third-party or synthesized skills run in zero-import wasmtime NIF cells with hard fuel and wall-clock caps.</li>
+              <li><strong>Passkey owner sign-in and OAuth 2.1 agent connect.</strong> Open the block, sign in with a passkey in one prompt, and approve each self-registered agent by selecting Allow.</li>
+              <li><strong>ThunderGate authorizes every state change.</strong> Every step checks capabilities, rate limits, egress allowlists, stored provider keys, and daily quotas against compiled ThunderCrown policy.</li>
+              <li><strong>Every committed or denied action becomes a sealed receipt.</strong> ThunderBlock appends sealed receipts with explicit outcomes (committed, denied, failed), verified for lineage and replay in ThunderVine.</li>
+              <li><strong>Final revocation.</strong> Revoking an agent or a peer block is final: work sent under the old grant is rejected after the revoke.</li>
             </ul>
             <div class="btn-row">
               <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20Early%20Access">Request beta access</a>
-              <a class="arrow-link" href="/platform/">Read Thunderline spine →</a>
+              <a class="arrow-link" href="/platform/">Read Thunderline v3 →</a>
             </div>
           </div>
 
@@ -159,43 +159,43 @@
               <span class="eyebrow eyebrow-warm">PRISM OPERATOR VIEW · REDACTED WIREFRAME</span>
               <span class="chip chip-dev">Concept preview</span>
             </div>
-            <svg viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Redacted wireframe of the Prism operator console showing active agents, PolicyGate validation, and sealed ActionReceipt">
+            <svg viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Redacted wireframe of the ThunderPrism operator view showing connected OAuth 2.1 agents, ThunderGate authorization, ThunderBlock sealed receipt log, and ThunderVine lineage replay">
               <rect width="600" height="360" rx="6" fill="#0E1012" stroke="#262B31"/>
               <rect width="600" height="34" rx="6" fill="#16191D"/>
-              <text x="16" y="21" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">PRISM // THUNDERBLOCK CELL [REDACTED: tb_01j8...9f]</text>
-              <rect x="478" y="9" width="108" height="17" rx="3" fill="#0E1012" stroke="#42C2B6"/>
-              <text x="532" y="21" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9">GATE: ENFORCING</text>
+              <text x="16" y="21" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">THUNDERPRISM // BLOCK [REDACTED: tb_01j8...9f]</text>
+              <rect x="466" y="9" width="120" height="17" rx="3" fill="#0E1012" stroke="#42C2B6"/>
+              <text x="526" y="21" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9">THUNDERGATE: ON</text>
 
               <!-- Left rail -->
               <rect x="14" y="48" width="166" height="298" rx="4" fill="#121519" stroke="#262B31"/>
-              <text x="26" y="68" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9">ACTIVE AGENTS</text>
+              <text x="26" y="68" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9">CONNECTED AGENTS</text>
               <rect x="24" y="80" width="146" height="40" rx="3" fill="#16191D" stroke="#42C2B6"/>
               <text x="32" y="96" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="9.5">planner_01</text>
-              <text x="32" y="111" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="8.5">:read | :mutate</text>
+              <text x="32" y="111" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="8.5">OAuth 2.1 · allowed</text>
 
               <rect x="24" y="128" width="146" height="40" rx="3" fill="#16191D" stroke="#262B31"/>
-              <text x="32" y="144" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="9.5">k1_cell_exec</text>
-              <text x="32" y="159" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="8.5">:execute (hermetic)</text>
+              <text x="32" y="144" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="9.5">mission_runner</text>
+              <text x="32" y="159" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="8.5">ThunderPac · journaled</text>
 
-              <text x="26" y="196" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="8.5">REDACTED TENANT SCOPE</text>
+              <text x="26" y="196" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="8.5">OWNER PASSKEY SESSION</text>
               <rect x="26" y="206" width="124" height="9" rx="2" fill="#262B31"/>
               <rect x="26" y="222" width="96" height="9" rx="2" fill="#262B31"/>
 
-              <!-- PolicyGate Panel -->
+              <!-- ThunderGate Panel -->
               <rect x="192" y="48" width="394" height="142" rx="4" fill="#121519" stroke="#262B31"/>
-              <text x="206" y="68" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9">POLICY GATE · ACTION VALIDATION</text>
-              <text x="206" y="90" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="13" font-weight="600">Thundercrown.PolicyGate.validate_and_execute/2</text>
+              <text x="206" y="68" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9">THUNDERGATE · POLICY ENFORCEMENT</text>
+              <text x="206" y="90" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="13" font-weight="600">ThunderCrown policy → ThunderGate authorization</text>
               <rect x="206" y="104" width="366" height="30" rx="3" fill="#0E1B1A" stroke="#42C2B6"/>
-              <text x="216" y="123" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9.5">ALLOW · :mutate · Crown.Manual.ArtifactWrite</text>
+              <text x="216" y="123" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9.5">COMMITTED · local draft write inside scope</text>
               <rect x="206" y="142" width="366" height="30" rx="3" fill="#231413" stroke="#F2796B"/>
-              <text x="216" y="161" fill="#F2796B" font-family="'JetBrains Mono', monospace" font-size="9.5">DENY  · :execute · external egress outside scope</text>
+              <text x="216" y="161" fill="#F2796B" font-family="'JetBrains Mono', monospace" font-size="9.5">DENIED    · outbound host outside egress allowlist</text>
 
               <!-- Receipt Panel -->
               <rect x="192" y="202" width="394" height="144" rx="4" fill="#121519" stroke="#262B31"/>
-              <text x="206" y="222" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="9">SEALED ACTIONRECEIPT · 17 @seal_fields</text>
-              <text x="206" y="246" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="10">seal_hash:      sha256:9f4c2e8a...d41b08c3</text>
-              <text x="206" y="266" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">lineage_edge:   verify_persisted_edge/4 -&gt; :ok</text>
-              <text x="206" y="286" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">classification: :current_valid</text>
+              <text x="206" y="222" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="9">THUNDERBLOCK · SEALED APPEND-ONLY LOG</text>
+              <text x="206" y="246" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="10">receipt_log:  ThunderBlock (sealed, durable)</text>
+              <text x="206" y="266" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">lineage:      ThunderVine replay verified</text>
+              <text x="206" y="286" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">outcomes:     committed | denied | failed</text>
               <text x="206" y="324" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="8.5">Redacted wireframe illustration · Not live customer data</text>
             </svg>
           </figure>
@@ -204,7 +204,7 @@
     </section>
 
     <!-- Block Apps Full Catalog -->
-    <section id="ivar" class="band band-stone" style="scroll-margin-top: 84px;" aria-labelledby="catalog-title">
+    <section id="ivar" class="band band-panel" style="scroll-margin-top: 84px;" aria-labelledby="catalog-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
@@ -218,7 +218,7 @@
         </div>
 
         <div class="grid-2">
-          <article class="card card-light card-accent-amber" style="grid-column: 1 / -1;">
+          <article class="card card-dark card-accent-amber" style="grid-column: 1 / -1;">
             <div>
               <div class="card-top">
                 <h3 class="h3">IVAR</h3>
@@ -233,25 +233,25 @@
               </div>
             </div>
             <div class="btn-row" style="margin-top: 12px;">
-              <a class="btn btn-carbon" href="mailto:mo@okoholding.com?subject=IVAR%20Inquiry">Ask about IVAR</a>
+              <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=IVAR%20Inquiry">Ask about IVAR</a>
             </div>
           </article>
 
-          <article id="acorn-demo" class="card card-light card-accent-teal" style="scroll-margin-top: 90px;">
+          <article id="acorn-demo" class="card card-dark card-accent-teal" style="scroll-margin-top: 90px;">
             <div>
               <div class="card-top">
                 <h3 class="h3">ACORN</h3>
                 <span class="chip chip-dev">Concept preview</span>
               </div>
-              <p>Reference workflow concept illustrating four stages: Propose, PolicyGate Authorize, 17-field <code>ActionReceipt</code> Seal, and <code>LineageEdge</code> Cross-Verify via <code>verify_persisted_edge/4</code>. Concept preview, not a live shipped app.</p>
+              <p>Reference workflow concept illustrating four stages: Intent and Plan in ThunderChief, Authorization in ThunderGate, Sealed Receipt in ThunderBlock, and Lineage Replay Verification in ThunderVine. Concept preview, not a live shipped app.</p>
             </div>
             <div class="btn-row" style="margin-top: 12px;">
               <a class="arrow-link" href="/observatory/">Walk through the 4 stages →</a>
-              <a class="arrow-link" href="/docs/#snippet-10">See classifier code →</a>
+              <a class="arrow-link" href="/docs/#rules">Read v3 rules →</a>
             </div>
           </article>
 
-          <article class="card card-light card-accent-carbon">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">DORIS</h3>
@@ -261,7 +261,7 @@
             </div>
           </article>
 
-          <article class="card card-light card-accent-carbon">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">ACE</h3>
@@ -270,7 +270,7 @@
             </div>
           </article>
 
-          <article class="card card-light card-accent-carbon">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">ATLAS</h3>
@@ -284,59 +284,59 @@
     </section>
 
     <!-- ACORN 4-stage schematic -->
-    <section class="band band-light" aria-labelledby="acorn-flow-title">
+    <section class="band band-dark" aria-labelledby="acorn-flow-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
-            <span class="eyebrow eyebrow-teal">PLATE 03 · ACORN FOUR-STAGE SPINE</span>
+            <span class="eyebrow eyebrow-teal">PLATE 03 · GOVERNED FOUR-STAGE FLOW</span>
             <span class="chip chip-dev">Redacted concept wireframe</span>
           </div>
           <h2 id="acorn-flow-title" class="h2">How every governed workflow seals its proof.</h2>
         </div>
 
         <figure class="diagram-plate">
-          <svg viewBox="0 0 920 240" width="920" height="240" role="img" aria-label="ACORN 4-stage flow: Propose, Authorize at PolicyGate, Seal 17-field ActionReceipt, and Cross-Verify LineageEdge">
+          <svg viewBox="0 0 920 240" width="920" height="240" role="img" aria-label="Four-stage governed flow: Intent and Plan in ThunderChief, Authorize in ThunderGate, Seal Receipt in ThunderBlock, and Replay Verify in ThunderVine">
             <rect width="920" height="240" rx="6" fill="#0E1012"/>
             <!-- Stage 1 -->
             <rect x="20" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#262B31"/>
             <text x="36" y="48" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">01 · PROPOSE</text>
-            <text x="36" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">Mission Step</text>
-            <text x="36" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">step_id: stp_88a1c</text>
-            <text x="36" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">domain: :acorn_ops</text>
-            <text x="36" y="168" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">MessageReceipt.seal/2</text>
-            <text x="36" y="188" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">status: :sealed</text>
+            <text x="36" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">Intent &amp; Plan</text>
+            <text x="36" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">ThunderChief: plan</text>
+            <text x="36" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">ThunderPac: journal</text>
+            <text x="36" y="168" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">ThunderCore envelope</text>
+            <text x="36" y="188" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">signed submission</text>
 
             <!-- Stage 2 -->
             <rect x="246" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#E89B22"/>
             <text x="262" y="48" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">02 · AUTHORIZE</text>
-            <text x="262" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">PolicyGate Check</text>
-            <text x="262" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">tier: :mutate</text>
-            <text x="262" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">authz_actor != telemetry</text>
+            <text x="262" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">ThunderGate</text>
+            <text x="262" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">ThunderCrown policy</text>
+            <text x="262" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">caps · egress · quotas</text>
             <rect x="262" y="146" width="170" height="26" rx="3" fill="#0E1B1A" stroke="#42C2B6"/>
-            <text x="347" y="163" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">DECISION: :authorized</text>
-            <text x="262" y="194" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9.5">42 Crown Executors</text>
+            <text x="347" y="163" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">DECISION: AUTHORIZED</text>
+            <text x="262" y="194" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Every state change gated</text>
 
             <!-- Stage 3 -->
             <rect x="472" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#42C2B6"/>
             <text x="488" y="48" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">03 · SEAL RECEIPT</text>
-            <text x="488" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">ActionReceipt (17)</text>
-            <text x="488" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">action_id: act_410f</text>
-            <text x="488" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">evidence_refs: [2 refs]</text>
+            <text x="488" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">ThunderBlock</text>
+            <text x="488" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">durable append-only</text>
+            <text x="488" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">sealed receipt log</text>
             <rect x="488" y="146" width="170" height="26" rx="3" fill="#0E1012" stroke="#E89B22"/>
-            <text x="573" y="163" text-anchor="middle" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">sha256: 7c1e...b902</text>
-            <text x="488" y="194" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9.5">classify/1 -&gt; :current_valid</text>
+            <text x="573" y="163" text-anchor="middle" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">outcome: committed</text>
+            <text x="488" y="194" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9.5">committed | denied | failed</text>
 
             <!-- Stage 4 -->
             <rect x="698" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#42C2B6"/>
-            <text x="714" y="48" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">04 · CROSS-VERIFY</text>
-            <text x="714" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">LineageEdge</text>
-            <text x="714" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">edge_id: edg_99c2</text>
-            <text x="714" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">verify_persisted_edge/4</text>
+            <text x="714" y="48" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">04 · VERIFY REPLAY</text>
+            <text x="714" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">ThunderVine</text>
+            <text x="714" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">lineage graph</text>
+            <text x="714" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">replay verification</text>
             <rect x="714" y="146" width="170" height="26" rx="3" fill="#0E1B1A" stroke="#42C2B6"/>
-            <text x="799" y="163" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">CORRELATION: :verified</text>
-            <text x="714" y="194" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Dual-table hash check</text>
+            <text x="799" y="163" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">REPLAY: VERIFIED</text>
+            <text x="714" y="194" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Final revocation enforced</text>
           </svg>
-          <figcaption class="diagram-plate-caption">Redacted wireframe illustration. Full code patterns are published in /docs and /security.</figcaption>
+          <figcaption class="diagram-plate-caption">Redacted wireframe illustration. Architecture reference and security details are published in /docs and /security.</figcaption>
         </figure>
       </div>
     </section>

@@ -165,7 +165,7 @@
     </section>
 
     <!-- ACT II: THESIS STRIP -->
-    <section class="band band-light" aria-labelledby="thesis-title">
+    <section class="band band-dark" aria-labelledby="thesis-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
@@ -189,7 +189,7 @@
           <article class="thesis-item">
             <span class="thesis-num">03 / VERIFIABLE</span>
             <h3>Every action leaves a record.</h3>
-            <p>Four explicit capability tiers gate every executor before code runs. Every allowed step and every refusal writes a sealed 17-field receipt linked to its lineage.</p>
+            <p>ThunderGate authorizes every state change before work runs. Every committed or denied action becomes a sealed receipt in ThunderBlock, linked to its lineage in ThunderVine.</p>
           </article>
         </div>
       </div>
@@ -205,82 +205,82 @@
           </div>
           <h2 id="thunderline-title" class="h2">Designed for a decentralized network of learning cells.</h2>
           <p class="lead">
-            We are building Thunderline as a governed operating substrate and decentralized neural cellular automata research network (in development). Research goal: small learning cells designed to grow, repair, and cooperate, with owners' machines designed to join the network.
+            We are building Thunderline (in development) from zero in Erlang/OTP (OTP 29), alongside research into decentralized collaborative neural cellular automata and neuroevolution on the BEAM.
           </p>
         </div>
 
-        <div class="metric-strip" aria-label="Thunderline operating spine architecture counts">
+        <div class="metric-strip" aria-label="Thunderline v3 platform architecture counts">
           <div class="metric-tile">
-            <strong class="metric-val" data-count="13">13</strong>
-            <span class="metric-label">Elixir/OTP domains</span>
+            <strong class="metric-val" data-count="12">12</strong>
+            <span class="metric-label">Erlang/OTP domains</span>
           </div>
           <div class="metric-tile">
-            <strong class="metric-val" data-count="4">4</strong>
-            <span class="metric-label">Capability tiers</span>
+            <strong class="metric-val" data-count="1">1</strong>
+            <span class="metric-label">Public module per domain</span>
           </div>
           <div class="metric-tile">
-            <strong class="metric-val" data-count="42">42</strong>
-            <span class="metric-label">Cataloged executors</span>
+            <strong class="metric-val" data-count="0">0</strong>
+            <span class="metric-label">Third-party dependencies</span>
           </div>
           <div class="metric-tile">
-            <strong class="metric-val" data-count="17">17</strong>
-            <span class="metric-label">Sealed receipt fields</span>
+            <strong class="metric-val" data-count="3">3</strong>
+            <span class="metric-label">Sealed receipt outcomes</span>
           </div>
         </div>
 
         <div class="split-wide">
           <div class="prose">
             <p class="muted-dark">
-              Thunderline has a 13-domain Elixir/OTP operating spine. It keeps authority, memory, transport, and execution in separate domains so agents never widen their own scope.
+              Thunderline v3 is a new platform written from zero in Erlang/OTP (OTP 29) with zero third-party application dependencies. It separates work across 12 OTP domains, each with one public module and a cycle-free dependency graph enforced by a boundary checker.
             </p>
             <p class="muted-dark">
-              Every action declares one of four capability tiers. <code>Thundercrown.PolicyGate</code> checks the caller's grant across 42 cataloged executors before execution begins. Untrusted skills run inside zero-import <code>K1WasmCell</code> sandboxes with strict fuel and wall-clock limits.
+              ThunderCrown compiles versioned policy, and ThunderGate enforces all security: passkeys, capabilities, OAuth 2.1 for agents, rate limits, egress allowlists, stored provider keys, and daily quotas. Every committed or denied action becomes a sealed receipt in ThunderBlock, verified for lineage and replay in ThunderVine.
             </p>
 
             <div class="grid-2" style="margin-top: 24px;">
               <div class="card card-dark card-accent-teal">
                 <div>
-                  <code>:read</code>
-                  <p>Inspect permitted data and lineage without changing state.</p>
+                  <code>ThunderGate</code>
+                  <p>Authorizes every state change and enforces passkeys, capabilities, OAuth 2.1, quotas, and egress rules.</p>
                 </div>
               </div>
               <div class="card card-dark card-accent-teal">
                 <div>
-                  <code>:mutate</code>
-                  <p>Change files or working memory inside the block.</p>
+                  <code>ThunderBlock</code>
+                  <p>Durable, sealed, append-only receipt log recording every committed, denied, or failed outcome.</p>
                 </div>
               </div>
               <div class="card card-dark card-accent-amber">
                 <div>
-                  <code>:admin</code>
-                  <p>Change grants, roles, or boundary rules. Owner-governed.</p>
+                  <code>ThunderVine</code>
+                  <p>Lineage graph and replay verification so every governed step can be traced and rechecked.</p>
                 </div>
               </div>
               <div class="card card-dark card-accent-amber">
                 <div>
-                  <code>:execute</code>
-                  <p>Run hermetic K1 WASM cells or approved external actions.</p>
+                  <code>Zero third-party apps</code>
+                  <p>Our own HTTP/1.1 + WebSocket server and terminal console on pinned OTP 29, checked at build time.</p>
                 </div>
               </div>
             </div>
 
             <div class="btn-row">
               <a class="btn btn-tungsten" href="/platform/">Explore Thunderline</a>
-              <a class="arrow-link" href="/docs/">Read 10 code snippets →</a>
+              <a class="arrow-link" href="/docs/">Read v3 reference docs →</a>
               <a class="arrow-link" href="/security/">Inspect security design →</a>
             </div>
           </div>
 
           <figure class="diagram-plate">
-            <svg viewBox="0 0 580 430" width="580" height="430" role="img" aria-label="Conceptual architecture overview showing the in-development NCA research goal alongside the 13-domain OTP spine, PolicyGate, K1 WASM cell, and 17-field ActionReceipt">
+            <svg viewBox="0 0 580 430" width="580" height="430" role="img" aria-label="Conceptual architecture overview showing in-development NCA and BEAM neuroevolution research alongside the 12-domain Erlang/OTP 29 platform, ThunderGate, ThunderBlock sealed receipt log, and ThunderVine lineage replay">
               <rect width="580" height="430" rx="6" fill="#0E1012"/>
-              <text x="20" y="30" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.4">SCHEMATIC 02 · THUNDERLINE SUBSTRATE</text>
+              <text x="20" y="30" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.4">SCHEMATIC 02 · THUNDERLINE V3 (IN DEVELOPMENT)</text>
 
               <!-- Layer 1: NCA Research Goal -->
               <rect x="20" y="48" width="540" height="92" rx="6" fill="#16191D" stroke="#42C2B6" stroke-width="1.3"/>
-              <text x="36" y="72" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">01 · RESEARCH GOAL: NCA LAYER (IN DEVELOPMENT)</text>
-              <text x="36" y="96" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="15" font-weight="600">Collaborative Neural Cellular Automata (Research)</text>
-              <text x="36" y="118" fill="#A8B0B8" font-family="'Instrument Sans', sans-serif" font-size="12.5">Designed so small cells learn and cooperate · Concept illustration</text>
+              <text x="36" y="72" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">01 · RESEARCH TRACKS (IN DEVELOPMENT)</text>
+              <text x="36" y="96" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="15" font-weight="600">Collaborative NCA &amp; BEAM Neuroevolution (Research)</text>
+              <text x="36" y="118" fill="#A8B0B8" font-family="'Instrument Sans', sans-serif" font-size="12.5">ThunderBolt automata research · No results claimed</text>
               <g transform="translate(464 70)" stroke="#42C2B6" stroke-opacity="0.5">
                 <line x1="0" y1="24" x2="64" y2="24"/><line x1="32" y1="0" x2="32" y2="48"/>
                 <circle cx="0" cy="24" r="5" fill="#42C2B6"/><circle cx="64" cy="24" r="5" fill="#42C2B6"/>
@@ -291,19 +291,19 @@
               <path d="M290 140V166" stroke="#A8B0B8" stroke-width="1.4"/>
               <polygon points="290,170 285,161 295,161" fill="#A8B0B8"/>
 
-              <!-- Layer 2: PolicyGate -->
+              <!-- Layer 2: ThunderGate -->
               <rect x="20" y="172" width="540" height="104" rx="6" fill="#16191D" stroke="#E89B22" stroke-width="1.5"/>
-              <text x="36" y="196" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">02 · THUNDERCROWN POLICY GATE (13-DOMAIN OTP SPINE)</text>
-              <text x="36" y="220" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="15" font-weight="600">PolicyGate.validate_and_execute/2 → 42 Executors</text>
+              <text x="36" y="196" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">02 · THUNDERGATE (12-DOMAIN ERLANG/OTP 29 PLATFORM)</text>
+              <text x="36" y="220" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="15" font-weight="600">ThunderCrown writes policy → ThunderGate enforces every change</text>
               <g font-family="'JetBrains Mono', monospace" font-size="11">
-                <rect x="36" y="236" width="84" height="24" rx="4" fill="#0E1012" stroke="#42C2B6"/>
-                <text x="78" y="252" text-anchor="middle" fill="#42C2B6">:read</text>
-                <rect x="132" y="236" width="96" height="24" rx="4" fill="#0E1012" stroke="#42C2B6"/>
-                <text x="180" y="252" text-anchor="middle" fill="#42C2B6">:mutate</text>
-                <rect x="240" y="236" width="92" height="24" rx="4" fill="#0E1012" stroke="#E89B22"/>
-                <text x="286" y="252" text-anchor="middle" fill="#E89B22">:admin</text>
-                <rect x="344" y="236" width="104" height="24" rx="4" fill="#0E1012" stroke="#E89B22"/>
-                <text x="396" y="252" text-anchor="middle" fill="#E89B22">:execute</text>
+                <rect x="36" y="236" width="94" height="24" rx="4" fill="#0E1012" stroke="#42C2B6"/>
+                <text x="83" y="252" text-anchor="middle" fill="#42C2B6">passkeys</text>
+                <rect x="142" y="236" width="106" height="24" rx="4" fill="#0E1012" stroke="#42C2B6"/>
+                <text x="195" y="252" text-anchor="middle" fill="#42C2B6">OAuth 2.1</text>
+                <rect x="260" y="236" width="124" height="24" rx="4" fill="#0E1012" stroke="#E89B22"/>
+                <text x="322" y="252" text-anchor="middle" fill="#E89B22">capabilities</text>
+                <rect x="396" y="236" width="144" height="24" rx="4" fill="#0E1012" stroke="#E89B22"/>
+                <text x="468" y="252" text-anchor="middle" fill="#E89B22">egress + quotas</text>
               </g>
 
               <path d="M160 276V304" stroke="#42C2B6" stroke-width="1.4"/>
@@ -311,27 +311,27 @@
               <path d="M420 276V304" stroke="#E89B22" stroke-width="1.4"/>
               <polygon points="420,308 415,299 425,299" fill="#E89B22"/>
 
-              <!-- Layer 3: Execution & Proof -->
+              <!-- Layer 3: Receipt Log & Lineage -->
               <rect x="20" y="310" width="260" height="96" rx="6" fill="#16191D" stroke="#262B31" stroke-width="1.3"/>
-              <text x="36" y="334" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">03A · K1 WASM CELL</text>
-              <text x="36" y="357" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="14" font-weight="600">Hermetic Skill Isolation</text>
-              <text x="36" y="378" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">zero imports · 10M fuel · 5s cap</text>
-              <text x="36" y="394" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">wasmtime NIF · 17 pages max</text>
+              <text x="36" y="334" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">03A · THUNDERBLOCK LOG</text>
+              <text x="36" y="357" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="14" font-weight="600">Sealed Append-Only Receipts</text>
+              <text x="36" y="378" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">committed · denied · failed</text>
+              <text x="36" y="394" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">durable · final revocation</text>
 
               <rect x="300" y="310" width="260" height="96" rx="6" fill="#16191D" stroke="#262B31" stroke-width="1.3"/>
-              <text x="316" y="334" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">03B · RECEIPT &amp; LINEAGE</text>
-              <text x="316" y="357" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="14" font-weight="600">17-Field ActionReceipt</text>
-              <text x="316" y="378" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">SHA-256 seal + LineageEdge</text>
-              <text x="316" y="394" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">verify_persisted_edge/4</text>
+              <text x="316" y="334" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">03B · THUNDERVINE</text>
+              <text x="316" y="357" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="14" font-weight="600">Lineage &amp; Replay Check</text>
+              <text x="316" y="378" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">lineage graph verification</text>
+              <text x="316" y="394" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10.5">0 third-party apps · OTP 29</text>
             </svg>
-            <figcaption class="diagram-plate-caption">Conceptual overview: NCA layer is research in development; technical spine details match Thunderline architecture canon. Seals are currently unkeyed SHA-256 (GH #3173).</figcaption>
+            <figcaption class="diagram-plate-caption">Conceptual overview of Thunderline v3 (in development): 12 Erlang/OTP 29 domains with zero third-party application dependencies. Research tracks are labelled as research with no results claimed.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
     <!-- ACT IV: THUNDERBLOCK STORY -->
-    <section id="thunderblock" class="band band-light" aria-labelledby="thunderblock-title">
+    <section id="thunderblock" class="band band-dark" aria-labelledby="thunderblock-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
@@ -379,18 +379,18 @@
               <div class="run-ledger">
                 <div class="run-row">
                   <time>09:03</time>
-                  <div>Read 14 site notes <span class="tier-tag">:read</span></div>
-                  <span class="chip chip-dev">Allowed</span>
+                  <div>Read 14 site notes <span class="tier-tag">local read</span></div>
+                  <span class="chip chip-dev">Committed</span>
                 </div>
                 <div class="run-row">
                   <time>09:05</time>
-                  <div>Wrote draft "Field report, week 50" <span class="tier-tag">:mutate</span></div>
-                  <span class="chip chip-dev">Allowed</span>
+                  <div>Wrote draft "Field report, week 50" <span class="tier-tag">local write</span></div>
+                  <span class="chip chip-dev">Committed</span>
                 </div>
                 <div class="run-row is-refused">
                   <time>09:06</time>
-                  <div><strong>Tried to email draft to client</strong> <span class="tier-tag">:execute</span></div>
-                  <span class="chip chip-refuse">Refused</span>
+                  <div><strong>Tried to email draft to client</strong> <span class="tier-tag">egress check</span></div>
+                  <span class="chip chip-refuse">Denied</span>
                 </div>
                 <div class="run-row">
                   <time>09:06</time>
@@ -412,15 +412,15 @@
                 </div>
                 <dl class="receipt-dl">
                   <dt>Action</dt><dd>Email draft to client</dd>
-                  <dt>Tier</dt><dd class="mono">:execute</dd>
-                  <dt>Decision</dt><dd class="is-refuse-text">Refused before execution</dd>
+                  <dt>Gate</dt><dd class="mono">ThunderGate</dd>
+                  <dt>Outcome</dt><dd class="is-refuse-text">Denied before execution</dd>
                   <dt>Reason</dt><dd>Outside approved scope v1</dd>
                   <dt>Follows</dt><dd class="mono">R-2290</dd>
-                  <dt>Seal</dt><dd class="mono">4c1e 9b07 d2aa 61f3</dd>
+                  <dt>Log</dt><dd class="mono">ThunderBlock · sealed</dd>
                 </dl>
               </div>
               <div class="receipt-seal-note">
-                <strong>A refusal is a receipt too.</strong> The action stopped before it ran. You can review the draft, approve one send, or keep it refused.
+                <strong>A denial is a receipt too.</strong> ThunderGate stopped the action before it ran. You can review the draft, approve one send, or keep it denied.
               </div>
             </aside>
           </div>
@@ -428,39 +428,39 @@
         </div>
 
         <div class="grid-3" style="margin-top: 28px;">
-          <div class="card card-light">
+          <div class="card card-dark">
             <div>
               <span class="eyebrow">01 · APPROVE SCOPE</span>
               <h3 class="h3" style="margin-top: 8px;">You set the boundary.</h3>
-              <p>Define what an agent may read or write inside your block and what stops for your sign-off. Agents cannot widen their own grant.</p>
+              <p>Sign in with a passkey and give an agent your block address. It registers through OAuth 2.1 and only runs after you select Allow.</p>
             </div>
           </div>
-          <div class="card card-light">
+          <div class="card card-dark">
             <div>
               <span class="eyebrow">02 · RUN INSIDE</span>
               <h3 class="h3" style="margin-top: 8px;">Work happens on your terms.</h3>
-              <p>Each block isolates mission state, memory, event bus, and agent workers. Provision in cloud or scope dedicated hardware.</p>
+              <p>Each block isolates durable mission journals, event streams, policy versions, and governed model calls behind ThunderGate.</p>
             </div>
           </div>
-          <div class="card card-light">
+          <div class="card card-dark">
             <div>
               <span class="eyebrow">03 · KEEP THE RECORD</span>
               <h3 class="h3" style="margin-top: 8px;">Replay any decision.</h3>
-              <p>Every consequential action seals a 17-field receipt linked to a causal lineage edge so any reviewer can trace what happened.</p>
+              <p>Every committed or denied action becomes a sealed receipt in ThunderBlock, backed by lineage and replay verification in ThunderVine.</p>
             </div>
           </div>
         </div>
 
         <div class="btn-row">
-          <a class="btn btn-carbon" href="mailto:mo@okoholding.com?subject=ThunderBlock%20Early%20Access">Request early access</a>
-          <a class="btn btn-ghost-light" href="/product/">Explore ThunderBlock</a>
+          <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20Early%20Access">Request early access</a>
+          <a class="btn btn-ghost-dark" href="/product/">Explore ThunderBlock</a>
           <a class="arrow-link" href="/observatory/">Try the 4-step workflow →</a>
         </div>
       </div>
     </section>
 
     <!-- ACT V: BLOCK APPS -->
-    <section id="apps" class="band band-stone" aria-labelledby="apps-title">
+    <section id="apps" class="band band-panel" aria-labelledby="apps-title">
       <div class="wrap">
         <div class="plate-head">
           <div class="plate-meta">
@@ -496,7 +496,7 @@
               </div>
             </div>
             <div class="btn-row" style="margin-top: 20px;">
-              <a class="btn btn-carbon" href="mailto:mo@okoholding.com?subject=IVAR%20Inquiry">Ask about IVAR</a>
+              <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=IVAR%20Inquiry">Ask about IVAR</a>
               <a class="arrow-link" href="/product/#ivar">Read details →</a>
             </div>
           </div>
@@ -555,7 +555,7 @@
 
         <!-- 4 Block Apps Grid -->
         <div class="grid-4">
-          <article class="card card-light card-accent-teal">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">ACORN</h3>
@@ -566,7 +566,7 @@
             <a class="arrow-link" href="/product/#acorn">Inspect wireframe →</a>
           </article>
 
-          <article class="card card-light card-accent-carbon">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">DORIS</h3>
@@ -577,7 +577,7 @@
             <span class="eyebrow eyebrow-teal">RESEARCH TRACK</span>
           </article>
 
-          <article class="card card-light card-accent-carbon">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">ACE</h3>
@@ -587,7 +587,7 @@
             <span class="eyebrow">COMING SOON</span>
           </article>
 
-          <article class="card card-light card-accent-carbon">
+          <article class="card card-dark card-accent-teal">
             <div>
               <div class="card-top">
                 <h3 class="h3">ATLAS</h3>
@@ -629,8 +629,8 @@
               <div class="price-figure">$0 <span class="price-sub muted-dark">while slots are open</span></div>
               <p>Pilot governed agent workflows on a single managed ThunderBlock with direct access to OKO engineering.</p>
               <ul class="kv-list" style="margin-top: 18px;">
-                <li><strong>1 managed ThunderBlock cell</strong> with Prism operator wireframe</li>
-                <li><strong>Full 17-field ActionReceipt</strong> and LineageEdge verification spine</li>
+                <li><strong>1 managed ThunderBlock workspace</strong> with passkey sign-in and OAuth 2.1 agent connect</li>
+                <li><strong>ThunderGate enforcement</strong> with sealed receipts in ThunderBlock and ThunderVine replay checks</li>
                 <li><strong>Direct channel</strong> with Mo Perez, founder</li>
                 <li><strong>Stage:</strong> beta, no public SLA (<a class="text-link" href="/status/">see /status</a>)</li>
               </ul>
@@ -648,11 +648,11 @@
                 <span class="chip chip-soon">Custom scope</span>
               </div>
               <div class="price-figure">Book a call</div>
-              <p>For teams requiring dedicated VPC or on-prem ThunderBlock placement, custom executors, and audit-replay integration.</p>
+              <p>For teams requiring dedicated VPC or on-prem ThunderBlock placement, custom policy sets, and governed replay verification.</p>
               <ul class="kv-list" style="margin-top: 18px;">
-                <li><strong>Dedicated cell isolation</strong> and custom capability policies</li>
-                <li><strong>Custom K1 WASM skill</strong> packaging and zero-import checks</li>
-                <li><strong>SQL &amp; SIEM audit-replay</strong> export integration</li>
+                <li><strong>Dedicated block isolation</strong> with versioned ThunderCrown policies</li>
+                <li><strong>ThunderGate controls</strong> for egress allowlists, stored provider keys, and daily quotas</li>
+                <li><strong>Sealed receipt log</strong> and ThunderVine lineage replay verification</li>
                 <li><strong>Honest note:</strong> no SOC 2 Type II audit yet; roadmap targets Q1 2027</li>
               </ul>
             </div>
@@ -666,7 +666,7 @@
     </section>
 
     <!-- ACT VII: PLAIN RECORD & FOUNDER CLOSE -->
-    <section class="band band-light" aria-labelledby="record-title">
+    <section class="band band-dark" aria-labelledby="record-title">
       <div class="wrap">
         <div class="split-wide">
           <div>
@@ -717,7 +717,7 @@
             </div>
           </div>
 
-          <div class="card card-light card-accent-amber" style="align-self: stretch;">
+          <div class="card card-dark card-accent-amber" style="align-self: stretch;">
             <div>
               <span class="eyebrow">DIRECT LINE · JUPITER, FLORIDA</span>
               <h2 class="h2" style="margin-top: 12px;">Bring us the task you want inside your own block.</h2>
@@ -725,8 +725,8 @@
                 Tell us the work, who approves it, and what you want to review. <strong>Mo Perez, founder</strong>, reads every note.
               </p>
               <div class="btn-row">
-                <a class="btn btn-carbon" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a beta task</a>
-                <a class="btn btn-ghost-light" href="/investors/">Company brief</a>
+                <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20beta%20task">Propose a beta task</a>
+                <a class="btn btn-ghost-dark" href="/investors/">Company brief</a>
               </div>
               <div class="email-strip">
                 <span>mo@okoholding.com</span>

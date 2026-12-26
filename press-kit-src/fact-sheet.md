@@ -26,7 +26,7 @@
 
 ## Core claim (what we build)
 
-Thunderline is designed to put every consequential agent action through a 4-tier policy gate (`:read` · `:mutate` · `:admin` · `:execute`) and emit one 17-field sealed `ActionReceipt` paired with a persisted lineage edge. The receipt-and-lineage pair is architected to make agent operations auditable with deterministic SQL queries — no reconstruction, no third-party log correlation.
+Thunderline v3 (in development) is a new platform written from zero in Erlang/OTP (OTP 29) with zero third-party application dependencies. It has 12 domains, each one OTP application with one public module. ThunderGate authorizes every state change. Every committed or denied action becomes a sealed receipt in ThunderBlock, with lineage and replay verification in ThunderVine. Revoking an agent or a peer block is final.
 
 ## What we do not claim
 
@@ -34,13 +34,13 @@ Thunderline is designed to put every consequential agent action through a 4-tier
 - No formal verification claim
 - No customer logos or case studies (we don't have them yet)
 - No fabricated metrics
-- Receipt seals are unkeyed (tamper-evident, not tamper-proof) — see GH #3173 on `/security`
+- No production deployments or public customers yet
 
 ## Technical surface for diligence
 
 - Full receipt spine: https://okoholding.com/security/
 - Platform architecture: https://okoholding.com/platform/
-- Docs (10 real Elixir + SQL snippets): https://okoholding.com/docs/
+- v3 reference docs: https://okoholding.com/docs/
 - Source: https://github.com/Thunderblok/Landing (Apache 2.0, this site only — not the Thunderline codebase)
 
 ## Press contact

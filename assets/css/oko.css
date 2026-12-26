@@ -2875,3 +2875,54 @@ details.oko-details .details-body {
     display: none !important;
   }
 }
+
+/* ------ 2026-12-26: all-dark site. The middle bands moved to dark classes.
+   The former light ("Drafting Vellum") tokens are remapped to dark values so
+   components that used them (receipts, tables, docs nav, callouts,
+   observatory, thesis cards, block instrument) render on dark surfaces. */
+:root {
+  --bg-light: #0E131A;
+  --bg-light-2: #131922;
+  --bg-white: #161C25;
+  --line-light: rgba(244, 240, 232, 0.14);
+  --ink-light: #F4F0E8;
+  --ink-light-muted: #B2BAC4;
+  --amber-ink: #F5B442;
+  --amber-wash: rgba(232, 155, 34, 0.14);
+  --amber-wash-ink: #F5B442;
+  --verdigris-ink: #5FD3C7;
+  --verdigris-wash: rgba(66, 194, 182, 0.14);
+  --verdigris-wash-ink: #6FDCD0;
+  --vermilion-wash: rgba(242, 121, 107, 0.14);
+  --vermilion-wash-ink: #F2796B;
+  --glass-light-solid: var(--glass-dark-solid);
+  --glass-light-bg: var(--glass-dark-bg);
+  --glass-stone-bg: var(--glass-dark-bg-strong);
+  --glass-light-border: var(--glass-dark-border);
+  --glass-light-highlight: var(--glass-dark-highlight);
+  --shadow-light: var(--shadow-dark);
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .thesis-item,
+  .block-instrument {
+    background: linear-gradient(155deg, rgba(20, 26, 35, 0.80), rgba(10, 14, 20, 0.86));
+  }
+}
+.thesis-item:hover { border-color: rgba(232, 155, 34, 0.40); }
+.block-instrument {
+  box-shadow: inset 0 1px 0 var(--glass-dark-highlight), var(--shadow-dark);
+}
+/* Dark replacements for components with hardcoded white glass. */
+.scope-box { background: rgba(20, 26, 35, 0.72); border-color: rgba(232, 155, 34, 0.35); }
+.scope-box-h { border-bottom-color: rgba(232, 155, 34, 0.35); }
+.copy-btn { background: rgba(20, 26, 35, 0.72); }
+.receipt-dl .is-refuse-text { color: var(--coral-dark); }
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .ivar-feature,
+  .table-wrap,
+  .docs-toc,
+  .obs-stage-box {
+    background: linear-gradient(155deg, rgba(20, 26, 35, 0.80), rgba(10, 14, 20, 0.86));
+  }
+}
+.nonclaims li::before { color: var(--coral-dark); }
