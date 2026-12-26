@@ -1,2 +1,0 @@
-[2102103:2102103:1214/202316.435895:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.Get: object_path= /org/freedesktop/portal/desktop: org.freedesktop.DBus.Error.InvalidArgs: No such interface “org.freedesktop.portal.Secret”
-594074 bytes written to file /home/mo/DEV/okoholding-revamp/.private/shots/home_r4_1440.png

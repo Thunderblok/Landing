@@ -1,360 +1,399 @@
 <!doctype html>
-<html lang="en" class="oko-dark" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product — ThunderBlock, Prism &amp; ACORN | OKO Holding Corporation</title>
-  <meta name="description" content="A ThunderBlock is one managed workspace inside the Thunderline governed operating environment. Prism and ACORN are concept previews.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ThunderBlock &amp; Block Apps — OKO Holding Corporation</title>
+  <meta name="description" content="ThunderBlock (early access beta), an early-access managed workspace you control, alongside Prism and ACORN (concept previews), IVAR (in development), ACE (coming soon), and DORIS and ATLAS (research · not released products).">
   <link rel="canonical" href="https://okoholding.com/product/">
-  <meta property="og:title" content="Product — ThunderBlock, Prism &amp; ACORN | OKO Holding Corporation">
-  <meta property="og:description" content="A ThunderBlock is one managed workspace inside the governed environment. Every consequential action emits a 17-field ActionReceipt.">
+  <meta name="theme-color" content="#07090D">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://okoholding.com/product/">
-  <meta property="og:image" content="https://okoholding.com/assets/og-image.svg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Product — ThunderBlock, Prism &amp; ACORN | OKO Holding Corporation">
-  <meta name="twitter:description" content="ThunderBlock (beta) workspace, Prism and ACORN concept previews.">
-  <meta name="twitter:image" content="https://okoholding.com/assets/og-image.svg">
-  <meta name="theme-color" content="#0b1117">
-  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="preload" href="/assets/fonts/instrument-sans/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/brand/oko-tokens.css">
-  <link rel="stylesheet" href="/assets/css/polish.css">
-<link rel="stylesheet" href="/assets/css/oko-aplusc-inner.css">
+  <meta property="og:title" content="ThunderBlock &amp; Block Apps — OKO Holding Corporation">
+  <meta property="og:description" content="ThunderBlock (early access beta): your own private AI computer — an early-access managed workspace you control.">
+  <meta property="og:image" content="https://okoholding.com/assets/og-image.png">
+  <link rel="preload" href="/assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Orbitron-wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/oko.css">
 </head>
-<body class="oko-page">
-  <a href="#main-content" class="oko-skip-link">Skip to content</a>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="oko-nav" aria-label="Primary navigation">
-    <div class="oko-nav-inner">
-      <a href="/" class="oko-nav-brand" aria-label="OKO Holding Corporation home">
-        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 88 88" aria-hidden="true"><defs><linearGradient id="oko-bolt-nav" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFEB3B"/><stop offset="50%" stop-color="#FFC107"/><stop offset="100%" stop-color="#FF9800"/></linearGradient></defs><circle cx="17" cy="19" r="3.1" fill="#e6b477"/><circle cx="71" cy="19" r="3.1" fill="#e6b477"/><circle cx="17" cy="29" r="3.1" fill="#dc8f78"/><circle cx="71" cy="29" r="3.1" fill="#dc8f78"/><circle cx="17" cy="39" r="3.1" fill="#cc869b"/><circle cx="71" cy="39" r="3.1" fill="#cc869b"/><circle cx="17" cy="49" r="3.1" fill="#a291bd"/><circle cx="71" cy="49" r="3.1" fill="#a291bd"/><circle cx="17" cy="59" r="3.1" fill="#879ab9"/><circle cx="71" cy="59" r="3.1" fill="#879ab9"/><circle cx="17" cy="69" r="3.1" fill="#7eacaf"/><circle cx="71" cy="69" r="3.1" fill="#7eacaf"/><circle cx="44" cy="7" r="3.1" fill="#ead1a7"/><circle cx="44" cy="81" r="3.1" fill="#7eacaf"/><path d="M49 20 30 47h12l-4 22 21-30H46z" fill="url(#oko-bolt-nav)"/></svg>
-        <span class="oko-nav-brand-word">OKO</span>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="/" aria-label="OKO Holding Corporation home">
+        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+          <rect x="10" y="10" width="44" height="44" rx="2" fill="none" stroke="#F4F0E8" stroke-opacity="0.22" stroke-width="1.25"/>
+          <g fill="#F4F0E8"><circle cx="10" cy="10" r="3.5"/><circle cx="32" cy="10" r="3.5"/><circle cx="54" cy="10" r="3.5"/><circle cx="10" cy="32" r="3.5"/><circle cx="54" cy="32" r="3.5"/><circle cx="10" cy="54" r="3.5"/><circle cx="32" cy="54" r="3.5"/><circle cx="54" cy="54" r="3.5"/></g>
+          <path d="M35.5 16L22.5 34.5H31.5L28.5 48L41.5 29.5H32.5Z" fill="#E89B22"/>
+        </svg>
+        <span>OKO</span>
       </a>
-      <ul class="oko-nav-links">
-        <li><a href="/product/" aria-current="page">Product</a></li>
-        <li><a href="/platform/">Platform</a></li>
-        <li><a href="/docs/">Docs</a></li>
-        <li><a href="/security/">Security</a></li>
-        <li><a href="/pricing/">Pricing</a></li>
-        <li><a href="/company/">Company</a></li>
-      </ul>
-      <div class="oko-nav-actions">
-        <a href="/product/" class="oko-nav-signin">ThunderBlock</a>
-        <a href="/product/" class="oko-nav-cta hover-lift">Explore ThunderBlock</a>
-        <button class="oko-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="oko-mobile-drawer">
-          <span class="oko-nav-toggle-bar" aria-hidden="true"></span>
-        </button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="/platform/">Thunderline</a></li>
+          <li><a href="/product/" aria-current="page">ThunderBlock</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/security/">Security</a></li>
+          <li><a href="/docs/">Docs</a></li>
+          <li><a href="/company/">Company</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-cta" href="mailto:mo@okoholding.com?subject=ThunderBlock%20Early%20Access">Request access</a>
+        <details class="mobile-nav">
+          <summary aria-label="Toggle navigation menu">Menu</summary>
+          <nav class="mobile-drawer" aria-label="Mobile navigation">
+            <ul>
+              <li><a href="/platform/">Thunderline <span aria-hidden="true">→</span></a></li>
+              <li><a href="/product/" aria-current="page">ThunderBlock &amp; Apps <span aria-hidden="true">→</span></a></li>
+              <li><a href="/pricing/">Pricing <span aria-hidden="true">→</span></a></li>
+              <li><a href="/security/">Security <span aria-hidden="true">→</span></a></li>
+              <li><a href="/docs/">Docs <span aria-hidden="true">→</span></a></li>
+              <li><a href="/observatory/">Sample workflow <span aria-hidden="true">→</span></a></li>
+              <li><a href="/company/">Company <span aria-hidden="true">→</span></a></li>
+              <li><a href="/press/">Press kit <span aria-hidden="true">→</span></a></li>
+            </ul>
+            <a class="mobile-cta" href="mailto:mo@okoholding.com?subject=ThunderBlock%20Early%20Access">Request early access</a>
+          </nav>
+        </details>
       </div>
     </div>
-    <div class="oko-mobile-drawer" id="oko-mobile-drawer" aria-hidden="true">
-      <ul class="oko-mobile-drawer-links">
-        <li><a href="/product/" aria-current="page">Product <span aria-hidden="true">→</span></a></li>
-        <li><a href="/platform/">Platform <span aria-hidden="true">→</span></a></li>
-        <li><a href="/docs/">Docs <span aria-hidden="true">→</span></a></li>
-        <li><a href="/security/">Security <span aria-hidden="true">→</span></a></li>
-        <li><a href="/pricing/">Pricing <span aria-hidden="true">→</span></a></li>
-        <li><a href="/company/">Company <span aria-hidden="true">→</span></a></li>
-        <li><a href="/observatory/">Observatory <span aria-hidden="true">→</span></a></li>
-        <li><a href="/investors/">Investors <span aria-hidden="true">→</span></a></li>
-      </ul>
-      <div class="oko-mobile-drawer-actions">
-        <a href="/product/" class="oko-nav-signin">ThunderBlock</a>
-        <a href="/product/" class="oko-nav-cta">Explore ThunderBlock</a>
-      </div>
-    </div>
-  </nav>
+  </header>
 
-  <main id="main-content">
-    <header class="oko-page-hero">
-      <div class="oko-container">
-        <div class="oko-chip-row" style="margin-bottom: 1.25rem;">
-          <span class="oko-eyebrow" style="margin: 0;">PRODUCT · WORKSPACE &amp; SURFACES</span>
-          <span class="oko-chip oko-chip--beta">ThunderBlock · beta</span>
-          <span class="oko-chip oko-chip--live">Prism · concept preview</span>
-          <span class="oko-chip oko-chip--live">ACORN · concept preview</span>
+  <main id="main">
+    <header class="page-hero">
+      <div class="hero-scanlines" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="chip-strip">
+          <span class="eyebrow eyebrow-warm">PRODUCT · WORKSPACE &amp; APPS</span>
+          <span class="chip chip-beta">ThunderBlock · Early access beta</span>
+          <span class="chip chip-dev">Prism · Concept preview</span>
+          <span class="chip chip-dev">IVAR · In development</span>
         </div>
-        <h1 class="oko-display-h1">One managed workspace.<br>Every action <em>receipted.</em></h1>
-        <p class="oko-lead">
-          A ThunderBlock is the unit you provision and run inside the Thunderline environment. It binds human operators, agent identities, capability tiers, shared memory, and the 17-field receipt chain into one isolated cell.
+        <h1 class="display-h1">Your own private AI computer.<br>Every action <em>receipted.</em></h1>
+        <p class="lead">
+          ThunderBlock is an early-access managed workspace you control on the Thunderline substrate. It binds human operators, agent identities, capability tiers, working memory, and the 17-field receipt chain into one isolated cell.
         </p>
-        <div class="oko-cta-row">
-          <a class="oko-btn-gold hover-lift" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request">Discuss a beta workspace</a>
-          <a class="oko-arrow-link" href="#acorn-demo">Jump to ACORN wireframe ↓</a>
-          <a class="oko-arrow-link" href="/observatory/">Interactive workflow walkthrough →</a>
+        <div class="btn-row">
+          <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request">Request early access</a>
+          <a class="btn btn-ghost-dark" href="/pricing/">See beta &amp; production pricing</a>
+          <a class="arrow-link" href="/observatory/">Walk through a task →</a>
         </div>
       </div>
     </header>
 
-    <section class="oko-section">
-      <div class="oko-container">
-        <div class="oko-grid-3 fade-up">
-          <article class="oko-card oko-card--gold hover-lift">
+    <!-- Core Surfaces -->
+    <section class="band band-light" aria-labelledby="surfaces-title">
+      <div class="wrap">
+        <div class="plate-head">
+          <div class="plate-meta">
+            <span class="eyebrow">PLATE 01 · WORKSPACE ARCHITECTURE</span>
+          </div>
+          <h2 id="surfaces-title" class="h2">One block. Clear ownership.</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-light card-accent-amber">
             <div>
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                <span class="oko-eyebrow oko-eyebrow--mono" style="margin: 0;">01 · WORKSPACE UNIT</span>
-                <span class="oko-chip oko-chip--beta">beta</span>
+              <div class="card-top">
+                <span class="eyebrow">01 · WORKSPACE</span>
+                <span class="chip chip-beta">Early access · Beta</span>
               </div>
-              <h2 class="oko-h3">ThunderBlock</h2>
-              <p>
-                What you provision. One ThunderBlock isolates your mission state, Mnesia event bus, policy rules, and agent workers behind explicit capability boundaries (<code>:read</code>, <code>:mutate</code>, <code>:admin</code>, <code>:execute</code>).
-              </p>
+              <h3 class="h3" style="margin-top: 10px;">ThunderBlock</h3>
+              <p>What you provision and control. One block isolates mission state, Mnesia event bus, policy rules, and agent workers behind explicit capability boundaries (<code>:read</code>, <code>:mutate</code>, <code>:admin</code>, <code>:execute</code>).</p>
             </div>
-            <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--gold);">
-              Provisioned via Blockstrap · Cloud or dedicated cell
-            </p>
+            <p style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--amber-ink);">Provisioned via Blockstrap · Cloud or dedicated cell</p>
           </article>
 
-          <article id="prism" class="oko-card oko-card--teal hover-lift" style="scroll-margin-top: 88px;">
+          <article id="prism" class="card card-light card-accent-teal" style="scroll-margin-top: 90px;">
             <div>
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                <span class="oko-eyebrow oko-eyebrow--mono oko-eyebrow--teal" style="margin: 0;">02 · OPERATOR SURFACE</span>
-                <span class="oko-chip oko-chip--live">concept preview</span>
+              <div class="card-top">
+                <span class="eyebrow eyebrow-teal">02 · OPERATOR VIEW</span>
+                <span class="chip chip-dev">Concept preview</span>
               </div>
-              <h2 class="oko-h3">Prism</h2>
-              <p>
-                A wireframe for an operator console. It shows proposed actions, approval decisions, and review of persisted <code>ActionReceipt</code> and <code>LineageEdge</code> chains. Prism is an observation and sign-off surface—never an independent source of authority.
-              </p>
+              <h3 class="h3" style="margin-top: 10px;">Prism</h3>
+              <p>A wireframe for an operator console showing proposed actions, approval decisions, and persisted <code>ActionReceipt</code> and <code>LineageEdge</code> chains. Prism observes and signs off; it never mints authority on its own.</p>
             </div>
-            <p style="font-family: var(--font-mono); font-size: 0.78rem; color: #8ee3de;">
-              Read-mostly oversight · Zero implicit privilege escalation
-            </p>
+            <p style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--verdigris-ink);">Read-mostly oversight · No implicit privilege escalation</p>
           </article>
 
-          <article class="oko-card oko-card--teal hover-lift">
+          <article id="acorn" class="card card-light card-accent-teal" style="scroll-margin-top: 90px;">
             <div>
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-                <span class="oko-eyebrow oko-eyebrow--mono oko-eyebrow--teal" style="margin: 0;">03 · REFERENCE APPLICATION</span>
-                <span class="oko-chip oko-chip--live">concept preview</span>
+              <div class="card-top">
+                <span class="eyebrow eyebrow-teal">03 · REFERENCE APP</span>
+                <span class="chip chip-dev">Concept preview</span>
               </div>
-              <h2 class="oko-h3">ACORN</h2>
-              <p>
-                A reference application concept for receipt sealing, authority-decision correlation (<code>verify_persisted_edge/4</code>), and seal classification (<code>AcornReceiptSealClassification.classify/1</code>) in an illustrated governed workflow.
-              </p>
+              <h3 class="h3" style="margin-top: 10px;">ACORN</h3>
+              <p>A reference application concept for receipt sealing, authority-decision correlation (<code>verify_persisted_edge/4</code>), and seal classification (<code>AcornReceiptSealClassification.classify/1</code>).</p>
             </div>
-            <p style="font-family: var(--font-mono); font-size: 0.78rem; color: #8ee3de;">
-              <a href="#acorn-demo">Inspect the redacted ACORN wireframe ↓</a>
-            </p>
+            <a class="arrow-link" href="#acorn-demo">Inspect ACORN wireframe ↓</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="oko-section oko-section--elevated">
-      <div class="oko-container">
-        <div class="oko-grid-2 fade-up" style="align-items: center;">
+    <!-- Scoped Authority + Prism Wireframe -->
+    <section class="band band-dark" aria-labelledby="authority-title">
+      <div class="wrap">
+        <div class="split-even">
           <div>
-            <p class="oko-eyebrow oko-eyebrow--teal">WHAT YOU BUY &amp; WHO RUNS IT</p>
-            <h2 class="oko-h2">Scoped authority from first breath.</h2>
-            <ul class="oko-kv-list" style="margin-top: 1.25rem;">
-              <li>
-                <strong>Human operator owns the root grant.</strong> Agents cannot self-mint capabilities or widen their own scope.
-              </li>
-              <li>
-                <strong>PolicyGate sits in front of all 42 executors.</strong> Every tool call or mutation is validated against the caller's capability tier before execution.
-              </li>
-              <li>
-                <strong>Receipts seal before completion returns.</strong> Each consequential action writes a 17-field <code>ActionReceipt</code> and a cross-checked <code>LineageEdge</code>.
-              </li>
-              <li>
-                <strong>Untrusted code stays in K1 WASM cells.</strong> Third-party or synthesized skills execute in zero-import wasmtime NIF cells with hard fuel and wall-clock limits.
-              </li>
+            <span class="eyebrow">HOW A BLOCK BEHAVES</span>
+            <h2 id="authority-title" class="h2" style="margin-top: 10px;">Scoped authority from the first command.</h2>
+            <ul class="kv-list" style="margin-top: 22px;">
+              <li><strong>The owner holds the root grant.</strong> Agents cannot self-mint capabilities or widen their own scope.</li>
+              <li><strong>PolicyGate stands in front of all 42 executors.</strong> Every tool call or mutation checks the caller's tier before code runs.</li>
+              <li><strong>Receipts seal before completion returns.</strong> Each consequential action writes a 17-field <code>ActionReceipt</code> and a cross-checked <code>LineageEdge</code>.</li>
+              <li><strong>Untrusted code stays in K1 WASM cells.</strong> Third-party or synthesized skills run in zero-import wasmtime NIF cells with hard fuel and wall-clock caps.</li>
             </ul>
+            <div class="btn-row">
+              <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=ThunderBlock%20Early%20Access">Request beta access</a>
+              <a class="arrow-link" href="/platform/">Read Thunderline spine →</a>
+            </div>
           </div>
 
-          <div id="hero-video-placeholder" class="oko-card" style="padding: 1.25rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--gold);">PRISM OPERATOR VIEW · REDACTED WIREFRAME</span>
-              <span class="oko-chip oko-chip--live">Prism · concept preview</span>
+          <figure class="diagram-plate">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap;">
+              <span class="eyebrow eyebrow-warm">PRISM OPERATOR VIEW · REDACTED WIREFRAME</span>
+              <span class="chip chip-dev">Concept preview</span>
             </div>
-            <svg viewBox="0 0 640 380" width="100%" role="img" aria-label="Redacted wireframe of the Prism operator console showing active ThunderBlock mission, policy gate queue, and sealed receipt inspector">
-              <rect width="640" height="380" rx="6" fill="#080d12" stroke="rgba(224,230,231,0.2)"/>
-              <rect x="0" y="0" width="640" height="34" rx="6" fill="#101820"/>
-              <circle cx="18" cy="17" r="4" fill="#c5c8ce"/>
-              <circle cx="32" cy="17" r="4" fill="#7f8792"/>
-              <circle cx="46" cy="17" r="4" fill="#526068"/>
-              <text x="68" y="21" fill="#b3b9bc" font-family="monospace" font-size="10">PRISM // THUNDERBLOCK CELL [REDACTED-ID: tb_01j8...9f]</text>
-              <rect x="520" y="9" width="104" height="16" rx="3" fill="rgba(127,135,146,0.2)" stroke="#7f8792"/>
-              <text x="530" y="20" fill="#8ee3de" font-family="monospace" font-size="9">GATE: ENFORCING</text>
+            <svg viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Redacted wireframe of the Prism operator console showing active agents, PolicyGate validation, and sealed ActionReceipt">
+              <rect width="600" height="360" rx="6" fill="#0E1012" stroke="#262B31"/>
+              <rect width="600" height="34" rx="6" fill="#16191D"/>
+              <text x="16" y="21" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">PRISM // THUNDERBLOCK CELL [REDACTED: tb_01j8...9f]</text>
+              <rect x="478" y="9" width="108" height="17" rx="3" fill="#0E1012" stroke="#42C2B6"/>
+              <text x="532" y="21" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9">GATE: ENFORCING</text>
 
               <!-- Left rail -->
-              <rect x="14" y="48" width="168" height="318" rx="4" fill="#0d141c" stroke="rgba(224,230,231,0.12)"/>
-              <text x="26" y="70" fill="#c5c8ce" font-family="monospace" font-size="9">ACTIVE AGENTS (3)</text>
-              <rect x="26" y="82" width="144" height="38" rx="3" fill="#141e28" stroke="#7f8792"/>
-              <text x="34" y="98" fill="#f4f0e7" font-family="monospace" font-size="9">actor: planner_01</text>
-              <text x="34" y="112" fill="#8ee3de" font-family="monospace" font-size="8">tier: :read | :mutate</text>
+              <rect x="14" y="48" width="166" height="298" rx="4" fill="#121519" stroke="#262B31"/>
+              <text x="26" y="68" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9">ACTIVE AGENTS</text>
+              <rect x="24" y="80" width="146" height="40" rx="3" fill="#16191D" stroke="#42C2B6"/>
+              <text x="32" y="96" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="9.5">planner_01</text>
+              <text x="32" y="111" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="8.5">:read | :mutate</text>
 
-              <rect x="26" y="128" width="144" height="38" rx="3" fill="#141e28" stroke="rgba(224,230,231,0.12)"/>
-              <text x="34" y="144" fill="#f4f0e7" font-family="monospace" font-size="9">actor: k1_cell_exec</text>
-              <text x="34" y="158" fill="#c5c8ce" font-family="monospace" font-size="8">tier: :execute (hermetic)</text>
+              <rect x="24" y="128" width="146" height="40" rx="3" fill="#16191D" stroke="#262B31"/>
+              <text x="32" y="144" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="9.5">k1_cell_exec</text>
+              <text x="32" y="159" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="8.5">:execute (hermetic)</text>
 
-              <text x="26" y="192" fill="#c5c8ce" font-family="monospace" font-size="9">REDACTED TENANT SCOPE</text>
-              <rect x="26" y="202" width="120" height="10" rx="2" fill="#23303a"/>
-              <rect x="26" y="218" width="96" height="10" rx="2" fill="#23303a"/>
-              <rect x="26" y="234" width="136" height="10" rx="2" fill="#23303a"/>
+              <text x="26" y="196" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="8.5">REDACTED TENANT SCOPE</text>
+              <rect x="26" y="206" width="124" height="9" rx="2" fill="#262B31"/>
+              <rect x="26" y="222" width="96" height="9" rx="2" fill="#262B31"/>
 
-              <!-- Main panel -->
-              <rect x="194" y="48" width="432" height="154" rx="4" fill="#0d141c" stroke="rgba(224,230,231,0.12)"/>
-              <text x="210" y="70" fill="#8ee3de" font-family="monospace" font-size="9">POLICY GATE · ACTION VALIDATION</text>
-              <text x="210" y="92" fill="#f4f0e7" font-family="sans-serif" font-size="13" font-weight="600">Thundercrown.PolicyGate.validate_and_execute/2</text>
-              <rect x="210" y="106" width="400" height="28" rx="3" fill="rgba(127,135,146,0.14)" stroke="#7f8792"/>
-              <text x="220" y="124" fill="#8ee3de" font-family="monospace" font-size="10">ALLOW · capability :mutate · executor Crown.Manual.ArtifactWrite</text>
-              <rect x="210" y="142" width="400" height="28" rx="3" fill="rgba(197,200,206,0.10)" stroke="#c5c8ce"/>
-              <text x="220" y="160" fill="#c5c8ce" font-family="monospace" font-size="10">DENY  · capability :execute · out-of-scope egress blocked</text>
+              <!-- PolicyGate Panel -->
+              <rect x="192" y="48" width="394" height="142" rx="4" fill="#121519" stroke="#262B31"/>
+              <text x="206" y="68" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9">POLICY GATE · ACTION VALIDATION</text>
+              <text x="206" y="90" fill="#F4F0E8" font-family="'Instrument Sans', sans-serif" font-size="13" font-weight="600">Thundercrown.PolicyGate.validate_and_execute/2</text>
+              <rect x="206" y="104" width="366" height="30" rx="3" fill="#0E1B1A" stroke="#42C2B6"/>
+              <text x="216" y="123" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9.5">ALLOW · :mutate · Crown.Manual.ArtifactWrite</text>
+              <rect x="206" y="142" width="366" height="30" rx="3" fill="#231413" stroke="#F2796B"/>
+              <text x="216" y="161" fill="#F2796B" font-family="'JetBrains Mono', monospace" font-size="9.5">DENY  · :execute · external egress outside scope</text>
 
-              <!-- Bottom panel: ActionReceipt -->
-              <rect x="194" y="214" width="432" height="152" rx="4" fill="#0d141c" stroke="rgba(224,230,231,0.12)"/>
-              <text x="210" y="236" fill="#c5c8ce" font-family="monospace" font-size="9">SEALED ACTIONRECEIPT · 17 @seal_fields</text>
-              <text x="210" y="258" fill="#b3b9bc" font-family="monospace" font-size="10">seal_hash:     sha256:9f4c2e8a...d41b08c3</text>
-              <text x="210" y="276" fill="#b3b9bc" font-family="monospace" font-size="10">lineage_edge:  verified (verify_persisted_edge/4 -&gt; :ok)</text>
-              <text x="210" y="294" fill="#b3b9bc" font-family="monospace" font-size="10">classification: :current_valid</text>
-              <rect x="210" y="310" width="210" height="12" rx="2" fill="#1e2933"/>
-              <text x="216" y="319" fill="#8e989e" font-family="monospace" font-size="8">[PAYLOAD REDACTED FOR PUBLIC SITE]</text>
-              <text x="210" y="346" fill="#8e989e" font-family="monospace" font-size="9">Loom operator walkthrough video coming soon · Redacted UI wireframe</text>
+              <!-- Receipt Panel -->
+              <rect x="192" y="202" width="394" height="144" rx="4" fill="#121519" stroke="#262B31"/>
+              <text x="206" y="222" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="9">SEALED ACTIONRECEIPT · 17 @seal_fields</text>
+              <text x="206" y="246" fill="#F4F0E8" font-family="'JetBrains Mono', monospace" font-size="10">seal_hash:      sha256:9f4c2e8a...d41b08c3</text>
+              <text x="206" y="266" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">lineage_edge:   verify_persisted_edge/4 -&gt; :ok</text>
+              <text x="206" y="286" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">classification: :current_valid</text>
+              <text x="206" y="324" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="8.5">Redacted wireframe illustration · Not live customer data</text>
             </svg>
-          </div>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="acorn-demo" class="oko-section" style="scroll-margin-top: 76px;">
-      <div class="oko-container">
-        <div class="oko-chip-row" style="margin-bottom: 1rem;">
-          <span class="oko-eyebrow oko-eyebrow--teal" style="margin: 0;">REFERENCE WORKFLOW · #ACORN-DEMO</span>
-          <span class="oko-chip oko-chip--live">ACORN · concept preview</span>
-        </div>
-        <h2 class="oko-h2">ACORN: proving the receipt spine on real workflows.</h2>
-        <p class="oko-lead">
-          The ACORN wireframe illustrates a four-stage governed workflow. Our <a href="/observatory/">Observatory walkthrough</a> shows the same decision path. This is a concept preview, not a live application.
-        </p>
-
-        <div class="oko-card fade-up" style="margin-top: 1.75rem;">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
-            <span style="font-family: var(--font-mono); font-size: 0.76rem; color: #8ee3de;">ACORN RECEIPT &amp; LINEAGE CORRELATION SURFACE (REDACTED WIREFRAME)</span>
-            <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-faint);">AcornAuthorityDecisionCorrelation.verify_persisted_edge/4</span>
+    <!-- Block Apps Full Catalog -->
+    <section id="ivar" class="band band-stone" style="scroll-margin-top: 84px;" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="plate-head">
+          <div class="plate-meta">
+            <span class="eyebrow">PLATE 02 · BLOCK APPS</span>
+            <span class="eyebrow eyebrow-teal">IN DEVELOPMENT, CONCEPTS &amp; RESEARCH</span>
           </div>
+          <h2 id="catalog-title" class="h2">Block apps and research tracks: IVAR, ACORN, DORIS, ACE, ATLAS.</h2>
+          <p class="lead">
+            Applications in development, concept previews, and research tracks. Each entry below states its own scope and development status.
+          </p>
+        </div>
 
-          <svg viewBox="0 0 960 300" width="100%" role="img" aria-label="ACORN reference application wireframe showing 4 stages: Proposal, Authority Grant, ActionReceipt Seal, and Lineage Edge Verification">
-            <rect width="960" height="300" rx="6" fill="#070c11" stroke="rgba(224,230,231,0.18)"/>
+        <div class="grid-2">
+          <article class="card card-light card-accent-amber" style="grid-column: 1 / -1;">
+            <div>
+              <div class="card-top">
+                <h3 class="h3">IVAR</h3>
+                <span class="chip chip-dev">In development</span>
+              </div>
+              <p><strong>Field sketch to finished drawing.</strong> In development; planned deliverables: <strong>PDF</strong>, <strong>PNG</strong>, and <strong>DXF</strong>.</p>
+              <div class="ivar-formats" aria-label="IVAR planned deliverables: PDF, PNG, and DXF">
+                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-light-muted); align-self: center; text-transform: uppercase; letter-spacing: 0.06em;">Planned deliverables:</span>
+                <span class="format-pill">PDF</span>
+                <span class="format-pill">PNG</span>
+                <span class="format-pill">DXF</span>
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top: 12px;">
+              <a class="btn btn-carbon" href="mailto:mo@okoholding.com?subject=IVAR%20Inquiry">Ask about IVAR</a>
+            </div>
+          </article>
 
+          <article id="acorn-demo" class="card card-light card-accent-teal" style="scroll-margin-top: 90px;">
+            <div>
+              <div class="card-top">
+                <h3 class="h3">ACORN</h3>
+                <span class="chip chip-dev">Concept preview</span>
+              </div>
+              <p>Reference workflow concept illustrating four stages: Propose, PolicyGate Authorize, 17-field <code>ActionReceipt</code> Seal, and <code>LineageEdge</code> Cross-Verify via <code>verify_persisted_edge/4</code>. Concept preview, not a live shipped app.</p>
+            </div>
+            <div class="btn-row" style="margin-top: 12px;">
+              <a class="arrow-link" href="/observatory/">Walk through the 4 stages →</a>
+              <a class="arrow-link" href="/docs/#snippet-10">See classifier code →</a>
+            </div>
+          </article>
+
+          <article class="card card-light card-accent-carbon">
+            <div>
+              <div class="card-top">
+                <h3 class="h3">DORIS</h3>
+                <span class="chip chip-soon">Research · not a released product</span>
+              </div>
+              <p>Retrieval and synthesis; governed business ops research. Not a released product.</p>
+            </div>
+          </article>
+
+          <article class="card card-light card-accent-carbon">
+            <div>
+              <div class="card-top">
+                <h3 class="h3">ACE</h3>
+                <span class="chip chip-soon">Coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card-light card-accent-carbon">
+            <div>
+              <div class="card-top">
+                <h3 class="h3">ATLAS</h3>
+                <span class="chip chip-soon">Research · not a released product</span>
+              </div>
+              <p>Multi-hive planning research. Not a released product.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACORN 4-stage schematic -->
+    <section class="band band-light" aria-labelledby="acorn-flow-title">
+      <div class="wrap">
+        <div class="plate-head">
+          <div class="plate-meta">
+            <span class="eyebrow eyebrow-teal">PLATE 03 · ACORN FOUR-STAGE SPINE</span>
+            <span class="chip chip-dev">Redacted concept wireframe</span>
+          </div>
+          <h2 id="acorn-flow-title" class="h2">How every governed workflow seals its proof.</h2>
+        </div>
+
+        <figure class="diagram-plate">
+          <svg viewBox="0 0 920 240" width="920" height="240" role="img" aria-label="ACORN 4-stage flow: Propose, Authorize at PolicyGate, Seal 17-field ActionReceipt, and Cross-Verify LineageEdge">
+            <rect width="920" height="240" rx="6" fill="#0E1012"/>
             <!-- Stage 1 -->
-            <rect x="20" y="24" width="215" height="252" rx="5" fill="#0f171f" stroke="rgba(224,230,231,0.15)"/>
-            <text x="36" y="50" fill="#c5c8ce" font-family="monospace" font-size="10">01 · PROPOSE</text>
-            <text x="36" y="76" fill="#f4f0e7" font-family="Georgia, serif" font-size="16">Mission Step</text>
-            <text x="36" y="102" fill="#b3b9bc" font-family="monospace" font-size="10">step_id: stp_88a1c</text>
-            <text x="36" y="120" fill="#b3b9bc" font-family="monospace" font-size="10">domain: :acorn_ops</text>
-            <rect x="36" y="140" width="180" height="12" rx="2" fill="#1d2833"/>
-            <rect x="36" y="158" width="150" height="12" rx="2" fill="#1d2833"/>
-            <text x="36" y="196" fill="#8e989e" font-family="monospace" font-size="9">MessageReceipt.seal/2</text>
-            <text x="36" y="214" fill="#8ee3de" font-family="monospace" font-size="9">status: :sealed</text>
+            <rect x="20" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#262B31"/>
+            <text x="36" y="48" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">01 · PROPOSE</text>
+            <text x="36" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">Mission Step</text>
+            <text x="36" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">step_id: stp_88a1c</text>
+            <text x="36" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">domain: :acorn_ops</text>
+            <text x="36" y="168" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">MessageReceipt.seal/2</text>
+            <text x="36" y="188" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">status: :sealed</text>
 
             <!-- Stage 2 -->
-            <rect x="255" y="24" width="215" height="252" rx="5" fill="#0f171f" stroke="#c5c8ce"/>
-            <text x="271" y="50" fill="#c5c8ce" font-family="monospace" font-size="10">02 · AUTHORIZE</text>
-            <text x="271" y="76" fill="#f4f0e7" font-family="Georgia, serif" font-size="16">PolicyGate Check</text>
-            <text x="271" y="102" fill="#b3b9bc" font-family="monospace" font-size="10">tier: :mutate</text>
-            <text x="271" y="120" fill="#b3b9bc" font-family="monospace" font-size="10">authz_actor: op_REDACTED</text>
-            <rect x="271" y="140" width="182" height="24" rx="3" fill="rgba(127,135,146,0.16)" stroke="#7f8792"/>
-            <text x="280" y="156" fill="#8ee3de" font-family="monospace" font-size="9">DECISION: :authorized</text>
-            <text x="271" y="196" fill="#8e989e" font-family="monospace" font-size="9">42 Crown Executors</text>
-            <text x="271" y="214" fill="#c5c8ce" font-family="monospace" font-size="9">telemetry != authz_actor</text>
+            <rect x="246" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#E89B22"/>
+            <text x="262" y="48" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">02 · AUTHORIZE</text>
+            <text x="262" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">PolicyGate Check</text>
+            <text x="262" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">tier: :mutate</text>
+            <text x="262" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">authz_actor != telemetry</text>
+            <rect x="262" y="146" width="170" height="26" rx="3" fill="#0E1B1A" stroke="#42C2B6"/>
+            <text x="347" y="163" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">DECISION: :authorized</text>
+            <text x="262" y="194" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9.5">42 Crown Executors</text>
 
             <!-- Stage 3 -->
-            <rect x="490" y="24" width="215" height="252" rx="5" fill="#0f171f" stroke="#7f8792"/>
-            <text x="506" y="50" fill="#8ee3de" font-family="monospace" font-size="10">03 · SEAL RECEIPT</text>
-            <text x="506" y="76" fill="#f4f0e7" font-family="Georgia, serif" font-size="16">ActionReceipt (17)</text>
-            <text x="506" y="102" fill="#b3b9bc" font-family="monospace" font-size="10">action_id: act_410f</text>
-            <text x="506" y="120" fill="#b3b9bc" font-family="monospace" font-size="10">evidence_refs: [2 refs]</text>
-            <text x="506" y="138" fill="#b3b9bc" font-family="monospace" font-size="10">seal_version: :v1</text>
-            <rect x="506" y="154" width="182" height="24" rx="3" fill="#16222c"/>
-            <text x="514" y="170" fill="#e8c59b" font-family="monospace" font-size="9">sha256: 7c1e...b902</text>
-            <text x="506" y="204" fill="#8ee3de" font-family="monospace" font-size="9">classify/1 -&gt;</text>
-            <text x="506" y="220" fill="#8ee3de" font-family="monospace" font-size="9">:current_valid</text>
+            <rect x="472" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#42C2B6"/>
+            <text x="488" y="48" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">03 · SEAL RECEIPT</text>
+            <text x="488" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">ActionReceipt (17)</text>
+            <text x="488" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">action_id: act_410f</text>
+            <text x="488" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">evidence_refs: [2 refs]</text>
+            <rect x="488" y="146" width="170" height="26" rx="3" fill="#0E1012" stroke="#E89B22"/>
+            <text x="573" y="163" text-anchor="middle" fill="#E89B22" font-family="'JetBrains Mono', monospace" font-size="10">sha256: 7c1e...b902</text>
+            <text x="488" y="194" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="9.5">classify/1 -&gt; :current_valid</text>
 
             <!-- Stage 4 -->
-            <rect x="725" y="24" width="215" height="252" rx="5" fill="#0f171f" stroke="#7f8792"/>
-            <text x="741" y="50" fill="#8ee3de" font-family="monospace" font-size="10">04 · CROSS-VERIFY</text>
-            <text x="741" y="76" fill="#f4f0e7" font-family="Georgia, serif" font-size="16">LineageEdge Check</text>
-            <text x="741" y="102" fill="#b3b9bc" font-family="monospace" font-size="10">edge_id: edg_99c2</text>
-            <text x="741" y="120" fill="#b3b9bc" font-family="monospace" font-size="10">source -&gt; receipt_hash</text>
-            <rect x="741" y="140" width="182" height="24" rx="3" fill="rgba(127,135,146,0.16)" stroke="#7f8792"/>
-            <text x="750" y="156" fill="#8ee3de" font-family="monospace" font-size="9">CORRELATION: :verified</text>
-            <text x="741" y="196" fill="#8e989e" font-family="monospace" font-size="9">Tamper requires dual</text>
-            <text x="741" y="214" fill="#8e989e" font-family="monospace" font-size="9">table hash rewrite</text>
+            <rect x="698" y="24" width="202" height="192" rx="5" fill="#16191D" stroke="#42C2B6"/>
+            <text x="714" y="48" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">04 · CROSS-VERIFY</text>
+            <text x="714" y="76" fill="#F4F0E8" font-family="Georgia, serif" font-size="18">LineageEdge</text>
+            <text x="714" y="106" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">edge_id: edg_99c2</text>
+            <text x="714" y="126" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="10">verify_persisted_edge/4</text>
+            <rect x="714" y="146" width="170" height="26" rx="3" fill="#0E1B1A" stroke="#42C2B6"/>
+            <text x="799" y="163" text-anchor="middle" fill="#42C2B6" font-family="'JetBrains Mono', monospace" font-size="10">CORRELATION: :verified</text>
+            <text x="714" y="194" fill="#A8B0B8" font-family="'JetBrains Mono', monospace" font-size="9.5">Dual-table hash check</text>
           </svg>
-
-          <div class="oko-cta-row" style="margin-top: 1.5rem; justify-content: space-between;">
-            <span style="font-size: 0.88rem; color: var(--ink-dim);">
-              Customer-specific mission payloads are redacted in public views. Full code patterns are published in <a href="/docs/">/docs</a> and <a href="/security/">/security</a>.
-            </span>
-            <a class="oko-btn-gold hover-lift" href="mailto:mo@okoholding.com?subject=ThunderBlock%20workspace%20request">Discuss a beta workspace</a>
-          </div>
-        </div>
+          <figcaption class="diagram-plate-caption">Redacted wireframe illustration. Full code patterns are published in /docs and /security.</figcaption>
+        </figure>
       </div>
     </section>
   </main>
 
-  <footer class="oko-footer">
-    <div class="oko-footer-inner">
-      <div class="oko-footer-grid">
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
         <div>
-          <a href="/" class="oko-footer-brand">
-            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 88 88" aria-hidden="true"><defs><linearGradient id="oko-bolt-foot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFEB3B"/><stop offset="50%" stop-color="#FFC107"/><stop offset="100%" stop-color="#FF9800"/></linearGradient></defs><circle cx="17" cy="19" r="3.1" fill="#e6b477"/><circle cx="71" cy="19" r="3.1" fill="#e6b477"/><circle cx="17" cy="29" r="3.1" fill="#dc8f78"/><circle cx="71" cy="29" r="3.1" fill="#dc8f78"/><circle cx="17" cy="39" r="3.1" fill="#cc869b"/><circle cx="71" cy="39" r="3.1" fill="#cc869b"/><circle cx="17" cy="49" r="3.1" fill="#a291bd"/><circle cx="71" cy="49" r="3.1" fill="#a291bd"/><circle cx="17" cy="59" r="3.1" fill="#879ab9"/><circle cx="71" cy="59" r="3.1" fill="#879ab9"/><circle cx="17" cy="69" r="3.1" fill="#7eacaf"/><circle cx="71" cy="69" r="3.1" fill="#7eacaf"/><circle cx="44" cy="7" r="3.1" fill="#ead1a7"/><circle cx="44" cy="81" r="3.1" fill="#7eacaf"/><path d="M49 20 30 47h12l-4 22 21-30H46z" fill="url(#oko-bolt-foot)"/></svg>
+          <a class="brand-link" href="/" aria-label="OKO Holding Corporation home">
+            <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+              <rect x="10" y="10" width="44" height="44" rx="2" fill="none" stroke="#F4F0E8" stroke-opacity="0.22" stroke-width="1.25"/>
+              <g fill="#F4F0E8"><circle cx="10" cy="10" r="3.5"/><circle cx="32" cy="10" r="3.5"/><circle cx="54" cy="10" r="3.5"/><circle cx="10" cy="32" r="3.5"/><circle cx="54" cy="32" r="3.5"/><circle cx="10" cy="54" r="3.5"/><circle cx="32" cy="54" r="3.5"/><circle cx="54" cy="54" r="3.5"/></g>
+              <path d="M35.5 16L22.5 34.5H31.5L28.5 48L41.5 29.5H32.5Z" fill="#E89B22"/>
+            </svg>
             <span>OKO</span>
           </a>
-          <p class="oko-footer-summary">Thunderline turns every agent action into a byte-verifiable receipt your auditor can replay.</p>
-          <p class="oko-footer-meta">OKO HOLDING CORPORATION · DELAWARE C-CORP · JUPITER, FL</p>
+          <p class="footer-tagline">There was always a better way.</p>
+          <p class="footer-meta">OKO HOLDING CORPORATION · DELAWARE C-CORP · JUPITER, FL</p>
         </div>
-        <div class="oko-footer-col">
-          <h2>Product &amp; Platform</h2>
+        <div class="footer-col">
+          <h2>Products</h2>
           <ul>
-            <li><a href="/product/" aria-current="page">ThunderBlock (beta)</a></li>
-            <li><a href="/platform/">Thunderline Substrate</a></li>
-            <li><a href="/observatory/">Observatory Walkthrough</a></li>
-            <li><a href="/substrate.html">Substrate 3D Scene</a></li>
+            <li><a href="/platform/">Thunderline</a></li>
+            <li><a href="/product/" aria-current="page">ThunderBlock &amp; Apps</a></li>
             <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/observatory/">Sample workflow</a></li>
+            <li><a href="/substrate.html">Approval path</a></li>
           </ul>
         </div>
-        <div class="oko-footer-col">
-          <h2>Engineering &amp; Trust</h2>
+        <div class="footer-col">
+          <h2>Engineering</h2>
           <ul>
-            <li><a href="/docs/">Documentation (10 Snippets)</a></li>
-            <li><a href="/security/">Security &amp; Receipt Spine</a></li>
-            <li><a href="/status/">System Status</a></li>
+            <li><a href="/docs/">Documentation</a></li>
+            <li><a href="/security/">Security &amp; records</a></li>
+            <li><a href="/status/">System status</a></li>
             <li><a href="/changelog/">Changelog</a></li>
-            <li><a href="https://github.com/Thunderblok/Landing" rel="noopener">GitHub (Site · Apache 2.0) ↗</a></li>
+            <li><a href="https://github.com/Thunderblok/Landing" rel="noopener">Site source (Apache 2.0) ↗</a></li>
           </ul>
         </div>
-        <div class="oko-footer-col">
+        <div class="footer-col">
           <h2>Company</h2>
           <ul>
             <li><a href="/company/">About OKO</a></li>
-            <li><a href="/team/">Leadership Team</a></li>
-            <li><a href="/jobs/">Careers</a></li>
-            <li><a href="/investors/">Investor Materials</a></li>
-            <li><a href="mailto:mo@okoholding.com">mo@okoholding.com</a></li>
+            <li><a href="/team/">Founder</a></li>
+            <li><a href="/jobs/">Jobs</a></li>
+            <li><a href="/press/">Press &amp; brand kit</a></li>
+            <li><a href="/investors/">Company brief</a></li>
           </ul>
         </div>
       </div>
-      <div class="oko-footer-bottom">
+      <div class="footer-bottom">
         <div>© 2026 OKO Holding Corporation. All rights reserved.</div>
-        <div class="oko-footer-legal">ThunderBlock is in governed beta; Prism and ACORN are concept previews. Every product surface carries an explicit maturity label.</div>
+        <div>ThunderBlock is in early access (beta); Prism and ACORN are concept previews; IVAR is in development; ACE is coming soon; DORIS and ATLAS are research (not released products).</div>
       </div>
     </div>
   </footer>
-
-  <script src="/assets/vendor/gsap-3.x/gsap.min.js"></script>
-  <script src="/assets/vendor/gsap-3.x/ScrollTrigger.min.js"></script>
-  <script src="/assets/vendor/gsap-3.x/Flip.min.js"></script>
-  <script src="/assets/vendor/lenis-1.x/lenis.min.js"></script>
-  <script src="/assets/js/polish.js"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      if (window.OKOPolish) {
-        window.OKOPolish.reveal(".fade-up");
-        window.OKOPolish.hover(".hover-lift");
-      }
-    });
-  </script>
+  <script defer src="/assets/js/site.js"></script>
 </body>
 </html>

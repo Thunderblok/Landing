@@ -1,446 +1,206 @@
 <!doctype html>
-<html lang="en" class="oko-dark oko-v3-secondary" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Investor Overview — OKO Holding Corporation</title>
-  <meta name="description" content="OKO Holding Corporation is an early-stage Delaware C-corp headquartered in Jupiter, Florida. Request investor materials from founder.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company Brief &amp; Technical Overview — OKO Holding Corporation</title>
+  <meta name="description" content="Plain corporate facts, product architecture map, public technical evidence, and known limits for OKO Holding Corporation.">
   <link rel="canonical" href="https://okoholding.com/investors/">
-  <meta property="og:title" content="Investor Overview — OKO Holding Corporation">
-  <meta property="og:description" content="OKO stewards Thunderline, a governed environment for agent work. Authorized actions are designed to leave reviewable records. Request investor materials.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://okoholding.com/investors/">
-  <meta property="og:image" content="https://okoholding.com/investors/og-image.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="OKO Holding Corporation investor overview and product map">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Investor Overview — OKO Holding Corporation">
-  <meta name="twitter:description" content="OKO stewards Thunderline, a governed environment for agent work. Authorized actions are designed to leave reviewable records. Request investor materials.">
-  <meta name="twitter:image" content="https://okoholding.com/investors/og-image.png">
-  <meta name="theme-color" content="#0b1117">
+  <meta name="theme-color" content="#07090D">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="preload" href="/assets/fonts/instrument-sans/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/brand/oko-tokens.css">
-  <link rel="stylesheet" href="/assets/css/polish.css">
-  <link rel="stylesheet" href="/assets/css/secondary-v3.css">
-  <style>
-    .investor-hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:start}
-    .investor-hero-grid .oko-lead{max-width:65ch}
-    .investor-hero-grid .oko-display-h1{font-size:clamp(46px,6.8vw,102px)}
-    .investor-fact-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px;padding-block:17px;border-block:1px solid var(--hairline)}
-    .investor-fact-strip div{display:grid;gap:4px}.investor-fact-strip dt{color:var(--teal);font-size:12px;letter-spacing:.08em;text-transform:uppercase}.investor-fact-strip dd{margin:0;color:var(--ink);font-weight:600}
-    .investor-hero-links{display:flex;gap:14px 24px;align-items:center;flex-wrap:wrap;margin-top:18px}.investor-hero-links .oko-arrow-link{color:var(--teal)}
-    .investor-contact{margin-top:26px;padding-top:18px;border-top:1px solid var(--hairline);font-size:14px;color:var(--ink-dim)}
-    .investor-contact p{margin:0 0 7px;line-height:1.5}
-    .investor-contact .oko-btn-gold{display:inline-flex;margin-top:8px}
-    .investor-details{margin-top:20px;max-width:590px;border-top:1px solid var(--hairline)}
-    .investor-details summary{list-style:none;position:relative;cursor:pointer;color:var(--gold);font-weight:700;padding:13px 30px 13px 0}
-    .investor-details summary::-webkit-details-marker{display:none}
-    .investor-details summary::after{content:"";position:absolute;top:20px;right:7px;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform 180ms}
-    .investor-details[open] summary::after{transform:rotate(225deg)}
-    .investor-details small{display:block;color:var(--ink-dim);font-size:13px;font-weight:400}
-    .investor-details p,.investor-pillars p,.investor-founder-note p{color:var(--ink-dim);line-height:1.6}
-    .investor-pillars{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
-    .investor-pillars li{min-width:0;padding-top:16px;border-top:1px solid var(--hairline)}
-    .investor-pillars h3{margin:0;font:500 25px/1.25 var(--oko-serif);color:var(--ink)}
-    .investor-pillars p{margin:8px 0 0}
-    .oko-v3-secondary .oko-section.investor-limits-section{padding:clamp(42px,6vw,78px) 0;background:#e6e3d8;color:#17252a}
-    .investor-limits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,7vw,120px)}
-    .investor-limits :is(.oko-h2,.oko-eyebrow){color:inherit}
-    .investor-limits-intro{max-width:35ch;color:#33484b}
-    .investor-status{margin:0;border-top:2px solid #33484b}
-    .investor-status > div{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:14px;border-bottom:1px solid #a7ada4;padding:15px 0}
-    .investor-status dt{font-weight:600;color:#33484b}
-    .investor-status dd{margin:0}
-    .investor-status small{display:block;margin-top:4px;color:#33484b;font-size:13px;line-height:1.5}
-    .investor-founder-note{margin-top:20px;padding-top:18px;border-top:2px solid var(--gold);max-width:56ch}
-    .investor-founder-note p{margin:0 0 16px}
-    .investor-packet-close{padding:clamp(34px,5vw,58px) 0;background:var(--bg-elevated);border-top:1px solid var(--hairline)}
-    .investor-packet-close .oko-container{display:flex;align-items:center;justify-content:space-between;gap:22px 30px;flex-wrap:wrap}
-    .investor-packet-close h2{font:500 clamp(34px,4vw,58px) var(--oko-serif);margin:0 0 8px;color:var(--ink)}
-    .investor-packet-close p{margin:0;color:var(--ink-dim)}
-
-    /* The public brief moves from an immersive opening to a warm evidence chapter. */
-    .oko-v3-secondary .oko-section.investor-questions{background:#152d32;color:#f1e9da}.investor-questions .oko-h2,.investor-questions .oko-eyebrow{color:inherit}.investor-questions p:not(.oko-eyebrow){max-width:65ch;line-height:1.65;color:#e2e6df}.investor-questions a{display:inline-block;margin-top:12px;color:#bce8dd}
-    .investor-pillars{position:relative;gap:0;border-top:2px solid #70ded4}
-    .investor-pillars::before{content:"";position:absolute;top:74px;left:10%;right:10%;height:2px;background:linear-gradient(90deg,#70ded4 0 34%,#efc783 34% 67%,#70ded4 67%)}
-    .investor-pillars li{position:relative;padding:22px 22px 22px 20px;border-top:0;border-left:1px solid #637e7b}
-    .investor-pillars li:first-child{border-left:0}
-    .investor-pillars li::before{content:"";position:relative;z-index:1;display:block;width:64px;height:64px;border:2px solid #70ded4;border-radius:50%;background:#152d32;box-shadow:0 0 0 6px #70ded422;margin-bottom:17px}
-    .investor-pillars li:nth-child(2)::before{border-color:#efc783;box-shadow:0 0 0 6px #efc78322}
-    .investor-pillars li:nth-child(3)::before{border-radius:8px}
-    .oko-v3-secondary .oko-section.investor-public-evidence{background:#e6e3d8;color:#17252a}.investor-public-evidence .oko-h2,.investor-public-evidence .oko-eyebrow{color:inherit}.investor-public-evidence p:not(.oko-eyebrow){color:#33484b;max-width:64ch}
-    .investor-evidence-links{display:flex;flex-wrap:wrap;gap:15px 26px;margin-top:28px}.investor-public-evidence .investor-evidence-links a{color:#185956}
-    .investor-email-fallback{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:13px;font-size:14px}.investor-email-fallback>span:first-child{user-select:text;color:var(--ink)}
-    .investor-email-fallback button{background:transparent;color:var(--teal);border:1px solid currentColor;border-radius:2px;padding:7px 10px;min-height:42px;cursor:pointer;font:600 13px var(--font-sans)}
-    .investor-email-fallback .copy-status{flex-basis:100%;min-height:1em;font-size:12px;color:var(--ink-dim)}
-    .investor-packet-close .investor-email-fallback{justify-content:flex-start}
-
-    .oko-v3-secondary .investor-public-evidence .investor-evidence-links .oko-arrow-link{color:#185956!important;border-bottom-color:#185956;text-decoration:underline;text-underline-offset:4px}
-    .oko-v3-secondary .investor-public-evidence .investor-evidence-links .oko-arrow-link:is(:hover,:focus-visible){color:#103d39!important;outline:2px solid #185956;outline-offset:4px}
-    .product-summary{display:block;font:400 14px/1.4 var(--font-sans);color:var(--ink-dim)}
-    .investor-feature-product .product-summary{color:#d7ebe7}
-    .investor-founder-note{max-width:56ch}
-    .investor-evidence-plate{width:100%;max-width:560px;box-sizing:border-box;padding:24px;margin:32px 0 0;background:#10262b;color:#f4f0e6;border:1px solid #56736e;box-shadow:none}
-    .plate-kicker{margin:0 0 10px;font-size:13px;line-height:1.45;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
-    .plate-route{display:grid;grid-template-columns:minmax(68px,1fr) minmax(0,1.4fr);grid-template-rows:1fr 1fr;position:relative;isolation:isolate;gap:12px;min-height:260px;overflow:hidden;padding:14px;background:#080e17;color:#ebe5d6;border:1px solid #56736e}
-    .plate-gate{grid-row:1/-1;display:grid;place-items:center;position:relative}
-    .plate-gate::after{content:"";position:absolute;left:50%;right:0;height:2px;background:#70ded4;z-index:-1}
-    .plate-gate i{width:64px;height:64px;display:grid;place-items:center;border:2px solid #efc783;border-radius:50%;background:#123039;box-shadow:0 0 0 6px #efc78322,0 0 18px #efc78366}
-    .plate-gate i::before{content:"";width:10px;height:18px;border:solid #efc783;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
-    .plate-branch{position:relative;display:flex;flex-direction:column;gap:2px;padding:6px 9px;background:#123039;border-left:2px solid #70ded4}
-    .plate-branch::before{content:"";position:absolute;top:50%;right:100%;width:11px;height:calc(50% + 5px);border:solid #70ded4;border-width:2px 0 0 2px}
-    .plate-branch-refused{border-color:#ef9f8e}
-    .plate-branch-refused::before{top:auto;bottom:50%;border:solid #ef9f8e;border-width:0 0 2px 2px}
-    .plate-branch small{font-size:13px;line-height:1.45;color:#bce8dd}
-    .plate-branch-refused small{color:#ffc3b5}
-    .investor-evidence-plate figcaption{margin-top:16px;color:#d7ebe7;font-size:14px;line-height:1.5}
-    .investor-evidence-plate figcaption a{display:block;width:max-content;max-width:100%;margin-top:8px;color:#70ded4;text-decoration:underline;text-underline-offset:3px}
-    .investor-diligence{padding-block:24px;border-top:1px solid var(--hairline)}
-    .investor-diligence h2{font:700 13px var(--font-sans);letter-spacing:.08em;color:var(--gold);text-transform:uppercase;margin:0 0 7px}
-    .investor-diligence ul{display:flex;flex-wrap:wrap;gap:0 14px;padding:0;margin:0;list-style:none}
-    .investor-diligence a,.diligence-progress a{display:inline-flex;min-height:44px;align-items:center;gap:4px;color:var(--ink);text-underline-offset:4px}
-    .investor-diligence a:is(:hover,[aria-current]),.diligence-progress a:is(:hover,[aria-current]){color:var(--teal)}
-    .investor-diligence a[aria-current],.diligence-progress a[aria-current]{font-weight:700}
-    .diligence-progress{position:sticky;top:68px;z-index:10;background:#102229;border-bottom:1px solid #637e7b}
-    .diligence-progress:not([data-active]){height:0;border:0;overflow:hidden}
-    .diligence-progress[data-active]{height:52px}
-    .diligence-progress-inner{display:flex;justify-content:space-between;gap:12px;font-size:13px}
-    .diligence-progress-list{display:flex;flex-wrap:wrap;gap:0 16px}
-    .diligence-progress-current,.diligence-progress-mobile{display:none}
-    .diligence-progress-mobile{position:relative}
-    .diligence-progress-mobile summary{display:list-item;align-content:center;min-height:44px;color:var(--gold);cursor:pointer}
-    .diligence-progress-mobile .diligence-progress-list{position:absolute;right:0;top:100%;min-width:176px;padding:5px 14px;background:#102229;border:1px solid #637e7b;box-shadow:0 8px 24px #080e1790}
-    .diligence-progress-mobile .diligence-progress-list a{display:flex}
-    .diligence-progress-current{align-items:center;min-height:44px;font-weight:700}
-    .investor-private-brief{max-width:760px;margin-top:26px;padding-top:20px;border-top:1px solid #637e7b}
-    .investor-private-brief h3{margin:0;font:500 26px/1.15 var(--oko-serif)}
-    .investor-private-brief p{margin:8px 0 0}
-    .investor-private-brief a{margin-top:8px}
-    main :is(section[aria-labelledby],section [id],#investor-diligence){scroll-margin-top:130px}
-    .investor-product-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px;max-width:880px;margin-top:26px}
-    .investor-product-index [data-product="platform"]{grid-column:1/-1;grid-row:1}
-    .investor-product-index [data-product="workspace"]{grid-column:1/-1;grid-row:2}
-    .investor-product-index a:not([data-product="platform"])::before{content:"";position:absolute;height:29px;width:2px;bottom:100%;left:50%;background:#6aa19b}
-    body.oko-page .investor-product-index a{display:flex;flex-direction:column;gap:8px;min-width:0;min-height:152px;padding:20px 20px 16px;position:relative;border:1px solid var(--hairline);color:var(--ink);background:var(--bg-elevated);text-decoration:none}
-    .investor-product-index a:after{content:"↗";position:absolute;right:14px;top:15px;color:var(--teal);font-size:20px}
-    body.oko-page .investor-product-index .investor-feature-product{background:#19383a;border-color:#6aa19b}
-    body.oko-page .investor-product-index a:is(:hover,:focus-visible){border-color:var(--teal);background:#15353a}
-    .investor-product-index a>strong{font:500 clamp(20px,2.05vw,29px)/1.1 var(--oko-serif);overflow-wrap:anywhere}
-    .investor-product-index a>small{margin-top:auto;color:var(--teal);font-size:13px;line-height:1.45;letter-spacing:.06em}
-    .map-glyph{order:-1;width:36px;height:36px;color:var(--teal);margin-bottom:4px}
-    .product-relationship{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-    .product-relationship li{border-top:2px solid #637e7b;padding:10px 2px;color:var(--ink-dim);font-size:14px;line-height:1.45}
-    .product-relationship strong{display:block;color:var(--ink);margin-bottom:4px}
-    .product-relationship li[data-highlight]{border-color:var(--teal);background:#152d32}
-    .product-relationship-caption{min-height:2em;color:#bce8dd;font-size:15px;line-height:1.5}
-    .brief-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin:16px 0}.brief-index div{border-top:1px solid #637e7b;padding-top:9px}.brief-index dt{font-weight:700}.brief-index dd{margin:3px 0 0;color:#e2e6df}
-    .investor-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
-    .investor-facts>div{border-top:1px solid var(--hairline);padding-top:9px}
-    .investor-facts dt{font-weight:700}
-    .investor-facts dd{margin:5px 0 0;color:var(--ink-dim)}
-    .investor-facts dd a{margin-top:0;text-decoration:underline;text-underline-offset:3px}
-    .investor-limits .investor-details{margin-top:0;border-color:#a7ada4}
-    .investor-limits .investor-details summary,.investor-limits .investor-details p{color:#33484b}
-    .investor-founder-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,6vw,88px);align-items:center}
-    .investor-founder-artifact{max-width:480px;width:100%;box-sizing:border-box;margin:28px 0 0;padding:clamp(20px,4vw,34px);display:flex;flex-direction:column;gap:18px;background:#123039;border:1px solid #637e7b;color:#ebe5d6}
-    .investor-founder-artifact .plate-kicker{display:block;color:#efc783}
-    .investor-founder-artifact strong{font:500 clamp(27px,4vw,42px)/1.1 var(--oko-serif)}
-    .investor-founder-artifact pre{margin:20px 0;padding-top:14px;border-top:1px solid #637e7b;color:#bce8dd;font-size:clamp(12px,2.5vw,16px);line-height:1.45}
-    .investor-founder-artifact a{text-decoration:underline;text-underline-offset:3px}
-    .oko-v3-secondary .investor-public-evidence .investor-founder-artifact p{color:#ebe5d6;max-width:40ch;margin:0}
-    .oko-v3-secondary .investor-public-evidence .investor-founder-artifact a{color:#70ded4}
-    .investor-founder-quote{font:500 clamp(32px,4vw,54px)/1.12 var(--oko-serif);letter-spacing:-.04em;color:var(--ink);margin:24px 0 0;max-width:20ch;border-left:3px solid #efc783;padding-left:24px}
-    @media(max-width:960px){
-      .investor-hero-grid{grid-template-columns:1fr;align-items:start}
-      .investor-evidence-plate{justify-self:start;width:calc(100% - 8px)}
-    }
-    @media(max-width:760px){
-      .oko-page-hero{padding-top:32px}
-      .investor-limits,.investor-pillars,.product-relationship,.investor-founder-grid{grid-template-columns:1fr}
-      .investor-product-index .investor-feature-product,.investor-product-index a[data-product="platform"]{grid-column:1/-1}
-      body.oko-page .investor-product-index a{min-height:120px;padding:18px}
-      .investor-product-index .product-summary{font-size:13px}
-      .diligence-progress-desktop{display:none}
-      .diligence-progress-mobile{display:block}
-      .diligence-progress-current{display:inline-flex}
-      .investor-pillars li,.investor-pillars li:first-child{border-left:2px solid #637e7b;padding:20px}
-      .investor-evidence-links{flex-direction:column}
-      .investor-fact-strip,.brief-index{grid-template-columns:1fr}
-      .investor-pillars::before{left:50px;right:auto;top:50px;bottom:50px;width:2px;height:auto;background:linear-gradient(#70ded4 0 34%,#efc783 34% 67%,#70ded4 67%)}
-      .investor-founder-artifact{aspect-ratio:auto;min-height:0;justify-content:flex-start;gap:20px}
-      .investor-founder-artifact pre{margin:8px 0}
-    }
-  </style>
-<link rel="stylesheet" href="/assets/css/oko-aplusc-inner.css">
+  <link rel="preload" href="/assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/Orbitron-wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/oko.css">
 </head>
-<body class="oko-page">
-  <a href="#main-content" class="oko-skip-link">Skip to content</a>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav class="oko-nav" aria-label="Primary navigation">
-    <div class="oko-nav-inner">
-      <a href="/" class="oko-nav-brand" aria-label="OKO Holding Corporation home">
-        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 88 88" aria-hidden="true"><defs><linearGradient id="oko-bolt-nav" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFEB3B"/><stop offset="50%" stop-color="#FFC107"/><stop offset="100%" stop-color="#FF9800"/></linearGradient></defs><circle cx="17" cy="19" r="3.1" fill="#e6b477"/><circle cx="71" cy="19" r="3.1" fill="#e6b477"/><circle cx="17" cy="29" r="3.1" fill="#dc8f78"/><circle cx="71" cy="29" r="3.1" fill="#dc8f78"/><circle cx="17" cy="39" r="3.1" fill="#cc869b"/><circle cx="71" cy="39" r="3.1" fill="#cc869b"/><circle cx="17" cy="49" r="3.1" fill="#a291bd"/><circle cx="71" cy="49" r="3.1" fill="#a291bd"/><circle cx="17" cy="59" r="3.1" fill="#879ab9"/><circle cx="71" cy="59" r="3.1" fill="#879ab9"/><circle cx="17" cy="69" r="3.1" fill="#7eacaf"/><circle cx="71" cy="69" r="3.1" fill="#7eacaf"/><circle cx="44" cy="7" r="3.1" fill="#ead1a7"/><circle cx="44" cy="81" r="3.1" fill="#7eacaf"/><path d="M49 20 30 47h12l-4 22 21-30H46z" fill="url(#oko-bolt-nav)"/></svg>
-        <span class="oko-nav-brand-word">OKO</span>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand-link" href="/" aria-label="OKO Holding Corporation home">
+        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+          <rect x="10" y="10" width="44" height="44" rx="2" fill="none" stroke="#F4F0E8" stroke-opacity="0.22" stroke-width="1.25"/>
+          <g fill="#F4F0E8"><circle cx="10" cy="10" r="3.5"/><circle cx="32" cy="10" r="3.5"/><circle cx="54" cy="10" r="3.5"/><circle cx="10" cy="32" r="3.5"/><circle cx="54" cy="32" r="3.5"/><circle cx="10" cy="54" r="3.5"/><circle cx="32" cy="54" r="3.5"/><circle cx="54" cy="54" r="3.5"/></g>
+          <path d="M35.5 16L22.5 34.5H31.5L28.5 48L41.5 29.5H32.5Z" fill="#E89B22"/>
+        </svg>
+        <span>OKO</span>
       </a>
-      <ul class="oko-nav-links">
-        <li><a href="/company/">Company</a></li>
-        <li><a href="/product/">Products</a></li>
-        <li><a href="/observatory/">Sample workflow</a></li>
-        <li><a href="/investors/" aria-current="page">Investors</a></li>
-      </ul>
-      <div class="oko-nav-actions">
-        <a href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Investor%20Materials%20Request" class="oko-nav-cta">Request investor materials</a>
-        <button class="oko-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="oko-mobile-drawer">
-          <span class="oko-nav-toggle-bar" aria-hidden="true"></span>
-        </button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="/platform/">Thunderline</a></li>
+          <li><a href="/product/">ThunderBlock</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/security/">Security</a></li>
+          <li><a href="/docs/">Docs</a></li>
+          <li><a href="/company/">Company</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-cta" href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Company%20Brief%20Request">Request brief</a>
+        <details class="mobile-nav">
+          <summary aria-label="Toggle navigation menu">Menu</summary>
+          <nav class="mobile-drawer" aria-label="Mobile navigation">
+            <ul>
+              <li><a href="/platform/">Thunderline <span aria-hidden="true">→</span></a></li>
+              <li><a href="/product/">ThunderBlock &amp; Apps <span aria-hidden="true">→</span></a></li>
+              <li><a href="/pricing/">Pricing <span aria-hidden="true">→</span></a></li>
+              <li><a href="/security/">Security <span aria-hidden="true">→</span></a></li>
+              <li><a href="/docs/">Docs <span aria-hidden="true">→</span></a></li>
+              <li><a href="/observatory/">Sample workflow <span aria-hidden="true">→</span></a></li>
+              <li><a href="/company/">Company <span aria-hidden="true">→</span></a></li>
+              <li><a href="/press/">Press kit <span aria-hidden="true">→</span></a></li>
+            </ul>
+            <a class="mobile-cta" href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Company%20Brief%20Request">Request company brief</a>
+          </nav>
+        </details>
       </div>
     </div>
-    <div class="oko-mobile-drawer" id="oko-mobile-drawer" aria-hidden="true">
-      <ul class="oko-mobile-drawer-links">
-        <li><a href="/company/">Company <span aria-hidden="true">→</span></a></li>
-        <li><a href="/product/">Products <span aria-hidden="true">→</span></a></li>
-        <li><a href="/observatory/">Sample workflow <span aria-hidden="true">→</span></a></li>
-        <li><a href="/investors/" aria-current="page">Investors <span aria-hidden="true">→</span></a></li>
-        <li><a href="/platform/">Thunderline <span aria-hidden="true">→</span></a></li>
-        <li><a href="/security/">Security &amp; records <span aria-hidden="true">→</span></a></li>
-        <li><a href="/docs/">Docs <span aria-hidden="true">→</span></a></li>
-      </ul>
-      <div class="oko-mobile-drawer-actions">
-        <a href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Investor%20Materials%20Request" class="oko-nav-cta">Request investor materials</a>
-      </div>
-    </div>
-  </nav>
+  </header>
 
-  <main id="main-content">
-    <header class="oko-page-hero">
-      <div class="oko-container investor-hero-grid">
-        <div>
-          <p class="oko-eyebrow">OKO HOLDING CORPORATION / INVESTOR OVERVIEW</p>
-          <h1 class="oko-display-h1">Investor <em>overview.</em></h1>
-          <p class="oko-lead">OKO is building human-directed AI infrastructure: Thunderline governs agent permissions; ThunderBlock turns those permissions into a beta workspace.</p>
-          <dl class="investor-fact-strip">
-            <div><dt>Company</dt><dd>Delaware C-corp</dd></div>
-            <div><dt>Stage</dt><dd>ThunderBlock beta</dd></div>
-            <div><dt>Investor brief</dt><dd>Available on request</dd></div>
-          </dl>
-          <div class="investor-contact">
-            <div class="investor-hero-links"><a class="oko-btn-gold" href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Investor%20Materials%20Request">Request investor materials</a><a class="oko-arrow-link" href="#investor-public-evidence">Read public diligence →</a></div>
-            <div class="investor-email-fallback"><span>mo@okoholding.com</span><button type="button" data-copy-email="mo@okoholding.com">Copy email address</button><span class="copy-status" role="status"></span></div>
-            <details class="investor-details">
-              <summary>Contact details</summary>
-              <p>Early-stage Delaware C-corp · Jupiter, Florida</p>
-              <p><a class="oko-arrow-link" href="#investor-founder-title">Meet the founder →</a></p>
-              <p class="investor-contact-process">Email the founder for the current company brief and product status.</p>
-            </details>
-          </div>
+  <main id="main">
+    <header class="page-hero">
+      <div class="hero-scanlines" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="eyebrow eyebrow-warm">OKO HOLDING CORPORATION · COMPANY BRIEF</p>
+        <h1 class="display-h1">Plain facts and <em>public architecture.</em></h1>
+        <p class="lead">
+          OKO Holding Corporation is an early-stage Delaware C-corporation headquartered in Jupiter, Florida. We are building Thunderline (in development) and ThunderBlock (early access beta). Public technical records are linked below; request the current company overview directly from Mo Perez, founder.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-tungsten" href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Company%20Brief%20Request">Request company overview</a>
+          <a class="btn btn-ghost-dark" href="/security/">Read security architecture</a>
+        </div>
+        <div class="email-strip" style="color: var(--ink-dark-muted);">
+          <span>mo@okoholding.com</span>
+          <button class="copy-btn" type="button" data-copy="mo@okoholding.com">Copy email</button>
+          <span class="copy-status" role="status" aria-live="polite"></span>
         </div>
       </div>
     </header>
 
-    <nav id="investor-diligence" class="investor-diligence oko-container" aria-labelledby="investor-index-title">
-      <h2 id="investor-index-title">Diligence index</h2>
-      <ul>
-        <li><a href="#investor-questions-title">Quick facts</a></li>
-        <li><a href="#investor-stack-title">Product map</a></li>
-        <li><a href="#investor-public-evidence">Public materials</a></li>
-        <li><a href="#investor-evidence-title">How it works</a></li>
-        <li><a href="#investor-limits-title">Known limits</a></li>
-        <li><a href="#investor-founder-title">Founder</a></li>
-      </ul>
-    </nav>
-
-    <nav class="diligence-progress" aria-label="Current diligence section" hidden>
-      <div class="oko-container diligence-progress-inner">
-        <span class="diligence-progress-current"></span>
-        <details class="diligence-progress-mobile">
-          <summary>Sections</summary>
-          <div class="diligence-progress-list"></div>
-        </details>
-        <div class="diligence-progress-list diligence-progress-desktop"></div>
-      </div>
-    </nav>
-
-    <section class="investor-questions oko-section" aria-labelledby="investor-questions-title">
-      <div class="oko-container">
-        <h2 class="oko-h2" id="investor-questions-title">Quick facts.</h2>
-        <p>Delaware C-corp · founder-led · ThunderBlock beta.</p>
-        <dl class="investor-facts">
-          <div><dt>Company</dt><dd>Delaware C-corp in Jupiter, Florida</dd></div>
-          <div><dt>Founder</dt><dd><a href="#investor-founder-title">Founder-led</a></dd></div>
-          <div><dt>Product maturity</dt><dd>ThunderBlock beta. Prism and ACORN wireframes.</dd></div>
-          <div><dt>Public evidence</dt><dd>Published security design and code examples available for review.</dd></div>
-        </dl>
-        <div class="investor-private-brief">
-          <h3>Request details.</h3>
-          <p>Ask for the current commercial model, market view, traction, financing, and next milestone.</p>
-          <dl class="brief-index">
-            <div><dt>Commercial model</dt><dd>Request the current brief</dd></div>
-            <div><dt>Market view</dt><dd>Request the current brief</dd></div>
-            <div><dt>Traction</dt><dd>No production customer is publicly named</dd></div>
-            <div><dt>Financing and next milestone</dt><dd>Request the current brief</dd></div>
-          </dl>
-          <a class="oko-arrow-link" href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Investor%20Materials%20Request">Request the current brief →</a>
+    <section class="band band-light" aria-labelledby="brief-facts-title">
+      <div class="wrap">
+        <div class="plate-head">
+          <div class="plate-meta"><span class="eyebrow">PLATE 01 · QUICK FACTS</span></div>
+          <h2 id="brief-facts-title" class="h2">Company and product map.</h2>
         </div>
-      </div>
-    </section>
 
-    <section class="oko-section oko-section--elevated" aria-labelledby="investor-stack-title">
-      <div class="oko-container">
-        <p class="oko-eyebrow oko-eyebrow--teal">WHAT OKO BUILDS</p>
-        <h2 class="oko-h2" id="investor-stack-title">Product map.</h2>
-        <p class="oko-lead">Agent controls, a beta workspace, and two wireframes.</p>
-        <nav class="investor-product-index" aria-label="Explore the product map">
-          <a class="investor-feature-product" data-product="workspace" href="/product/"><strong>ThunderBlock</strong><span class="product-summary">Assigns tasks for approval and review.</span><small>BETA WORKSPACE</small></a>
-          <a data-product="platform" href="/platform/"><strong>Thunderline</strong><svg class="map-glyph" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M32 8v48M8 32h48M17 17l30 30"/></svg><span class="product-summary">Sets what AI agents may do.</span><small>AGENT CONTROLS</small></a>
-          <a data-product="examples" href="/product/#prism"><strong>Prism</strong><svg class="map-glyph" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M32 7 57 50H7Z"/><path d="M32 7v43M18 29h28"/></svg><span class="product-summary">Inspect the operator-view wireframe</span><small>WIREFRAME</small></a>
-          <a data-product="examples" href="/product/#acorn-demo"><strong>ACORN</strong><svg class="map-glyph" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M32 56V28M32 41C17 41 9 32 9 18c14 0 23 8 23 23m0 0c15 0 23-9 23-23-14 0-23 8-23 23M32 20c-6-5-6-11 0-16 6 5 6 11 0 16"/></svg><span class="product-summary">Inspect the ACORN wireframe</span><small>WIREFRAME</small></a>
-        </nav>
-        <p><a class="oko-arrow-link" href="/observatory/#proof">Try the illustrated workflow →</a></p>
-        <ul class="product-relationship" aria-label="How the products relate">
-          <li data-relationship="platform"><strong>Agent controls</strong>Thunderline sets which actions an agent may take.</li>
-          <li data-relationship="workspace"><strong>Beta workspace</strong>ThunderBlock brings those controls into task approval and review.</li>
-          <li data-relationship="examples"><strong>Wireframes</strong>Prism shows an operator view. ACORN shows a governed task concept.</li>
-        </ul>
-        <p class="product-relationship-caption" role="status">Explore a product to see how it fits.</p>
-        <details class="investor-details"><summary>Research concepts <small>DORIS, ATLAS, and REX / IVAR</small></summary><p>DORIS, ATLAS, and the REX / IVAR application lane are research concepts; they are not released products.</p></details>
-        <p style="margin-top:24px"><a class="oko-arrow-link" href="/security/#receipt-spine">Review action records →</a> &nbsp; <a class="oko-arrow-link" href="/docs/">Read code examples →</a></p>
-      </div>
-    </section>
-
-    <section class="oko-section investor-public-evidence" id="investor-public-evidence" aria-labelledby="investor-public-evidence-title">
-      <div class="oko-container">
-        <p class="oko-eyebrow oko-eyebrow--teal">PUBLIC TECHNICAL DILIGENCE</p>
-        <h2 class="oko-h2" id="investor-public-evidence-title">Public materials.</h2>
-        <p>Read the published security design and code examples. Ask the founder for platform diligence.</p>
-        <div class="investor-evidence-links"><a class="oko-arrow-link" href="/security/">Security and record design →</a><a class="oko-arrow-link" href="/docs/">Code examples →</a></div>
-        <figure class="investor-founder-artifact">
-          <figcaption><span class="plate-kicker">Published code excerpt</span><strong>Record design.</strong></figcaption>
-          <p>Published fields show what a reviewable action record is designed to contain.</p>
-          <pre><code>@seal_fields [
-  :receipt_id,
-  :envelope_version,
-  :action_id,
-  :domain,
-  :mission_id,
-  …</code></pre>
-          <a href="/docs/#snippet-4">Read the full seal specification →</a>
-        </figure>
-      </div>
-    </section>
-    <section class="oko-section" aria-labelledby="investor-evidence-title">
-      <div class="oko-container">
-        <p class="oko-eyebrow oko-eyebrow--teal">IMPLEMENTATION</p>
-        <h2 class="oko-h2" id="investor-evidence-title">How it works.</h2>
-        <ol class="investor-pillars">
-          <li>
-            <h3>Approve scope</h3>
-            <p>A person authorizes what the agent may do.</p>
-          </li>
-          <li>
-            <h3>Run within scope</h3>
-            <p>The agent works inside those permissions.</p>
-          </li>
-          <li>
-            <h3>Keep a record</h3>
-            <p>A reviewer can inspect the action and decision.</p>
-          </li>
-        </ol>
-        <figure class="investor-evidence-plate">
-          <p class="plate-kicker">Illustrated approval</p>
-          <div class="plate-route" aria-hidden="true">
-            <span class="plate-gate"><i></i></span>
-            <span class="plate-branch plate-branch-allowed"><small>In scope</small><strong>Local draft</strong></span>
-            <span class="plate-branch plate-branch-refused"><small>Refused</small><strong>External send</strong></span>
+        <div class="grid-2">
+          <div class="card card-light">
+            <div>
+              <span class="eyebrow">CORPORATE RECORD</span>
+              <ul class="kv-list" style="margin-top: 14px;">
+                <li><strong>Entity:</strong> OKO Holding Corporation, Delaware C-corporation</li>
+                <li><strong>Location:</strong> Jupiter, Florida, USA</li>
+                <li><strong>Founder:</strong> Mo Perez, founder (<a class="text-link" href="/team/">profile</a>)</li>
+                <li><strong>Current stage:</strong> ThunderBlock early access beta; Thunderline research substrate in development</li>
+                <li><strong>Public documentation:</strong> 10 Elixir &amp; SQL runtime snippets on <a class="text-link" href="/docs/">/docs</a> and full security model on <a class="text-link" href="/security/">/security</a></li>
+              </ul>
+            </div>
           </div>
-          <figcaption>Illustration only · no live system or customer data. <a href="/observatory/#proof">Explore the sample workflow →</a></figcaption>
-        </figure>
-        <details class="investor-details"><summary>Technical implementation notes</summary><p>PolicyGate checks capability grants before consequential actions. ActionReceipt uses 17 canonical fields for its deterministic seal; a persisted lineage edge links the action to its authority decision. Untrusted skill modules run in zero-import K1 WASM cells with fuel and wall-clock limits.</p><a class="oko-arrow-link" href="/docs/">Inspect the published code examples →</a></details>
-      </div>
-    </section>
 
-    <section class="oko-section investor-limits-section" aria-labelledby="investor-limits-title">
-      <div class="oko-container investor-limits">
-        <div>
-          <p class="oko-eyebrow">DILIGENCE</p>
-          <h2 class="oko-h2" id="investor-limits-title">Known limits.</h2>
-          <p class="investor-limits-intro">ThunderBlock is in beta. No production customer is publicly named; no public SLA or completed SOC 2 Type II audit.</p>
-        </div>
-        <details class="investor-details">
-          <summary>Read the current limits</summary>
-          <dl class="investor-status">
-          <div><dt>SOC 2 Type II</dt><dd><strong>No completed audit</strong><small>No completed SOC 2 Type II audit.</small></dd></div>
-          <div><dt>Record integrity</dt><dd><strong>Keyed seals pending</strong><small>Records and lineage cross-check; keyed seals are still in development.</small></dd></div>
-          <div><dt>Production status</dt><dd><strong>No production customer publicly named; no public SLA</strong><small>Prism and ACORN are wireframes. ThunderBlock is in beta.</small></dd></div>
-          </dl>
-          <p>Thunderline governs agent actions. Regulatory compliance remains the user’s responsibility.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="oko-section" aria-labelledby="investor-founder-title">
-      <div class="oko-container investor-founder-grid">
-        <div>
-          <p class="oko-eyebrow">Founder</p>
-          <h2 class="oko-h2" id="investor-founder-title">Founder-led.</h2>
-          <div class="investor-founder-note">
-            <p>U.S. Army veteran and systems builder. Mo leads OKO’s product direction, governance architecture, and company strategy from Jupiter, Florida.</p>
-            <a class="oko-arrow-link" href="/team/">Read the founder’s profile →</a>
+          <div class="card card-light">
+            <div>
+              <span class="eyebrow eyebrow-teal">PRODUCT ARCHITECTURE</span>
+              <ul class="kv-list" style="margin-top: 14px;">
+                <li><strong><a class="text-link" href="/platform/">Thunderline</a></strong> — Governed operating substrate with a 13-domain Elixir/OTP spine and neural cellular automata research (in development).</li>
+                <li><strong><a class="text-link" href="/product/">ThunderBlock</a></strong> — An early-access managed workspace you control on the Thunderline substrate (early access beta).</li>
+                <li><strong><a class="text-link" href="/product/#prism">Prism</a> &amp; <a class="text-link" href="/product/#acorn">ACORN</a></strong> — Operator console and governed-workflow reference wireframes (concept previews).</li>
+                <li><strong><a class="text-link" href="/product/#ivar">IVAR</a></strong> — Field sketch to finished drawing; planned deliverables PDF, PNG, and DXF (in development). <strong>ACE</strong> — Coming soon.</li>
+                <li><strong>DORIS &amp; ATLAS</strong> — DORIS: retrieval and synthesis; governed business ops research. ATLAS: multi-hive planning research (research · not released products).</li>
+              </ul>
+            </div>
           </div>
-          <p class="investor-founder-quote">Human authority. Reviewable actions.</p>
         </div>
       </div>
     </section>
 
-    <section class="investor-packet-close" aria-labelledby="packet-title"><div class="oko-container"><div><h2 id="packet-title">Request the brief.</h2><p>Email the founder for current investor materials and a discussion of product status and open work.</p></div><div><a class="oko-btn-gold" href="mailto:mo@okoholding.com?subject=OKO%20Holding%20%E2%80%94%20Investor%20Materials%20Request">Request investor materials</a><div class="investor-email-fallback"><span>mo@okoholding.com</span><button type="button" data-copy-email="mo@okoholding.com">Copy email address</button><span class="copy-status" role="status"></span></div></div></div></section>
+    <section class="band band-stone" aria-labelledby="brief-limits-title">
+      <div class="wrap">
+        <div class="split-wide">
+          <div>
+            <div class="plate-head" style="margin-bottom: 20px;">
+              <div class="plate-meta"><span class="eyebrow">PLATE 02 · KNOWN LIMITS</span></div>
+              <h2 id="brief-limits-title" class="h2">Explicit boundaries today.</h2>
+            </div>
+            <p class="muted-light">
+              Reviewers get the current limitations upfront rather than discovering them later.
+            </p>
+            <div class="btn-row">
+              <a class="arrow-link" href="/security/#non-claims">Full non-claims list →</a>
+              <a class="arrow-link" href="/observatory/">Try sample workflow →</a>
+            </div>
+          </div>
+
+          <div class="card card-light card-accent-vermilion">
+            <div>
+              <ul class="nonclaims">
+                <li>ThunderBlock is in early access beta with no public uptime SLA yet.</li>
+                <li>No production customer is publicly named; no customer logos or case studies are published.</li>
+                <li>No completed SOC 2 Type II audit yet; roadmap targets Q1 2027.</li>
+                <li>Receipt seals are unkeyed SHA-256 (tamper-evident, not tamper-proof; keyed seals tracked in GH #3173).</li>
+                <li>Thunderline governs agent actions, not agent reasoning. Compliance posture remains the user's responsibility.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="oko-footer">
-    <div class="oko-footer-inner">
-      <div class="oko-footer-grid">
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
         <div>
-          <a href="/" class="oko-footer-brand">
-            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 88 88" aria-hidden="true"><defs><linearGradient id="oko-bolt-foot" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFEB3B"/><stop offset="50%" stop-color="#FFC107"/><stop offset="100%" stop-color="#FF9800"/></linearGradient></defs><circle cx="17" cy="19" r="3.1" fill="#e6b477"/><circle cx="71" cy="19" r="3.1" fill="#e6b477"/><circle cx="17" cy="29" r="3.1" fill="#dc8f78"/><circle cx="71" cy="29" r="3.1" fill="#dc8f78"/><circle cx="17" cy="39" r="3.1" fill="#cc869b"/><circle cx="71" cy="39" r="3.1" fill="#cc869b"/><circle cx="17" cy="49" r="3.1" fill="#a291bd"/><circle cx="71" cy="49" r="3.1" fill="#a291bd"/><circle cx="17" cy="59" r="3.1" fill="#879ab9"/><circle cx="71" cy="59" r="3.1" fill="#879ab9"/><circle cx="17" cy="69" r="3.1" fill="#7eacaf"/><circle cx="71" cy="69" r="3.1" fill="#7eacaf"/><circle cx="44" cy="7" r="3.1" fill="#ead1a7"/><circle cx="44" cy="81" r="3.1" fill="#7eacaf"/><path d="M49 20 30 47h12l-4 22 21-30H46z" fill="url(#oko-bolt-foot)"/></svg>
+          <a class="brand-link" href="/" aria-label="OKO Holding Corporation home">
+            <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+              <rect x="10" y="10" width="44" height="44" rx="2" fill="none" stroke="#F4F0E8" stroke-opacity="0.22" stroke-width="1.25"/>
+              <g fill="#F4F0E8"><circle cx="10" cy="10" r="3.5"/><circle cx="32" cy="10" r="3.5"/><circle cx="54" cy="10" r="3.5"/><circle cx="10" cy="32" r="3.5"/><circle cx="54" cy="32" r="3.5"/><circle cx="10" cy="54" r="3.5"/><circle cx="32" cy="54" r="3.5"/><circle cx="54" cy="54" r="3.5"/></g>
+              <path d="M35.5 16L22.5 34.5H31.5L28.5 48L41.5 29.5H32.5Z" fill="#E89B22"/>
+            </svg>
             <span>OKO</span>
           </a>
-          <p class="oko-footer-summary">OKO stewards Thunderline and the beta ThunderBlock workspace.</p>
+          <p class="footer-tagline">There was always a better way.</p>
+          <p class="footer-meta">OKO HOLDING CORPORATION · DELAWARE C-CORP · JUPITER, FL</p>
         </div>
-        <div class="oko-footer-col">
+        <div class="footer-col">
           <h2>Products</h2>
           <ul>
-            <li><a href="/product/">ThunderBlock</a></li>
             <li><a href="/platform/">Thunderline</a></li>
-            <li><a href="/observatory/">Interactive sample workflow</a></li>
-          </ul>
-        </div>
-        <div class="oko-footer-col">
-          <h2>Trust</h2>
-          <ul>
+            <li><a href="/product/">ThunderBlock &amp; Apps</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/observatory/">Sample workflow</a></li>
             <li><a href="/substrate.html">Approval path</a></li>
-            <li><a href="/security/">Security &amp; records</a></li>
-            <li><a href="/docs/">Documentation</a></li>
-            <li><a href="/status/">Status</a></li>
           </ul>
         </div>
-        <div class="oko-footer-col">
+        <div class="footer-col">
+          <h2>Engineering</h2>
+          <ul>
+            <li><a href="/docs/">Documentation</a></li>
+            <li><a href="/security/">Security &amp; records</a></li>
+            <li><a href="/status/">System status</a></li>
+            <li><a href="/changelog/">Changelog</a></li>
+            <li><a href="https://github.com/Thunderblok/Landing" rel="noopener">Site source (Apache 2.0) ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
           <h2>Company</h2>
           <ul>
-            <li><a href="/company/">Company</a></li>
-            <li><a href="/investors/" aria-current="page">Investors</a></li>
-            <li><a href="mailto:mo@okoholding.com">Contact</a></li>
+            <li><a href="/company/">About OKO</a></li>
+            <li><a href="/team/">Founder</a></li>
+            <li><a href="/jobs/">Jobs</a></li>
+            <li><a href="/press/">Press &amp; brand kit</a></li>
+            <li><a href="/investors/" aria-current="page">Company brief</a></li>
           </ul>
         </div>
       </div>
-      <div class="oko-footer-bottom">
+      <div class="footer-bottom">
         <div>© 2026 OKO Holding Corporation. All rights reserved.</div>
+        <div>For the current company overview, email mo@okoholding.com.</div>
       </div>
     </div>
   </footer>
-  <!-- Shared nav runtime only (drawer toggle, Esc, scroll-lock). No password gate, no decryption. -->
-  <script src="/assets/js/polish.js" defer></script>
-  <script src="/assets/js/copy-email.js" defer></script>
-  <script defer src="/investors/diligence.js"></script>
+  <script defer src="/assets/js/site.js"></script>
 </body>
 </html>
