@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Fill the static page receipt without requesting external data.
 
+If index.html has no receipt fields, the script does nothing and exits 0.
+If it has only some of them, the script fails.
+
 The page hash is SHA-256 of index.html with the three receipt fields reset to
 their placeholders. This avoids a self-referential hash and makes reruns safe.
 """
@@ -30,8 +33,20 @@ def replace_field(document: str, field_id: str, value: str) -> str:
     return document
 
 
+def receipt_fields_present(document: str) -> int:
+    return sum(
+        1 for field_id in FIELDS if re.search(rf'<(?:code|time) id="{field_id}"', document)
+    )
+
+
 def main() -> None:
     document = PAGE.read_text()
+    present = receipt_fields_present(document)
+    if present == 0:
+        print("Page receipt: no receipt fields in index.html; skip")
+        return
+    if present != len(FIELDS):
+        raise ValueError(f"Expected all {len(FIELDS)} receipt fields, found {present}")
     canonical = document
     for field_id, placeholder in FIELDS.items():
         canonical = replace_field(canonical, field_id, placeholder)
