@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Legal name | OKO Holding Corporation |
-| Entity type | Delaware C-corporation |
+| Entity type | Florida corporation |
 | Headquarters | Jupiter, Florida, USA |
 | Ownership | Founder-led |
 | Stage | Pre-institutional. By-request investor profile at `/investors`. |

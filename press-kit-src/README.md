@@ -32,7 +32,7 @@
 
 - **Legal name:** OKO Holding Corporation
 - **Headquarters:** Jupiter, Florida, USA
-- **Incorporation:** Delaware C-corporation
+- **Incorporation:** Florida corporation
 - **Products:** Thunderline (substrate), ThunderBlock (beta workspace), Prism (concept preview), ACORN (concept preview)
 - **Founder:** One founder
 
